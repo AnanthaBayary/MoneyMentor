@@ -1,0 +1,65 @@
+columns seen in raw records: ['an_dt', 'attFileSize', 'attchmntFile', 'attchmntText', 'bflag', 'csvName', 'desc', 'difference', 'dt', 'exchdisstime', 'fileSize', 'hasXbrl', 'old_new', 'orgid', 'seq_id', 'smIndustry', 'sm_isin', 'sm_name', 'sort_date', 'symbol']
+timestamps: exchdisstime is later than an_dt for 4% of records (median lag 0.00h, 95th pct 0.01h, earlier in 0%); using the later one
+columns seen in raw records: ['an_dt', 'attFileSize', 'attchmntFile', 'attchmntText', 'bflag', 'csvName', 'desc', 'difference', 'dt', 'exchdisstime', 'fileSize', 'hasXbrl', 'old_new', 'orgid', 'seq_id', 'smIndustry', 'sm_isin', 'sm_name', 'sort_date', 'symbol']
+timestamps: exchdisstime is later than an_dt for 2% of records (median lag 0.00h, 95th pct 0.01h, earlier in 0%); using the later one
+columns seen in raw records: ['an_dt', 'attFileSize', 'attchmntFile', 'attchmntText', 'bflag', 'csvName', 'desc', 'difference', 'dt', 'exchdisstime', 'fileSize', 'hasXbrl', 'old_new', 'orgid', 'seq_id', 'smIndustry', 'sm_isin', 'sm_name', 'sort_date', 'symbol']
+timestamps: exchdisstime is later than an_dt for 2% of records (median lag 0.00h, 95th pct 0.00h, earlier in 0%); using the later one
+[PASS] [ADANIENT] sidebar price date == latest price date (2026-11-04)
+[PASS] [ADANIENT] sidebar forecast-run date == metadata run date
+[PASS] [ADANIENT] warning level shown == output
+[PASS] [ADANIENT] flag count shown == output
+[PASS] [ADANIENT] 21d realized vol shown == output
+[PASS] [ADANIENT] vulnerability score labelled descriptive
+[PASS] [ADANIENT] overview count 'High' == output
+[PASS] [ADANIENT] overview count 'Elevated' == output
+[PASS] [ADANIENT] overview count 'Low' == output
+[PASS] [ADANIENT] forecast table present
+[PASS] [ADANIENT] forecast numbers (3 horizons) == current_forecasts.csv
+[PASS] [ADANIENT] displayed model per forecast == model_vol_*/model_event_* columns
+[PASS] [ADANIENT] consistency table shown with no FAIL
+[PASS] [ADANIENT] model-selection metadata displayed == asof_metadata.json
+[PASS] [ADANIENT] news gate displayed == asof_metadata.json
+[PASS] [ADANIENT] stale-price warning shown iff prices are stale (1 days)
+[PASS] [ADANIENT] news tab says Model C is NOT used (gate closed)
+[PASS] [ADANIENT] news explained as announcements, no sentiment
+[PASS] [ADANIENT] vulnerability score described as not a validated prediction
+[PASS] [APOLLOHOSP] sidebar price date == latest price date (2026-11-04)
+[PASS] [APOLLOHOSP] sidebar forecast-run date == metadata run date
+[PASS] [APOLLOHOSP] warning level shown == output
+[PASS] [APOLLOHOSP] flag count shown == output
+[PASS] [APOLLOHOSP] 21d realized vol shown == output
+[PASS] [APOLLOHOSP] vulnerability score labelled descriptive
+[PASS] [APOLLOHOSP] overview count 'High' == output
+[PASS] [APOLLOHOSP] overview count 'Elevated' == output
+[PASS] [APOLLOHOSP] overview count 'Low' == output
+[PASS] [APOLLOHOSP] forecast table present
+[PASS] [APOLLOHOSP] forecast numbers (3 horizons) == current_forecasts.csv
+[PASS] [APOLLOHOSP] displayed model per forecast == model_vol_*/model_event_* columns
+[PASS] [APOLLOHOSP] consistency table shown with no FAIL
+[PASS] [APOLLOHOSP] model-selection metadata displayed == asof_metadata.json
+[PASS] [APOLLOHOSP] news gate displayed == asof_metadata.json
+[PASS] [APOLLOHOSP] stale-price warning shown iff prices are stale (1 days)
+[PASS] [APOLLOHOSP] news tab says Model C is NOT used (gate closed)
+[PASS] [APOLLOHOSP] news explained as announcements, no sentiment
+[PASS] [APOLLOHOSP] vulnerability score described as not a validated prediction
+[PASS] [ITC] sidebar price date == latest price date (2026-11-04)
+[PASS] [ITC] sidebar forecast-run date == metadata run date
+[PASS] [ITC] warning level shown == output
+[PASS] [ITC] flag count shown == output
+[PASS] [ITC] 21d realized vol shown == output
+[PASS] [ITC] vulnerability score labelled descriptive
+[PASS] [ITC] overview count 'High' == output
+[PASS] [ITC] overview count 'Elevated' == output
+[PASS] [ITC] overview count 'Low' == output
+[PASS] [ITC] forecast table present
+[PASS] [ITC] forecast numbers (3 horizons) == current_forecasts.csv
+[PASS] [ITC] displayed model per forecast == model_vol_*/model_event_* columns
+[PASS] [ITC] consistency table shown with no FAIL
+[PASS] [ITC] model-selection metadata displayed == asof_metadata.json
+[PASS] [ITC] news gate displayed == asof_metadata.json
+[PASS] [ITC] stale-price warning shown iff prices are stale (1 days)
+[PASS] [ITC] news tab says Model C is NOT used (gate closed)
+[PASS] [ITC] news explained as announcements, no sentiment
+[PASS] [ITC] vulnerability score described as not a validated prediction
+
+57 of 57 display checks passed for stocks ['ADANIENT', 'APOLLOHOSP', 'ITC']

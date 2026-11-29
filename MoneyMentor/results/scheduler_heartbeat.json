@@ -1,0 +1,9 @@
+{
+  "time": "2026-11-29T19:19:36+05:30",
+  "last_job_date": "2026-11-29",
+  "job_due": false,
+  "run_time_ist": "18:30",
+  "retry_attempts": 0,
+  "max_attempts": 3,
+  "retry_exhausted": false
+}

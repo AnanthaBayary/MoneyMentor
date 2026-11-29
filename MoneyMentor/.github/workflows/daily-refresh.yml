@@ -1,0 +1,61 @@
+# Free automatic daily refresh on GitHub's servers. Streamlit Community Cloud redeploys the dashboard whenever this commits new data.
+name: Daily data refresh
+
+on:
+  schedule:
+    - cron: "0 14 * * 1-5"      # 14:00 UTC = 19:30 IST, Monday to Friday (GitHub may start it a little late)
+  workflow_dispatch:             # also lets you press "Run workflow" by hand in the Actions tab
+
+permissions:
+  contents: write                # needed to commit the refreshed data back to the repository
+
+concurrency:
+  group: daily-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install requirements
+        run: pip install -r requirements.txt
+
+      - name: Shorten download time limits for the free runner
+        run: |
+          python - <<'PY'
+          import json
+          p = "config/automation.json"
+          c = json.load(open(p))
+          c["step_timeout_minutes"].update({"prices": 25, "ban_list": 15, "news_fetch": 25})
+          json.dump(c, open(p, "w"), indent=2)
+          PY
+
+      - name: Run the daily job (prices, quality check, F&O ban list, news, connectedness, forecasts)
+        timeout-minutes: 90
+        continue-on-error: true   # a failed download must not stop the commit below; failures are recorded in results/pipeline_status.json
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: python src/automation/daily_job.py --only prices,data_quality,ban_list,asof_early,news_fetch,news_features,connectedness,asof,check
+
+      - name: Commit refreshed data
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -- config/automation.json   # undo the temporary time-limit change
+          git add results data
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "Daily data refresh $(date -u +%F)"
+            git pull --rebase --autostash
+            git push
+          fi

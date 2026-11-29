@@ -1,0 +1,16 @@
+{
+  "attempt_date": "2026-11-05",
+  "official_hosts": [
+    "www.nseindia.com",
+    "nsearchives.nseindia.com"
+  ],
+  "attempted_routes": [
+    "NSE All Reports",
+    "NSE historical PR ZIP archive",
+    "NSE UDiFF bhavcopy ZIP archive"
+  ],
+  "result": "DNS/network resolution failed in build environment",
+  "error_excerpt": "NameResolutionError: Failed to resolve nsearchives.nseindia.com",
+  "official_data_downloaded": false,
+  "substitutes_used": false
+}

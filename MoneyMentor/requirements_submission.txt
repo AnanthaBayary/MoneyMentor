@@ -1,0 +1,4 @@
+# Optional packages used only to regenerate editable academic deliverables
+python-docx>=1.1
+python-pptx>=1.0
+openpyxl>=3.1

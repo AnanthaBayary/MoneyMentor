@@ -1,0 +1,208 @@
+{
+  "status": "PROVISIONAL_ASSISTANT_REFERENCE_DIAGNOSTIC_NOT_FINAL_HUMAN_VALIDATION",
+  "records": 105,
+  "assistant_adjudicated_records": 105,
+  "source_documents_inspected": 10,
+  "human_verified_records": 0,
+  "proxy_agreement": 0.6666666666666666,
+  "proxy_macro_precision": 0.7162626262626263,
+  "proxy_macro_recall": 0.5513395276809911,
+  "proxy_macro_f1": 0.5842027417027418,
+  "per_class": {
+    "routine": {
+      "precision": 0.6181818181818182,
+      "recall": 0.8292682926829268,
+      "f1": 0.7083333333333334,
+      "support": 41
+    },
+    "earnings": {
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1": 0.75,
+      "support": 10
+    },
+    "management": {
+      "precision": 0.8888888888888888,
+      "recall": 0.8888888888888888,
+      "f1": 0.8888888888888888,
+      "support": 9
+    },
+    "mna": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1": 0.8,
+      "support": 9
+    },
+    "regulatory": {
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1": 0.3333333333333333,
+      "support": 10
+    },
+    "fund_raise": {
+      "precision": 0.2222222222222222,
+      "recall": 0.4,
+      "f1": 0.2857142857142857,
+      "support": 5
+    },
+    "dividend_action": {
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1": 0.9090909090909091,
+      "support": 5
+    },
+    "credit_rating": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "litigation": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666,
+      "support": 2
+    },
+    "other": {
+      "precision": 0.6,
+      "recall": 0.42857142857142855,
+      "f1": 0.5,
+      "support": 14
+    }
+  },
+  "confusion_matrix_labels": [
+    "routine",
+    "earnings",
+    "management",
+    "mna",
+    "regulatory",
+    "fund_raise",
+    "dividend_action",
+    "credit_rating",
+    "litigation",
+    "other"
+  ],
+  "confusion_matrix_counts": [
+    [
+      34,
+      0,
+      1,
+      0,
+      0,
+      5,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      0,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      3
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      5,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      6
+    ]
+  ],
+  "warning": "All reference labels in this diagnostic are assistant-adjudicated, not independently human verified. These values are not final classification metrics and must not be reported as validated model performance."
+}

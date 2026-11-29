@@ -1,0 +1,50 @@
+{
+  "prepared_at": "2026-11-05",
+  "status": "PARTIALLY_COMPLETE_RESEARCH_VALIDATION",
+  "news_assistant_review": {
+    "records": 105,
+    "flagged_disagreements_adjudicated": 22,
+    "source_document_checks_with_evidence": 10,
+    "human_verified_records": 0,
+    "canonical_metrics_status": "not_started"
+  },
+  "assistant_reference_diagnostic": {
+    "agreement": 0.6666666666666666,
+    "macro_precision": 0.7162626262626263,
+    "macro_recall": 0.5513395276809911,
+    "macro_f1": 0.5842027417027418,
+    "validity": "not_independent_ground_truth"
+  },
+  "pledge_audit": {
+    "stocks": 50,
+    "matched_values": 43,
+    "missing_from_export": 6,
+    "undefined_promoter_ratio": 1
+  },
+  "fo_ban": {
+    "rows": 2175,
+    "start": "2019-01-01",
+    "end": "2026-11-04"
+  },
+  "nse_volume_reconciliation": {
+    "zero_volume_rows": 266,
+    "dates": 17,
+    "official_bhavcopy_reconciled": false,
+    "reason": "NSE archive host DNS resolution unavailable"
+  },
+  "circuit_frequency": {
+    "official_daily_reports_downloaded": 0,
+    "status": "pending_primary_source_archive"
+  },
+  "vulnerability": {
+    "score_rebuilt": false,
+    "predictive_validity": "not_established",
+    "future_outcome_rows": 0,
+    "expected_outcome_rows": 150
+  },
+  "news_event_model": {
+    "model_C_improved_consistently_over_B": false,
+    "production_recommendation": "keep_model_C_disabled"
+  },
+  "final_disposition": "Human approval, NSE archive reconciliation and prospective future outcomes remain outstanding."
+}

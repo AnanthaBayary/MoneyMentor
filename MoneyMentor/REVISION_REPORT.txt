@@ -1,0 +1,78 @@
+MoneyMentor Final Consolidated Verification Report
+=================================================
+
+Package date: 05-Nov-2026
+Research universe: fixed set of 50 current Nifty 50 constituents
+
+PROJECT SCOPE
+-------------
+Multi-horizon realized-volatility forecasts (20/63/126 sessions), extreme-event
+probabilities, Model A/B/C comparisons, stock- and sector-level volatility
+connectedness, descriptive company-risk indicators, early-warning flags,
+Streamlit dashboard and daily automation. This is a research system, not a
+trading or investment-advice application.
+
+VERIFICATION PERFORMED IN THIS CONSOLIDATED BUILD
+-------------------------------------------------
+1. Python compileall: passed.
+2. Automated suite: 35 passed, 0 failed.
+3. Dashboard display check: 57/57 passed for ADANIENT, APOLLOHOSP and ITC.
+4. Dashboard smoke check: passed against a headless Streamlit stand-in; not a
+   real browser session.
+5. Pipeline check: 0 issues; 50 forecast rows; stock and sector connectedness
+   end 04-Nov-2026; Model C gate closed for all six live forecast tasks.
+6. Data-quality check: 50 stocks; latest prices 04-Nov-2026; 0 issues and
+   0 warnings in the supplied package.
+7. Model evaluation freshness: all six horizon/task checks ready. This checks
+   date eligibility, not universal model accuracy or profitability.
+8. Model validation and calibration reports regenerated. Vulnerability
+   predictive validation is unavailable until future outcomes exist.
+
+RESEARCH DATA AND REVIEW
+------------------------
+- 105 NSE review records match raw announcement records in the local cache.
+- 22 independent assistant recommendations differ from retained reviewer
+  categories. They are review priorities, not verified errors.
+- 0/105 rows are human_verified. No manual classification metrics are claimed.
+- An Excel review workbook and import utility were added. Original categories
+  and notes are preserved; only explicit human decisions are imported.
+- The vulnerability input audit finds 43 saved pledge values matching the
+  source promoter-share ratio, one ICICIBANK row with undefined X/A due to zero
+  promoter holding, and six constituents absent from the pledged-data export.
+  Absence is not interpreted as verified 0% pledge.
+- Circuit-frequency provenance is missing; the saved composite vulnerability
+  score is not rebuilt and remains descriptive.
+- The 150 prospective vulnerability outcomes are pending because the score
+  date is 04-Nov-2026 and no future windows exist in the supplied data.
+
+PRICE ANOMALIES
+---------------
+- TMPV and ADANIENT coincide with documented corporate-action price-basis
+  changes.
+- TRENT mixed adjustment basis corrected: all pre-01-Jan-2026 OHLC prices
+  divided by 1.5 and volume multiplied by 1.5; 31-Dec-2025 to 01-Jan-2026
+  return is now approximately +0.43%. Original vendor file backed up.
+- TRENT is no longer masked. Daily NSE CM-UDiFF bhavcopy was not downloaded;
+  the correction is supported by the official bonus factor and independent
+  adjusted-history cross-check, not claimed as a daily-bhavcopy match.
+- TMPV and ADANIENT demerger event returns remain masked.
+
+ACADEMIC DELIVERABLES
+--------------------
+- Editable dissertation draft: submission/MoneyMentor_Dissertation_Draft.docx
+- Editable presentation draft: submission/MoneyMentor_Final_Presentation_Draft.pptx
+- Both require student/guide details, university-specific formatting, review,
+  real dashboard screenshots and final academic approval.
+
+REMAINING USER-SIDE / EVIDENCE TASKS
+-----------------------------------
+1. Human confirmation of the 105 news categories.
+2. Optional official NSE daily-bhavcopy appendix for TRENT if required by the supervisor; TRENT code/data correction is already applied.
+3. Future 20/63/126-session observations for prospective vulnerability
+   evaluation and a documented circuit-frequency source before rebuilding.
+4. Real Streamlit browser test, live Yahoo/NSE downloads and Windows Task
+   Scheduler execution/recovery test.
+5. Complete university formatting and final review of dissertation/PPT.
+
+A research-readiness status of incomplete is intentional until human labels and
+future outcomes exist. Do not fabricate evidence to make readiness pass.

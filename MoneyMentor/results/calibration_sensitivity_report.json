@@ -1,0 +1,419 @@
+{
+  "checked_at": "2026-11-29T22:04:11+05:30",
+  "volatility": {
+    "status": "ok",
+    "rows": [
+      {
+        "model": "persist",
+        "n": 16461,
+        "MAE": 9.054228507649755,
+        "MAE_minus_persist": 0.0,
+        "RMSE": 14.122225879740167,
+        "RMSE_minus_persist": 0.0,
+        "QLIKE": 0.4105224795121044,
+        "QLIKE_minus_persist": 0.0
+      },
+      {
+        "model": "hist_f",
+        "n": 16461,
+        "MAE": 10.249634161770397,
+        "MAE_minus_persist": 1.1954056541206413,
+        "RMSE": 14.35490727090414,
+        "RMSE_minus_persist": 0.23268139116397357,
+        "QLIKE": 0.3859616175827347,
+        "QLIKE_minus_persist": -0.024560861929369737
+      },
+      {
+        "model": "ewma_f",
+        "n": 16461,
+        "MAE": 8.45064583320845,
+        "MAE_minus_persist": -0.6035826744413058,
+        "RMSE": 13.262460041987142,
+        "RMSE_minus_persist": -0.8597658377530255,
+        "QLIKE": 0.3397387064490918,
+        "QLIKE_minus_persist": -0.07078377306301259
+      },
+      {
+        "model": "A_HAR_ols",
+        "n": 16461,
+        "MAE": 7.552041945565292,
+        "MAE_minus_persist": -1.5021865620844634,
+        "RMSE": 11.967722712760729,
+        "RMSE_minus_persist": -2.1545031669794383,
+        "QLIKE": 0.2852457649613132,
+        "QLIKE_minus_persist": -0.1252767145507912
+      },
+      {
+        "model": "A_RF",
+        "n": 16461,
+        "MAE": 7.680000146787819,
+        "MAE_minus_persist": -1.3742283608619363,
+        "RMSE": 12.34730115748694,
+        "RMSE_minus_persist": -1.7749247222532265,
+        "QLIKE": 0.3044781831635221,
+        "QLIKE_minus_persist": -0.10604429634858231
+      },
+      {
+        "model": "B_HAR_ols",
+        "n": 16461,
+        "MAE": 7.384546404893404,
+        "MAE_minus_persist": -1.6696821027563509,
+        "RMSE": 12.29327438067071,
+        "RMSE_minus_persist": -1.8289514990694578,
+        "QLIKE": 0.3028065585722378,
+        "QLIKE_minus_persist": -0.1077159209398666
+      },
+      {
+        "model": "B_RF",
+        "n": 16461,
+        "MAE": 7.470856811005531,
+        "MAE_minus_persist": -1.5833716966442246,
+        "RMSE": 12.26375653671923,
+        "RMSE_minus_persist": -1.8584693430209374,
+        "QLIKE": 0.3052063309879115,
+        "QLIKE_minus_persist": -0.10531614852419291
+      },
+      {
+        "model": "persist",
+        "n": 16011,
+        "MAE": 7.980428315891122,
+        "MAE_minus_persist": -1.0738001917586333,
+        "RMSE": 13.159106797040812,
+        "RMSE_minus_persist": -0.9631190826993556,
+        "QLIKE": 0.3417096306809395,
+        "QLIKE_minus_persist": -0.0688128488311649
+      },
+      {
+        "model": "hist_f",
+        "n": 16011,
+        "MAE": 8.728256850770556,
+        "MAE_minus_persist": -0.32597165687919905,
+        "RMSE": 12.127044179524406,
+        "RMSE_minus_persist": -1.9951817002157615,
+        "QLIKE": 0.2800233548579158,
+        "QLIKE_minus_persist": -0.13049912465418861
+      },
+      {
+        "model": "ewma_f",
+        "n": 16011,
+        "MAE": 7.974376826610569,
+        "MAE_minus_persist": -1.0798516810391865,
+        "RMSE": 13.050560377451404,
+        "RMSE_minus_persist": -1.071665502288763,
+        "QLIKE": 0.3467975512083472,
+        "QLIKE_minus_persist": -0.0637249283037572
+      },
+      {
+        "model": "A_HAR_ols",
+        "n": 16011,
+        "MAE": 6.739095548582162,
+        "MAE_minus_persist": -2.3151329590675935,
+        "RMSE": 10.62030454288207,
+        "RMSE_minus_persist": -3.5019213368580964,
+        "QLIKE": 0.2332851753001955,
+        "QLIKE_minus_persist": -0.17723730421190892
+      },
+      {
+        "model": "A_RF",
+        "n": 16011,
+        "MAE": 6.904665317393395,
+        "MAE_minus_persist": -2.1495631902563606,
+        "RMSE": 10.874243480306406,
+        "RMSE_minus_persist": -3.247982399433761,
+        "QLIKE": 0.2460756314290547,
+        "QLIKE_minus_persist": -0.1644468480830497
+      },
+      {
+        "model": "B_HAR_ols",
+        "n": 16011,
+        "MAE": 6.657902136365378,
+        "MAE_minus_persist": -2.3963263712843776,
+        "RMSE": 11.167276443123251,
+        "RMSE_minus_persist": -2.954949436616916,
+        "QLIKE": 0.2579132682999786,
+        "QLIKE_minus_persist": -0.15260921121212578
+      },
+      {
+        "model": "B_RF",
+        "n": 16011,
+        "MAE": 6.738397546405571,
+        "MAE_minus_persist": -2.315830961244184,
+        "RMSE": 10.824727105021829,
+        "RMSE_minus_persist": -3.2974987747183384,
+        "QLIKE": 0.249398891679881,
+        "QLIKE_minus_persist": -0.1611235878322234
+      },
+      {
+        "model": "persist",
+        "n": 15411,
+        "MAE": 7.2311700310308975,
+        "MAE_minus_persist": -1.8230584766188578,
+        "RMSE": 10.622640520813436,
+        "RMSE_minus_persist": -3.4995853589267316,
+        "QLIKE": 0.195253770540272,
+        "QLIKE_minus_persist": -0.21526870897183242
+      },
+      {
+        "model": "hist_f",
+        "n": 15411,
+        "MAE": 7.600872118592433,
+        "MAE_minus_persist": -1.4533563890573227,
+        "RMSE": 9.927615310671818,
+        "RMSE_minus_persist": -4.194610569068349,
+        "QLIKE": 0.1916338587692637,
+        "QLIKE_minus_persist": -0.2188886207428407
+      },
+      {
+        "model": "ewma_f",
+        "n": 15411,
+        "MAE": 7.722740301929995,
+        "MAE_minus_persist": -1.3314882057197606,
+        "RMSE": 12.143590031418308,
+        "RMSE_minus_persist": -1.9786358483218596,
+        "QLIKE": 0.2784254908524515,
+        "QLIKE_minus_persist": -0.13209698865965291
+      },
+      {
+        "model": "A_HAR_ols",
+        "n": 15411,
+        "MAE": 6.140362848529797,
+        "MAE_minus_persist": -2.913865659119958,
+        "RMSE": 8.715581886328724,
+        "RMSE_minus_persist": -5.406643993411443,
+        "QLIKE": 0.1590719635278988,
+        "QLIKE_minus_persist": -0.25145051598420565
+      },
+      {
+        "model": "A_RF",
+        "n": 15411,
+        "MAE": 6.39106103473214,
+        "MAE_minus_persist": -2.663167472917615,
+        "RMSE": 9.01768348691874,
+        "RMSE_minus_persist": -5.104542392821427,
+        "QLIKE": 0.1700491665616008,
+        "QLIKE_minus_persist": -0.24047331295050361
+      },
+      {
+        "model": "B_HAR_ols",
+        "n": 15411,
+        "MAE": 6.083323230720832,
+        "MAE_minus_persist": -2.9709052769289235,
+        "RMSE": 9.216396977831522,
+        "RMSE_minus_persist": -4.905828901908645,
+        "QLIKE": 0.1741191921641555,
+        "QLIKE_minus_persist": -0.2364032873479489
+      },
+      {
+        "model": "B_RF",
+        "n": 15411,
+        "MAE": 6.272255388778121,
+        "MAE_minus_persist": -2.781973118871634,
+        "RMSE": 9.005826710882559,
+        "RMSE_minus_persist": -5.116399168857608,
+        "QLIKE": 0.1691559915865887,
+        "QLIKE_minus_persist": -0.2413664879255157
+      }
+    ]
+  },
+  "events": {
+    "short_20d": {
+      "status": "ok",
+      "rows": [
+        {
+          "model": "base_rate",
+          "n": 16372,
+          "event_rate": 0.2124358661128756,
+          "ROC_AUC": 0.4732195649705526,
+          "PR_AUC": 0.1937244762656755,
+          "Brier": 0.199946477131221,
+          "ECE": 0.1361512641354428,
+          "Brier_minus_base": 0.0,
+          "ECE_minus_base": 0.0
+        },
+        {
+          "model": "A_logit",
+          "n": 16372,
+          "event_rate": 0.2124358661128756,
+          "ROC_AUC": 0.6249520239921517,
+          "PR_AUC": 0.3244303296566537,
+          "Brier": 0.1609575908858404,
+          "ECE": 0.0101254384900667,
+          "Brier_minus_base": -0.03898888624538058,
+          "ECE_minus_base": -0.1260258256453761
+        },
+        {
+          "model": "A_RF",
+          "n": 16372,
+          "event_rate": 0.2124358661128756,
+          "ROC_AUC": 0.5877142909768178,
+          "PR_AUC": 0.2931233066169371,
+          "Brier": 0.1642422602183136,
+          "ECE": 0.0188246810990686,
+          "Brier_minus_base": -0.0357042169129074,
+          "ECE_minus_base": -0.1173265830363742
+        },
+        {
+          "model": "B_logit",
+          "n": 16372,
+          "event_rate": 0.2124358661128756,
+          "ROC_AUC": 0.6502710471627237,
+          "PR_AUC": 0.323460136911093,
+          "Brier": 0.1598559807674547,
+          "ECE": 0.0156284499332711,
+          "Brier_minus_base": -0.0400904963637663,
+          "ECE_minus_base": -0.12052281420217169
+        },
+        {
+          "model": "B_RF",
+          "n": 16372,
+          "event_rate": 0.2124358661128756,
+          "ROC_AUC": 0.5925348930408186,
+          "PR_AUC": 0.2888609720088687,
+          "Brier": 0.164098747120126,
+          "ECE": 0.0141338444562963,
+          "Brier_minus_base": -0.03584773001109498,
+          "ECE_minus_base": -0.12201741967914649
+        }
+      ],
+      "calibration_metrics": [
+        "Brier",
+        "ECE"
+      ]
+    },
+    "medium_63d": {
+      "status": "ok",
+      "rows": [
+        {
+          "model": "base_rate",
+          "n": 15922,
+          "event_rate": 0.4861198341916845,
+          "ROC_AUC": 0.4322202594464308,
+          "PR_AUC": 0.4312804260852181,
+          "Brier": 0.3469972838694598,
+          "ECE": 0.2625377451326587,
+          "Brier_minus_base": 0.0,
+          "ECE_minus_base": 0.0
+        },
+        {
+          "model": "A_logit",
+          "n": 15922,
+          "event_rate": 0.4861198341916845,
+          "ROC_AUC": 0.6471174513664266,
+          "PR_AUC": 0.6017283048597104,
+          "Brier": 0.2370667872674008,
+          "ECE": 0.0479021669169817,
+          "Brier_minus_base": -0.10993049660205903,
+          "ECE_minus_base": -0.214635578215677
+        },
+        {
+          "model": "A_RF",
+          "n": 15922,
+          "event_rate": 0.4861198341916845,
+          "ROC_AUC": 0.5878719246950986,
+          "PR_AUC": 0.556475012856767,
+          "Brier": 0.2453318707368251,
+          "ECE": 0.0337855841879578,
+          "Brier_minus_base": -0.10166541313263472,
+          "ECE_minus_base": -0.2287521609447009
+        },
+        {
+          "model": "B_logit",
+          "n": 15922,
+          "event_rate": 0.4861198341916845,
+          "ROC_AUC": 0.6494141359017748,
+          "PR_AUC": 0.6195710064590009,
+          "Brier": 0.2352212970446492,
+          "ECE": 0.0415068377788811,
+          "Brier_minus_base": -0.11177598682481063,
+          "ECE_minus_base": -0.22103090735377762
+        },
+        {
+          "model": "B_RF",
+          "n": 15922,
+          "event_rate": 0.4861198341916845,
+          "ROC_AUC": 0.5779848403598495,
+          "PR_AUC": 0.5408158246259911,
+          "Brier": 0.2469572503377277,
+          "ECE": 0.0340596489325164,
+          "Brier_minus_base": -0.10004003353173213,
+          "ECE_minus_base": -0.2284780962001423
+        }
+      ],
+      "calibration_metrics": [
+        "Brier",
+        "ECE"
+      ]
+    },
+    "long_126d": {
+      "status": "ok",
+      "rows": [
+        {
+          "model": "base_rate",
+          "n": 15322,
+          "event_rate": 0.7028455815167732,
+          "ROC_AUC": 0.3746920969209498,
+          "PR_AUC": 0.6254310614552318,
+          "Brier": 0.3186850560197388,
+          "ECE": 0.2936535840289654,
+          "Brier_minus_base": 0.0,
+          "ECE_minus_base": 0.0
+        },
+        {
+          "model": "A_logit",
+          "n": 15322,
+          "event_rate": 0.7028455815167732,
+          "ROC_AUC": 0.6809763820658321,
+          "PR_AUC": 0.8256872825573185,
+          "Brier": 0.1987818052688756,
+          "ECE": 0.0633238640680415,
+          "Brier_minus_base": -0.1199032507508632,
+          "ECE_minus_base": -0.2303297199609239
+        },
+        {
+          "model": "A_RF",
+          "n": 15322,
+          "event_rate": 0.7028455815167732,
+          "ROC_AUC": 0.616388093007691,
+          "PR_AUC": 0.7843057834793787,
+          "Brier": 0.2056962930616591,
+          "ECE": 0.0626290143460421,
+          "Brier_minus_base": -0.11298876295807969,
+          "ECE_minus_base": -0.23102456968292331
+        },
+        {
+          "model": "B_logit",
+          "n": 15322,
+          "event_rate": 0.7028455815167732,
+          "ROC_AUC": 0.6827493327368702,
+          "PR_AUC": 0.835019940646562,
+          "Brier": 0.1983523910287632,
+          "ECE": 0.0674932136760975,
+          "Brier_minus_base": -0.12033266499097559,
+          "ECE_minus_base": -0.2261603703528679
+        },
+        {
+          "model": "B_RF",
+          "n": 15322,
+          "event_rate": 0.7028455815167732,
+          "ROC_AUC": 0.5971249523543727,
+          "PR_AUC": 0.7674059293763806,
+          "Brier": 0.2086306801336157,
+          "ECE": 0.0664308667277756,
+          "Brier_minus_base": -0.1100543758861231,
+          "ECE_minus_base": -0.2272227173011898
+        }
+      ],
+      "calibration_metrics": [
+        "Brier",
+        "ECE"
+      ]
+    }
+  },
+  "sensitivity_status": "not_available",
+  "sensitivity_note": "Saved outputs contain model comparisons, not alternate target definitions or windows. Run separate experiments before claiming threshold, horizon, or regime sensitivity.",
+  "interpretation": [
+    "Negative QLIKE_minus_persist indicates lower volatility loss than persistence.",
+    "Negative Brier_minus_base or ECE_minus_base indicates improvement over the base-rate event model.",
+    "AUC/PR-AUC measure ranking, while Brier/ECE measure probability quality."
+  ]
+}

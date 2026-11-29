@@ -1,0 +1,53 @@
+columns seen in raw records: ['an_dt', 'attchmntText', 'desc', 'exchdisstime', 'sm_name']
+timestamps: exchdisstime is later than an_dt for 50% of records (median lag 0.58h, 95th pct 1.26h, earlier in 50%); using the later one
+columns seen in raw records: ['an_dt', 'attchmntText', 'desc', 'sm_name']
+WARNING: 5 of 5 records (100.0%) have an announcement time outside the date range they were requested for. Example raw values: ['2023-06-05 10:00:00', '2023-06-05 10:00:00', '2023-06-05 10:00:00']. Check the timestamp format!
+[PASS] vulnerability score: missing components remain unavailable, not silently zero-filled
+[PASS] news: timestamp parsing (ISO is not read day-first; mixed formats per value; garbage -> NaT)
+[PASS] news: the LATER of an_dt / exchdisstime is used; out-of-range records are warned, >1% aborts
+[PASS] TRENT: known 1.5 mixed-basis discontinuity is normalized once, with price/volume share basis aligned
+[PASS] news: label-first classification (26 cases written from the real NSE labels; checks rule consistency, NOT accuracy on real data)
+[PASS] news: announcement timing (<=15:30 same day, after close/weekend -> next trading day)
+[PASS] news: novelty ignores boilerplate (new=1, unrelated high, exact repeat 0)
+[PASS] gate: with the ACTUAL Model C numbers from the user's run (transcribed) no task uses news; flipped signs would
+[PASS] features: zero/negative/non-numeric volume is excluded from vsurge inputs without mutating raw data
+[PASS] features: ADANIENT suspect High/Low is excluded from rng21 without altering raw inputs
+[PASS] prices: malformed download is rejected before it can replace an existing file
+[PASS] prices: merge handles append / dividend-style rescale / inconsistent overlap / empty download
+[PASS] prices: failed ticker keeps its data, nothing is dropped, today's partial bar is excluded
+[PASS] scheduler: due / catch-up logic over weekdays, weekends and a missed run
+[PASS] scheduler: retry counter resets by date and stops at configured attempt limit
+[PASS] scheduler: only fully successful runs count as completed dates
+[PASS] automation: daily job plan contains every step in the intended order
+[PASS] project outputs: 50 stocks, every horizon has volatility (point+interval) and event probability, no NaN
+[PASS] project outputs: forecast date == last price date; connectedness windows end on it; as-of metadata consistent with the news gate
+[PASS] project outputs: no walk-forward forecast origin has a target window past the last price date (no future information)
+[PASS] dashboard: data layer builds every chart/table; consistency report has no FAIL; wording notes present
+[PASS] dashboard: app script executes end-to-end against a stub Streamlit (tabs, tables, charts, wording)
+[PASS] news review: scoring reports accuracy, macro precision/recall/F1, confusion matrix and stratified weights
+[PASS] news review: pending prefilled categories are not scored as human review
+[PASS] news review workbook: explicit decisions import without clearing existing reviewer fields
+[PASS] research artifacts: 105-row source audit, vulnerability sensitivity and prospective outcome template exist
+[PASS] research tools: vulnerability input provenance and price anomaly review worksheets are generated without changing source data
+[PASS] research tools: vulnerability outcome builder leaves unavailable future windows pending and validator withholds metrics
+[PASS] tools: news_range_audit and news_sample_review run on synthetic NSE-like JSON and flag/UNRESOLVE correctly
+[PASS] docs: Model C is described consistently (no stale 'not evaluated' text; the finding is stated in README, RESULTS and LIMITATIONS)
+[PASS] news: late dissemination is explained by the audit (original NSE fields) and does not trigger the misparse warning; timestamps unchanged
+[PASS] dashboard: displayed dates, risk labels, forecast numbers, model per forecast, news information and consistency table equal the generated outputs
+[PASS] operations: data-quality and research/model readiness reports run without changing source data
+[PASS] automation: Model C is considered stale when news features are newer than any evaluation output
+[PASS] dashboard: bounded smoke check reports generated-file and stub execution status
+[PASS] models: calibration and sensitivity report has baseline deltas
+[PASS] NSE source reconciliation: parses official BH price-band-hit file with symbol/series/side
+[PASS] news review workbook: 105 assistant recommendations remain pending human verification
+[PASS] news review: assistant workbook importer requires explicit HUMAN_VERIFIED and preserves backups
+
+39 passed, 0 failed, of 39 tests
+
+NOT VERIFIED BY THIS SUITE (needs your machine / a human):
+  - real Yahoo Finance and NSE downloads, and a long unattended scheduler run
+  - the true public time of the 7 late-disseminated announcements (mechanism is explained; the truth is not established by the records)
+  - news classification accuracy: NO labelled validation exists; the manual review of the seeded sample is still to be done (tools/news_sample_review.py)
+  - the dashboard in a real Streamlit session / browser; start.bat and register_windows_task.ps1
+  - sentiment (not implemented); the cause of NESTLEIND's missing pre-2023-08 announcements
+  - real Yahoo/NSE endpoints, a real Streamlit browser session, and Windows Task Scheduler

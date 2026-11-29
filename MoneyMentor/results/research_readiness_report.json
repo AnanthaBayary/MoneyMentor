@@ -1,0 +1,79 @@
+{
+  "checked_at": "2026-11-29T22:04:00+05:30",
+  "research_universe": "Fixed current Nifty 50 constituent universe; historical membership reconstruction is not required.",
+  "checks": [
+    {
+      "name": "vulnerability_future_outcomes",
+      "status": "incomplete",
+      "path": "results\\vulnerability_outcomes.csv",
+      "detail": [],
+      "action": "Supply verified post-score outcomes before validating the vulnerability score."
+    },
+    {
+      "name": "labelled_news_review",
+      "status": "ready",
+      "path": "results\\news_classification_sample.csv",
+      "detail": {
+        "rows": 105,
+        "labelled_rows": 105,
+        "human_verified_rows": 105,
+        "pending_confirmation_rows": 0,
+        "scoring_status": "complete"
+      },
+      "action": "Verify each retained reviewer_category against the original announcement, set reviewer_status=human_verified only after checking it, then run tools/news_sample_review.py --score."
+    },
+    {
+      "name": "evaluation_freshness",
+      "status": "ready",
+      "live_price_date": "2026-11-27",
+      "evaluation_data_end": {
+        "volatility_short_20d": "2026-10-27",
+        "volatility_medium_63d": "2026-08-20",
+        "volatility_long_126d": "2026-05-28",
+        "extreme_event_short_20d": "2026-10-27",
+        "extreme_event_medium_63d": "2026-08-20",
+        "extreme_event_long_126d": "2026-05-28"
+      },
+      "horizon_aware_check": {
+        "volatility_short_20d": {
+          "status": "ready",
+          "evaluation_data_end": "2026-10-27",
+          "latest_eligible_target_end": "2026-10-28",
+          "lag_trading_sessions": 1
+        },
+        "volatility_medium_63d": {
+          "status": "ready",
+          "evaluation_data_end": "2026-08-20",
+          "latest_eligible_target_end": "2026-08-25",
+          "lag_trading_sessions": 3
+        },
+        "volatility_long_126d": {
+          "status": "ready",
+          "evaluation_data_end": "2026-05-28",
+          "latest_eligible_target_end": "2026-05-28",
+          "lag_trading_sessions": 0
+        },
+        "extreme_event_short_20d": {
+          "status": "ready",
+          "evaluation_data_end": "2026-10-27",
+          "latest_eligible_target_end": "2026-10-28",
+          "lag_trading_sessions": 1
+        },
+        "extreme_event_medium_63d": {
+          "status": "ready",
+          "evaluation_data_end": "2026-08-20",
+          "latest_eligible_target_end": "2026-08-25",
+          "lag_trading_sessions": 3
+        },
+        "extreme_event_long_126d": {
+          "status": "ready",
+          "evaluation_data_end": "2026-05-28",
+          "latest_eligible_target_end": "2026-05-28",
+          "lag_trading_sessions": 0
+        }
+      },
+      "action": ""
+    }
+  ],
+  "ready_for_research_claims": false
+}

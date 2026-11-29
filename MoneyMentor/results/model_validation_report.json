@@ -1,0 +1,123 @@
+{
+  "checked_at": "2026-11-29T22:04:00+05:30",
+  "model_outputs": [
+    {
+      "file": "vol_baseline_results_masked.csv",
+      "rows": 21,
+      "horizons": [
+        "long_126d",
+        "medium_63d",
+        "short_20d"
+      ],
+      "models": [
+        "A_HAR_ols",
+        "A_RF",
+        "B_HAR_ols",
+        "B_RF",
+        "ewma_f",
+        "hist_f",
+        "persist"
+      ],
+      "has_brier": false,
+      "has_ece": false
+    },
+    {
+      "file": "event_model_results_short_20d.csv",
+      "rows": 5,
+      "horizons": [
+        "short_20d"
+      ],
+      "models": [
+        "A_RF",
+        "A_logit",
+        "B_RF",
+        "B_logit",
+        "base_rate"
+      ],
+      "has_brier": true,
+      "has_ece": true
+    },
+    {
+      "file": "event_model_results_medium_63d.csv",
+      "rows": 5,
+      "horizons": [
+        "medium_63d"
+      ],
+      "models": [
+        "A_RF",
+        "A_logit",
+        "B_RF",
+        "B_logit",
+        "base_rate"
+      ],
+      "has_brier": true,
+      "has_ece": true
+    },
+    {
+      "file": "event_model_results_long_126d.csv",
+      "rows": 5,
+      "horizons": [
+        "long_126d"
+      ],
+      "models": [
+        "A_RF",
+        "A_logit",
+        "B_RF",
+        "B_logit",
+        "base_rate"
+      ],
+      "has_brier": true,
+      "has_ece": true
+    }
+  ],
+  "calibration_metrics_present": true,
+  "evaluation_stale_against_live_prices": false,
+  "horizon_aware_evaluation_freshness": {
+    "volatility_short_20d": {
+      "status": "ready",
+      "evaluation_data_end": "2026-10-27",
+      "latest_eligible_target_end": "2026-10-28",
+      "lag_trading_sessions": 1
+    },
+    "volatility_medium_63d": {
+      "status": "ready",
+      "evaluation_data_end": "2026-08-20",
+      "latest_eligible_target_end": "2026-08-25",
+      "lag_trading_sessions": 3
+    },
+    "volatility_long_126d": {
+      "status": "ready",
+      "evaluation_data_end": "2026-05-28",
+      "latest_eligible_target_end": "2026-05-28",
+      "lag_trading_sessions": 0
+    },
+    "extreme_event_short_20d": {
+      "status": "ready",
+      "evaluation_data_end": "2026-10-27",
+      "latest_eligible_target_end": "2026-10-28",
+      "lag_trading_sessions": 1
+    },
+    "extreme_event_medium_63d": {
+      "status": "ready",
+      "evaluation_data_end": "2026-08-20",
+      "latest_eligible_target_end": "2026-08-25",
+      "lag_trading_sessions": 3
+    },
+    "extreme_event_long_126d": {
+      "status": "ready",
+      "evaluation_data_end": "2026-05-28",
+      "latest_eligible_target_end": "2026-05-28",
+      "lag_trading_sessions": 0
+    }
+  },
+  "vulnerability_validation": {
+    "status": "unavailable",
+    "reason": "A future outcome panel after the vulnerability-score date is required; the current score is a single snapshot.",
+    "required_input": "results/vulnerability_outcomes.csv with ticker, score_date, outcome_date, outcome columns"
+  },
+  "actions": [
+    "Re-run run_all.py --steps vol,events,asof when evaluation_stale_against_live_prices is true.",
+    "Use event Brier and ECE together; do not rely on AUC alone for calibration.",
+    "Add a dated vulnerability outcome panel before claiming predictive validity."
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "package_date": "2026-11-05",
+  "trent_adjustment": {
+    "status": "corrected",
+    "ticker": "TRENT.NS",
+    "boundary": "2026-01-01",
+    "pre_boundary_ohlc_factor": 0.6666666666666666,
+    "pre_boundary_volume_factor": 1.5,
+    "original_2025_12_31_close": 4272.6865234375,
+    "corrected_2025_12_31_close": 2848.4576822916665,
+    "2026_01_01_close": 2860.7060546875,
+    "return_before_pct": -33.046666564576824,
+    "return_after_pct": 0.4300001531347686,
+    "original_source_backed_up": true,
+    "normalization_idempotent": true,
+    "official_daily_bhavcopy_downloaded": false,
+    "event_return_mask_removed": true
+  },
+  "verification": {
+    "automated_tests": {
+      "passed": 35,
+      "failed": 0
+    },
+    "dashboard_display_checks": {
+      "passed": 57,
+      "stocks_sampled": [
+        "ADANIENT",
+        "APOLLOHOSP",
+        "ITC"
+      ]
+    },
+    "pipeline_issues": 0,
+    "data_quality_issues": 0,
+    "data_quality_warnings": 0,
+    "price_end": "2026-11-04",
+    "stocks_covered": 50,
+    "walk_forward_evaluation_freshness": "ready",
+    "research_readiness": "incomplete_pending_human_news_labels_and_future_vulnerability_outcomes",
+    "real_browser_test": "not_performed",
+    "windows_scheduler_test": "not_performed",
+    "historical_price_integrity": {
+      "status": "passed_with_volume_caveat",
+      "stocks_audited": 50,
+      "wide_panel_rows": 2927,
+      "date_range": [
+        "2015-01-01",
+        "2026-11-04"
+      ],
+      "missing_files": 0,
+      "duplicate_dates": 0,
+      "ohlc_invariant_violations": 0,
+      "raw_wide_close_mismatches": 0,
+      "large_return_events": [
+        "ADANIENT 2015-06-03 (-38.75%; corporate action)",
+        "TMPV 2025-10-14 (-40.15%; corporate action)"
+      ],
+      "zero_volume_rows": 266,
+      "zero_volume_dates": 17,
+      "volume_feature_impact": "not quantified; vsurge currently consumes source volume values"
+    },
+    "vulnerability_validation": {
+      "status": "descriptive_only_predictive_validation_pending",
+      "pledge_rows_mapped": 44,
+      "pledge_values_matching_promoter_share_ratio": 43,
+      "pledge_missing_constituents": 6,
+      "icicibank_promoter_ratio": "undefined_zero_promoter_holding",
+      "fo_ban_rows": 2175,
+      "fo_ban_coverage": [
+        "2019-01-01",
+        "2026-11-04"
+      ],
+      "circuit_frequency_source": "missing",
+      "future_outcome_rows_completed": 0,
+      "future_outcome_rows_pending": 150,
+      "rank_sensitivity_spearman": {
+        "pledge_heavy": 0.995863,
+        "ban_heavy": 0.999711,
+        "circuit_heavy": 0.997114
+      },
+      "predictive_validity": "not established"
+    },
+    "pipeline_check_issues": 0,
+    "compileall": "passed"
+  }
+}

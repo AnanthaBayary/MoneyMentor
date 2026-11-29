@@ -1,0 +1,5 @@
+date,holiday,segment_scope,evidence
+2026-01-15,Municipal Corporation Election - Maharashtra,NSE equity (CM) closed,"NSE 2026 holiday list (as republished by multiple brokers, checked 2026-11-05); official CM bhavcopy and PR archive both return 404; 50/50 vendor rows flat OHLC with zero volume"
+2026-05-01,Maharashtra Day,NSE equity (CM) closed,"NSE 2026 holiday list (as republished by multiple brokers, checked 2026-11-05); official CM bhavcopy and PR archive both return 404; 49/50 vendor rows flat OHLC with zero volume"
+2026-05-28,Bakri Id (Id-Ul-Zuha),NSE equity (CM) closed,"NSE 2026 holiday list (as republished by multiple brokers, checked 2026-11-05); official CM bhavcopy and PR archive both return 404; 50/50 vendor rows flat OHLC with zero volume"
+2026-06-26,Muharram,NSE equity (CM) closed,"NSE 2026 holiday list (as republished by multiple brokers, checked 2026-11-05); official CM bhavcopy and PR archive both return 404; 50/50 vendor rows flat OHLC with zero volume"

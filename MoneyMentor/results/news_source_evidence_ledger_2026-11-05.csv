@@ -1,0 +1,11 @@
+sample_row,ticker,status,finding,source_type,web_reference,source_url
+11,ICICIBANK,INSPECTED,Investment agreement for up to 15% equity in IDRCL.,SEC Form 6-K,turn410811view1,https://www.sec.gov/Archives/edgar/data/1103838/000095010326014552/dp253933_6k.htm
+17,SBILIFE,INSPECTED,10-Aug-2021 company clarification ties Super Suraksha disclosure to Supreme Court order; review petition dismissed 22-Sep-2021.,Official SBI Life PDF and Supreme Court order,turn918568search22; turn918568search0,https://www.sbilife.co.in/documents/20118/865643/clarification-on-the-exchange-query-dated-august-9-2021.pdf/3cac593a-47b3-c07f-b39e-34cd0f3ce0e3?download=true
+18,HDFCLIFE,INSPECTED,GST order received 25-Apr-2024; company stated appeal would be filed.,Official HDFC Life PDF,turn410811view0,https://www.hdfclife.com/content/dam/hdfclifeinsurancecompany/documents/investor-relations/stock-exchange-disclosures/2024/April/Regulation-30-GST-Order.pdf
+24,ITC,INSPECTED,Quarterly financial-results media statement and presentation.,Official NSE PDF,turn165419view2,
+25,RELIANCE,INSPECTED,SEBI administrative warning under PIT Regulations relating to connected-person trading/compliance oversight.,Official NSE PDF,turn165419view3,
+31,KOTAKBANK,INSPECTED,Clarification concerning SEBI show-cause notice to group entity; not a final enforcement order against the bank.,Official company-hosted copy,turn105149search39,
+34,ICICIBANK,INSPECTED,GST show-cause notice for ₹229.14 crore plus interest and penalty.,ICICI disclosure / SEC Form 6-K,turn323215search3; turn323215search0,https://www.sec.gov/Archives/edgar/data/1103838/000095010326014552/dp253933_6k.htm
+40,DRREDDY,INSPECTED,US FDA Form 483 follow-up; facility inspection classification VAI.,Official NSE PDF,turn750173view1,
+69,JSWSTEEL,INSPECTED,Tendering existing subsidiary shares under proposed subsidiary buyback.,Official NSE PDF,turn750173view3,
+99,INDIGO,INSPECTED,ITAT allowed appeal and remitted tax issue to CIT(A) for fresh decision.,Official NSE PDF,turn750173view2,

@@ -1,0 +1,46 @@
+{
+  "checked_at": "2026-11-05T06:11:05+00:00",
+  "stocks_expected": 50,
+  "stocks_audited": 50,
+  "wide_panel": {
+    "rows": 2927,
+    "columns": 50,
+    "start": "2015-01-01",
+    "end": "2026-11-04"
+  },
+  "missing_files": [],
+  "duplicate_date_tickers": [],
+  "ohlc_invariant_violations": 0,
+  "ohlc_violation_examples": [],
+  "large_abs_daily_returns_gt_35pct": [
+    {
+      "ticker": "ADANIENT",
+      "date": "2015-06-03",
+      "return_pct": -38.75
+    },
+    {
+      "ticker": "TMPV",
+      "date": "2025-10-14",
+      "return_pct": -40.15
+    }
+  ],
+  "wide_raw_close_mismatches": [],
+  "volume_integrity": {
+    "zero_volume_rows": 266,
+    "zero_volume_dates": 17,
+    "zero_volume_dates_with_at_least_40_of_50_stocks": {
+      "2025-03-18": 49,
+      "2026-01-15": 50,
+      "2026-05-01": 49,
+      "2026-05-28": 50,
+      "2026-06-26": 50
+    },
+    "missing_volume_values": 0,
+    "negative_volume_values": 0,
+    "interpretation": "Zero-volume observations are retained for price continuity but are unverified volume, not confirmed zero trading. Five dates have at least 49 of 50 constituents with zero volume and flat OHLC; exclude or mask these records in volume-derived features unless verified against exchange data."
+  },
+  "issues": [],
+  "status": "passed_with_volume_caveat",
+  "interpretation": "Price fields and raw-to-wide close alignment pass the tested invariants. Large returns are limited to documented ADANIENT and TMPV corporate-action events, which remain masked. Vendor zero-volume placeholders remain a volume-data limitation."
+}
+Wrote results/historical_price_integrity_audit_2026-11-05.json and results/historical_price_coverage_by_stock_2026-11-05.csv

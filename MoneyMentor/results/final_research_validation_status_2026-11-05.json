@@ -1,0 +1,59 @@
+{
+  "as_of": "2026-11-05",
+  "nse_volume_reconciliation": {
+    "status": "not_downloaded_network_blocked",
+    "observations": 266,
+    "dates": 17,
+    "official_bhavcopy_rows_confirmed": 0,
+    "reason": "The execution environment cannot resolve/reach nsearchives.nseindia.com. Official NSE archive files were not substituted with third-party data."
+  },
+  "circuit_frequency": {
+    "status": "not_downloaded_network_blocked",
+    "target_sessions": 252,
+    "official_daily_pr_bh_reports_downloaded": 0,
+    "score_rebuilt": false,
+    "reason": "Daily NSE PR BH price-band-hit archives unavailable from this execution environment."
+  },
+  "vulnerability_score": {
+    "status": "preserved_not_rebuilt",
+    "reason": "Three-signal score cannot be rebuilt without complete official circuit-hit data. Pledge source has 43 verified values, six absent rows and one undefined promoter-share ratio.",
+    "future_outcomes": {
+      "expected": 150,
+      "completed": 0,
+      "pending": 150
+    }
+  },
+  "news_review": {
+    "status": "assistant_adjudication_complete_human_review_pending",
+    "rows": 105,
+    "previous_disagreements_reviewed": 22,
+    "source_pdf_followups": 10,
+    "human_verified": 0,
+    "pending_human_review": 105,
+    "workbook": "results/news_assistant_review_recommendations.xlsx"
+  },
+  "model_refresh": {
+    "status": "completed",
+    "volume_feature_corrected": true,
+    "volatility_horizons": [
+      "short_20d",
+      "medium_63d",
+      "long_126d"
+    ],
+    "event_horizons": [
+      "short_20d",
+      "medium_63d",
+      "long_126d"
+    ],
+    "asof_forecasts_refreshed": true,
+    "asof_price_date": "2026-11-04",
+    "model_c_gate_closed_for_all_six_tasks": true
+  },
+  "verification": {
+    "automated_tests": "39 passed, 0 failed",
+    "dashboard_display_checks": "57 passed",
+    "pipeline_issues": 0,
+    "data_quality_stocks": 50,
+    "data_quality_issues": 0
+  }
+}

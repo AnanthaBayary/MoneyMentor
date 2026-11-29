@@ -1,0 +1,60 @@
+{
+  "checked_at": "2026-11-05T06:55:00+00:00",
+  "status": "partially_completed_with_external_dependencies",
+  "nse_volume_verification": {
+    "vendor_zero_volume_rows": 266,
+    "affected_dates": 17,
+    "flat_ohlc_rows": 266,
+    "official_bhavcopy_rows_reconciled": 0,
+    "status": "prepared_not_downloaded_network_unavailable",
+    "tool": "tools/reconcile_nse_sources.py --task volume"
+  },
+  "circuit_frequency": {
+    "official_source_identified": "NSE daily PR ZIP BH price-band-hit report",
+    "source_semantics": "Securities that hit their price bands during the day; symbol, series, security, high/low and index flag",
+    "target_window_sessions": 252,
+    "official_sessions_downloaded": 0,
+    "status": "source_identified_download_pending_network_unavailable",
+    "tool": "tools/reconcile_nse_sources.py --task circuit --sessions 252",
+    "score_rebuild_tool": "tools/rebuild_vulnerability_score_from_official_sources.py"
+  },
+  "news_review": {
+    "records": 105,
+    "assistant_recommendations_prepared": 105,
+    "differences_from_original_reviewer_category": 22,
+    "human_verified": 0,
+    "status": "assistant_review_prepared_human_confirmation_pending",
+    "workbook": "results/news_assistant_review_recommendations.xlsx",
+    "csv_all": "results/news_assistant_review_recommendations_105.csv",
+    "csv_disagreements": "results/news_assistant_review_disagreements_22.csv",
+    "official_attachments_opened": 2
+  },
+  "prospective_vulnerability_outcomes": {
+    "score_date": "2026-11-04",
+    "stocks": 50,
+    "horizons_trading_sessions": [
+      20,
+      63,
+      126
+    ],
+    "expected_rows": 150,
+    "completed_rows": 0,
+    "pending_rows": 150,
+    "status": "waiting_for_future_data"
+  },
+  "software_verification": {
+    "compileall": "passed",
+    "automated_tests": {
+      "passed": 39,
+      "failed": 0
+    },
+    "pipeline_issues": 0,
+    "data_quality": {
+      "stocks": 50,
+      "issues": 0,
+      "warnings": 0,
+      "status": "ok"
+    }
+  },
+  "environment_limitation": "Outbound network access is unavailable in this execution environment; live NSE archive downloads were not attempted successfully. All unresolved source downloads are explicitly marked pending rather than treated as zero or verified."
+}

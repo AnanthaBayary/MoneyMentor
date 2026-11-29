@@ -1,0 +1,12 @@
+# Streamlit theme for MoneyMentor. Colours match app/dashboard.py and the chart palette in src/dashboard/data_access.py.
+# Streamlit reads this file when it is started from the project root (python start.py or streamlit run app/dashboard.py).
+[theme]
+base = "dark"
+primaryColor = "#42C6AE"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#111D2E"
+textColor = "#E8EEF7"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false

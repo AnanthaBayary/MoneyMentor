@@ -1,0 +1,40 @@
+{
+  "price_end": "2026-11-04",
+  "forecast_rows": 50,
+  "min_test_rows_vol_short_20d": {
+    "stock": "JIOFIN",
+    "rows": 105
+  },
+  "min_test_rows_event_short_20d": {
+    "stock": "JIOFIN",
+    "rows": 75
+  },
+  "min_test_rows_vol_medium_63d": {
+    "stock": "JIOFIN",
+    "rows": 96
+  },
+  "min_test_rows_event_medium_63d": {
+    "stock": "JIOFIN",
+    "rows": 66
+  },
+  "min_test_rows_vol_long_126d": {
+    "stock": "JIOFIN",
+    "rows": 84
+  },
+  "min_test_rows_event_long_126d": {
+    "stock": "JIOFIN",
+    "rows": 54
+  },
+  "connectedness_sector_last_window_end": "2026-11-04",
+  "connectedness_stock_last_window_end": "2026-11-04",
+  "news_model_gate_recomputed": {
+    "vol_short_20d": false,
+    "vol_medium_63d": false,
+    "vol_long_126d": false,
+    "event_short_20d": false,
+    "event_medium_63d": false,
+    "event_long_126d": false
+  },
+  "issues_count": 0
+}
+No issues found.

@@ -1,0 +1,153 @@
+{
+  "run_date": "2026-11-05",
+  "price_data_end": "2026-11-04",
+  "volume_feature_fix": "non-positive/non-finite volumes excluded from vsurge; raw OHLCV unchanged",
+  "walk_forward": {
+    "test_start_year": 2020,
+    "volatility": [
+      {
+        "horizon": "short_20d",
+        "selected_model": "A_HAR_ols",
+        "n": 16311,
+        "MAE": 7.574002957355473,
+        "RMSE": 12.004178410120623,
+        "QLIKE": 0.2866208264401239
+      },
+      {
+        "horizon": "medium_63d",
+        "selected_model": "A_HAR_ols",
+        "n": 15861,
+        "MAE": 6.770291880178502,
+        "RMSE": 10.6627904142124,
+        "QLIKE": 0.2349718202108747
+      },
+      {
+        "horizon": "long_126d",
+        "selected_model": "A_HAR_ols",
+        "n": 15261,
+        "MAE": 6.161121463338469,
+        "RMSE": 8.745117209770752,
+        "QLIKE": 0.1599904177345455
+      }
+    ],
+    "extreme_event": [
+      {
+        "horizon": "short_20d",
+        "selected_model": "B_logit",
+        "n": 16222,
+        "event_rate": 0.2111330292195783,
+        "ROC_AUC": 0.649445210984098,
+        "PR_AUC": 0.3214550858896909,
+        "Brier": 0.1592078433569871,
+        "ECE": 0.0152104966880094
+      },
+      {
+        "horizon": "medium_63d",
+        "selected_model": "B_logit",
+        "n": 15772,
+        "event_rate": 0.4850367740299264,
+        "ROC_AUC": 0.650854919986545,
+        "PR_AUC": 0.6198504383343164,
+        "Brier": 0.2350589437388613,
+        "ECE": 0.0433414937650865
+      },
+      {
+        "horizon": "long_126d",
+        "selected_model": "B_logit",
+        "n": 15172,
+        "event_rate": 0.7016873187450566,
+        "ROC_AUC": 0.6848308090960704,
+        "PR_AUC": 0.83572728335089,
+        "Brier": 0.1987005858026381,
+        "ECE": 0.0692224733031008
+      }
+    ]
+  },
+  "news_model_gate": [
+    {
+      "task": "vol_short_20d",
+      "use_model_c": false,
+      "metric": "QLIKE C minus B (negative = news better)",
+      "difference": -0.0012494668937976,
+      "ci95_low": -0.0114938975847694,
+      "ci95_high": 0.0085367308646486,
+      "interpretation": "no reliable difference"
+    },
+    {
+      "task": "vol_medium_63d",
+      "use_model_c": false,
+      "metric": "QLIKE C minus B (negative = news better)",
+      "difference": -0.0215778719003227,
+      "ci95_low": -0.0940559144687707,
+      "ci95_high": 0.0259785798927653,
+      "interpretation": "no reliable difference"
+    },
+    {
+      "task": "vol_long_126d",
+      "use_model_c": false,
+      "metric": "QLIKE C minus B (negative = news better)",
+      "difference": 0.0118275440454385,
+      "ci95_low": -0.0416792228492186,
+      "ci95_high": 0.057470240869365,
+      "interpretation": "no reliable difference"
+    },
+    {
+      "task": "event_short_20d",
+      "use_model_c": false,
+      "metric": "Brier C minus B (negative = news better)",
+      "difference": 0.0031363357861292,
+      "ci95_low": 0.0014586605378326,
+      "ci95_high": 0.0050757417520557,
+      "interpretation": "news worse"
+    },
+    {
+      "task": "event_medium_63d",
+      "use_model_c": false,
+      "metric": "Brier C minus B (negative = news better)",
+      "difference": 0.0118788534714613,
+      "ci95_low": -0.0005413866082567,
+      "ci95_high": 0.0228967101881408,
+      "interpretation": "no reliable difference"
+    },
+    {
+      "task": "event_long_126d",
+      "use_model_c": false,
+      "metric": "Brier C minus B (negative = news better)",
+      "difference": 0.0121471172612702,
+      "ci95_low": 0.0051518429736666,
+      "ci95_high": 0.0214819447694276,
+      "interpretation": "news worse"
+    }
+  ],
+  "news_review": {
+    "records": 105,
+    "assistant_recommendations_reviewed": 105,
+    "previous_disagreements_adjudicated": 22,
+    "source_documents_still_required": 10,
+    "human_verified": 0,
+    "human_review_pending": 105
+  },
+  "vulnerability": {
+    "score_rebuilt": false,
+    "reason": "official NSE circuit-hit archive data not downloaded; original source provenance incomplete; promoter pledge snapshot has 6 absent rows and 1 undefined promoter ratio",
+    "future_outcome_rows": 150,
+    "future_outcome_completed": 0
+  },
+  "NSE_reconciliation": {
+    "zero_volume_records": 266,
+    "zero_volume_dates": 17,
+    "official_bhavcopy_reconciled": false,
+    "circuit_price_band_history_downloaded": false,
+    "reason": "outbound network/DNS access to nsearchives.nseindia.com is unavailable in this execution environment"
+  },
+  "model_outputs": {
+    "asof_forecasts_refreshed": true,
+    "asof_price_date": "2026-11-04",
+    "news_model_used_for_dashboard": false
+  },
+  "important_caveats": [
+    "Model C metrics are exploratory because announcement labels remain unverified by a human reviewer.",
+    "Future vulnerability outcome metrics are withheld until the 20/63/126-session windows have elapsed.",
+    "Do not replace the descriptive vulnerability score with a partial two-signal score."
+  ]
+}

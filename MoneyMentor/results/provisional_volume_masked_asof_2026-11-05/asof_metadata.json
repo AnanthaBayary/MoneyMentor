@@ -1,0 +1,156 @@
+{
+  "asof_price_date": "2026-11-04",
+  "run_date": "2026-11-05",
+  "days_since_last_price": 1,
+  "models": {
+    "vol_short_20d": {
+      "feature_set": "A",
+      "train_rows": 25201,
+      "interval_80pct_ratio": [
+        0.6306524201002183,
+        1.3951949576385307
+      ]
+    },
+    "vol_medium_63d": {
+      "feature_set": "A",
+      "train_rows": 24751,
+      "interval_80pct_ratio": [
+        0.6752273610766364,
+        1.288871914782462
+      ]
+    },
+    "vol_long_126d": {
+      "feature_set": "A",
+      "train_rows": 24151,
+      "interval_80pct_ratio": [
+        0.6836863765351454,
+        1.2313960364303151
+      ]
+    },
+    "event_short_20d": {
+      "feature_set": "B",
+      "train_rows": 23704,
+      "base_event_rate_train": 0.21215828552143098
+    },
+    "event_medium_63d": {
+      "feature_set": "B",
+      "train_rows": 23254,
+      "base_event_rate_train": 0.507138556807431
+    },
+    "event_long_126d": {
+      "feature_set": "B",
+      "train_rows": 22654,
+      "base_event_rate_train": 0.7374856537476825
+    }
+  },
+  "evaluation_data_end": {
+    "volatility_short_20d": "2026-10-05",
+    "volatility_medium_63d": "2026-07-30",
+    "volatility_long_126d": "2026-05-07",
+    "extreme_event_short_20d": "2026-10-05",
+    "extreme_event_medium_63d": "2026-07-30",
+    "extreme_event_long_126d": "2026-05-07"
+  },
+  "event_target_quality": {
+    "short_20d": {
+      "event_rate": 0.2111330292195783,
+      "warning": "usable event rate"
+    },
+    "medium_63d": {
+      "event_rate": 0.4850367740299264,
+      "warning": "elevated event rate; interpret calibration with care"
+    },
+    "long_126d": {
+      "event_rate": 0.7016873187450566,
+      "warning": "high event rate; ranking is more informative than calibration"
+    }
+  },
+  "universe_note": "This study applies the current Nifty 50 constituent universe retrospectively; historical index membership changes are not reconstructed.",
+  "news_model_gate": {
+    "vol_short_20d": false,
+    "vol_medium_63d": false,
+    "vol_long_126d": false,
+    "event_short_20d": false,
+    "event_medium_63d": false,
+    "event_long_126d": false
+  },
+  "news_model_gate_detail": {
+    "vol_short_20d": {
+      "use_model_c": false,
+      "metric": "QLIKE C minus B (negative = news better)",
+      "diff": -0.0011320691740607,
+      "ci95": [
+        -0.0055987730278874,
+        0.0034208063473642
+      ],
+      "result": "no reliable difference"
+    },
+    "vol_medium_63d": {
+      "use_model_c": false,
+      "metric": "QLIKE C minus B (negative = news better)",
+      "diff": 0.0124710230996822,
+      "ci95": [
+        0.004828196018235,
+        0.0201409516131433
+      ],
+      "result": "news worse"
+    },
+    "vol_long_126d": {
+      "use_model_c": false,
+      "metric": "QLIKE C minus B (negative = news better)",
+      "diff": 0.0226325386480597,
+      "ci95": [
+        0.0081630857873355,
+        0.0395926170914404
+      ],
+      "result": "news worse"
+    },
+    "event_short_20d": {
+      "use_model_c": false,
+      "metric": "Brier C minus B (negative = news better)",
+      "diff": 0.0028273200296494,
+      "ci95": [
+        0.0008982764502449,
+        0.0045289680609543
+      ],
+      "result": "news worse"
+    },
+    "event_medium_63d": {
+      "use_model_c": false,
+      "metric": "Brier C minus B (negative = news better)",
+      "diff": 0.0094990243071473,
+      "ci95": [
+        0.0024831595115636,
+        0.018768486401115
+      ],
+      "result": "news worse"
+    },
+    "event_long_126d": {
+      "use_model_c": false,
+      "metric": "Brier C minus B (negative = news better)",
+      "diff": 0.0079066185130513,
+      "ci95": [
+        0.0021120983350207,
+        0.0149669898356424
+      ],
+      "result": "news worse"
+    }
+  },
+  "news_evaluation_present": true,
+  "news_features_file_present": true,
+  "connectedness_window_end": "2026-11-04",
+  "connectedness_stale": false,
+  "fo_ban_file_last_date": "2026-11-04",
+  "fo_ban_covers_asof": true,
+  "stocks_with_stale_price": [],
+  "flag_rules": {
+    "rising_volatility": "21d realized vol > 1.5x the stock's own trailing-year median of 21d vol",
+    "extreme_move_activity": ">= 2 daily moves beyond 3 sigma (own trailing-252d std) in the last 21 trading days",
+    "elevated_event_probability": "20d extreme-event probability in the top decile of the Nifty-50 cross-section",
+    "deep_drawdown": "close more than 25% below its trailing-252d high",
+    "high_transmission_exposure": "net volatility transmitter in the top decile in the latest stock-level connectedness window"
+  },
+  "event_prob_top_decile_threshold_short": 0.34936155045513684,
+  "n_stocks": 50,
+  "stocks_missing_latest_features": []
+}

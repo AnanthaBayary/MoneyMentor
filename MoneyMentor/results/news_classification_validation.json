@@ -1,0 +1,251 @@
+{
+  "created_at": "2026-11-05T18:45:18+05:30",
+  "status": "complete",
+  "sample_rows": 105,
+  "labelled_rows": 105,
+  "reviewed_rows": 105,
+  "unreviewed_rows": 0,
+  "pending_confirmation_rows": 0,
+  "sample_accuracy": 0.8095238095238095,
+  "sample_macro_precision": 0.9067676767676767,
+  "sample_macro_recall": 0.807070707070707,
+  "sample_macro_f1": 0.8171200997641263,
+  "per_class": {
+    "earnings": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1": 0.8,
+      "support": 9
+    },
+    "management": {
+      "precision": 0.8888888888888888,
+      "recall": 0.8888888888888888,
+      "f1": 0.8888888888888888,
+      "support": 9
+    },
+    "mna": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571,
+      "support": 8
+    },
+    "litigation": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1
+    },
+    "regulatory": {
+      "precision": 1.0,
+      "recall": 0.18181818181818182,
+      "f1": 0.3076923076923077,
+      "support": 11
+    },
+    "credit_rating": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1
+    },
+    "fund_raise": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571,
+      "support": 12
+    },
+    "dividend_action": {
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1": 0.9090909090909091,
+      "support": 5
+    },
+    "routine": {
+      "precision": 0.7454545454545455,
+      "recall": 0.9761904761904762,
+      "f1": 0.845360824742268,
+      "support": 42
+    },
+    "other": {
+      "precision": 0.6,
+      "recall": 0.8571428571428571,
+      "f1": 0.7058823529411764,
+      "support": 7
+    }
+  },
+  "confusion_matrix_counts": {
+    "earnings": {
+      "earnings": 6,
+      "management": 0,
+      "mna": 0,
+      "litigation": 0,
+      "regulatory": 0,
+      "credit_rating": 0,
+      "fund_raise": 0,
+      "dividend_action": 0,
+      "routine": 0,
+      "other": 0
+    },
+    "management": {
+      "earnings": 0,
+      "management": 8,
+      "mna": 0,
+      "litigation": 0,
+      "regulatory": 0,
+      "credit_rating": 0,
+      "fund_raise": 0,
+      "dividend_action": 0,
+      "routine": 1,
+      "other": 0
+    },
+    "mna": {
+      "earnings": 0,
+      "management": 0,
+      "mna": 6,
+      "litigation": 0,
+      "regulatory": 0,
+      "credit_rating": 0,
+      "fund_raise": 0,
+      "dividend_action": 0,
+      "routine": 0,
+      "other": 0
+    },
+    "litigation": {
+      "earnings": 0,
+      "management": 0,
+      "mna": 0,
+      "litigation": 1,
+      "regulatory": 0,
+      "credit_rating": 0,
+      "fund_raise": 0,
+      "dividend_action": 0,
+      "routine": 0,
+      "other": 0
+    },
+    "regulatory": {
+      "earnings": 0,
+      "management": 0,
+      "mna": 0,
+      "litigation": 0,
+      "regulatory": 2,
+      "credit_rating": 0,
+      "fund_raise": 0,
+      "dividend_action": 0,
+      "routine": 0,
+      "other": 0
+    },
+    "credit_rating": {
+      "earnings": 0,
+      "management": 0,
+      "mna": 0,
+      "litigation": 0,
+      "regulatory": 0,
+      "credit_rating": 1,
+      "fund_raise": 0,
+      "dividend_action": 0,
+      "routine": 0,
+      "other": 0
+    },
+    "fund_raise": {
+      "earnings": 0,
+      "management": 0,
+      "mna": 0,
+      "litigation": 0,
+      "regulatory": 0,
+      "credit_rating": 0,
+      "fund_raise": 9,
+      "dividend_action": 0,
+      "routine": 0,
+      "other": 0
+    },
+    "dividend_action": {
+      "earnings": 0,
+      "management": 0,
+      "mna": 0,
+      "litigation": 0,
+      "regulatory": 1,
+      "credit_rating": 0,
+      "fund_raise": 0,
+      "dividend_action": 5,
+      "routine": 0,
+      "other": 0
+    },
+    "routine": {
+      "earnings": 3,
+      "management": 1,
+      "mna": 2,
+      "litigation": 0,
+      "regulatory": 5,
+      "credit_rating": 0,
+      "fund_raise": 2,
+      "dividend_action": 0,
+      "routine": 41,
+      "other": 1
+    },
+    "other": {
+      "earnings": 0,
+      "management": 0,
+      "mna": 0,
+      "litigation": 0,
+      "regulatory": 3,
+      "credit_rating": 0,
+      "fund_raise": 1,
+      "dividend_action": 0,
+      "routine": 0,
+      "other": 6
+    }
+  },
+  "population_weighted_accuracy": 0.804648603153022,
+  "population_weighted_per_class": {
+    "earnings": {
+      "precision": 1.0,
+      "recall": 0.33319732517284356,
+      "f1": 0.4998469752099839
+    },
+    "management": {
+      "precision": 0.9341019738852335,
+      "recall": 0.8379810679434231,
+      "f1": 0.8834346372804948
+    },
+    "mna": {
+      "precision": 1.0,
+      "recall": 0.7145157135497165,
+      "f1": 0.8334898396123651
+    },
+    "litigation": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "regulatory": {
+      "precision": 1.0,
+      "recall": 0.11835434390214081,
+      "f1": 0.21165803941741948
+    },
+    "credit_rating": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "fund_raise": {
+      "precision": 1.0,
+      "recall": 0.6478618884305052,
+      "f1": 0.7863060526844963
+    },
+    "dividend_action": {
+      "precision": 0.9059374273086764,
+      "recall": 1.0,
+      "f1": 0.9506476071335948
+    },
+    "routine": {
+      "precision": 0.7726115699075315,
+      "recall": 0.9957069812314793,
+      "f1": 0.8700861430669531
+    },
+    "other": {
+      "precision": 0.6000000000000001,
+      "recall": 0.704446963130875,
+      "f1": 0.6480419516084516
+    }
+  },
+  "interpretation_note": "Metrics use only rows explicitly marked human_verified. Unweighted metrics describe this stratified review sample, not the full announcement population. Population-weighted metrics are estimates only when population_share is present and strata are correctly represented."
+}

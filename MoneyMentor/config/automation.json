@@ -1,0 +1,9 @@
+{
+  "run_time_ist": "18:30",
+  "weekdays_only": true,
+  "retrain_every_days": 30,
+  "scheduler_max_attempts": 3,
+  "ban_list": {"enabled": true},
+  "news": {"enabled": true, "start": "2019-01-01", "test_start": 2022},
+  "step_timeout_minutes": {"prices": 40, "ban_list": 60, "news_fetch": 240, "news_features": 60, "retrain": 120, "connectedness": 20, "asof": 30}
+}

@@ -1,0 +1,28 @@
+{
+  "checked_at": "2026-11-05T12:28:00+05:30",
+  "feature_change": "vsurge excludes non-positive/non-finite volume; raw OHLCV unchanged",
+  "walk_forward_refresh": {
+    "volatility": {
+      "short_20d": "completed",
+      "medium_63d": "completed",
+      "long_126d": "completed"
+    },
+    "extreme_event": {
+      "short_20d": "completed",
+      "medium_63d": "completed",
+      "long_126d": "completed"
+    },
+    "test_start_year": 2020,
+    "news_model_comparisons": "completed on news-covered subset; exploratory pending human labels",
+    "parallelization": "RandomForestRegressor n_jobs changed from 1 to -1 only; estimator settings unchanged"
+  },
+  "asof_pipeline": "completed with refreshed walk-forward outputs and intervals",
+  "asof_price_date": "2026-11-04",
+  "news_model_gate": "closed for all six tasks",
+  "previous_timed_out_attempts": "superseded by completed horizon-by-horizon runs",
+  "remaining_blockers": [
+    "official NSE archive downloads",
+    "human review of 105 news rows",
+    "future vulnerability outcomes"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-11-05T06:35:13+00:00",
+  "research_universe": "Fixed current Nifty 50 constituent universe; historical membership reconstruction is not required.",
+  "news_labels": {
+    "status": "incomplete",
+    "rows": 105,
+    "labelled_rows": 105,
+    "human_verified_rows": 0,
+    "pending_confirmation_rows": 105,
+    "invalid_labels": [],
+    "note": "Existing reviewer_category values are preserved. Only rows explicitly marked human_verified count as manual review."
+  },
+  "vulnerability_outcomes": {
+    "status": "incomplete",
+    "path": "results/vulnerability_outcomes.csv",
+    "rows": 150,
+    "completed_rows": 0,
+    "pending_rows": 150,
+    "errors": [],
+    "note": "Pending future windows are incomplete, not invalid. Predictive metrics require a complete, sourced 50-stock x 3-horizon panel."
+  },
+  "all_inputs_ready": false,
+  "next_steps": [
+    "Review each retained reviewer_category against the source announcement; set reviewer_status to human_verified only after checking that row, then run tools/news_sample_review.py --score results/news_classification_sample.csv.",
+    "After future 20/63/126-session windows have elapsed, refresh prices and run tools/build_vulnerability_outcomes.py followed by tools/validate_vulnerability_outcomes.py. Do not fill future values before the windows exist."
+  ]
+}

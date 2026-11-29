@@ -1,0 +1,88 @@
+{
+  "prepared_at": "2026-11-05",
+  "supersedes": "NSE volume / circuit / vulnerability rows of results/research_validation_closeout_summary_2026-11-05.json",
+  "holiday_correction": {
+    "dates": [
+      "2026-01-15",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26"
+    ],
+    "reason": "NSE equity-segment trading holidays; official CM bhavcopy and PR archive return 404 because no session occurred; vendor panel carries flat-OHLC zero-volume placeholder rows (49-50 of 50 stocks each).",
+    "confirmation": "NSE 2026 holiday list as republished by several brokers (secondary); attach the NSE holiday circular/page as primary evidence.",
+    "file": "data/reference/nse_trading_holidays.csv"
+  },
+  "nse_volume_reconciliation": {
+    "rows": 266,
+    "dates": 17,
+    "before": {
+      "official_confirmed": 60,
+      "download_failed_404": 199,
+      "symbol_not_found": 7
+    },
+    "after": {
+      "nse_holiday_no_session_vendor_placeholder": 199,
+      "vendor_zero_volume_placeholder_confirmed": 60,
+      "vendor_zero_volume_placeholder_confirmed_via_prior_symbol": 7
+    },
+    "unresolved": 0,
+    "note": "Alias matches (SHRIRAMFIN<-SRTRANSFIN, ETERNAL<-ZOMATO, TMPV<-TATAMOTORS) rest on documented NSE symbol changes; vendor vs NSE close is shown for inspection but not used as a gate because vendor rows are stale/adjusted."
+  },
+  "circuit_frequency": {
+    "before": {
+      "sessions_requested": 252,
+      "sessions_with_official_report": 248,
+      "coverage_pct": 98.41,
+      "blocked_rebuild": true,
+      "upper_lower_hit_columns": "all zero (bug: H/L not parsed)"
+    },
+    "after": {
+      "true_sessions": 248,
+      "sessions_with_official_report": 248,
+      "coverage_pct": 100.0,
+      "window": [
+        "2025-11-03",
+        "2026-11-04"
+      ],
+      "upper_hits": 126,
+      "lower_hits": 108,
+      "hit_days_total": 229
+    },
+    "target_252_true_sessions": "needs the 4 NSE PR files immediately before 2025-11-03; run on a networked machine: python tools/reconcile_nse_sources.py --task circuit --sessions 252"
+  },
+  "vulnerability_score": {
+    "review_artifact": "results/vulnerability_scores_official_248_sessions_unattested.csv",
+    "complete_scores": 43,
+    "incomplete_scores": 7,
+    "incomplete_tickers": {
+      "not_in_pledge_export": [
+        "ETERNAL",
+        "HDFCLIFE",
+        "INDIGO",
+        "JIOFIN",
+        "NESTLEIND",
+        "SBILIFE"
+      ],
+      "promoter_ratio_undefined": [
+        "ICICIBANK"
+      ]
+    },
+    "ban_component_in_window": "0 for all 50 stocks, so z_ban is constant and the score reduces to pledge + circuit in this window",
+    "vs_saved_score": {
+      "spearman_on_43": 0.217,
+      "top10_overlap": "6/10",
+      "reason": "saved ban_list_freq (e.g. ADANIENT 63) is a count over the whole gappy ban file (years present: 2019, 2020, 2025, 2026); saved circuit source is undocumented"
+    },
+    "applied_to_dashboard": false,
+    "saved_score_file_changed": false,
+    "apply_gate": "refused: F&O ban-list completeness is UNATTESTED (no failed-dates ledger supplied; 47 of 248 sessions have no ban row)"
+  },
+  "still_blocked_by_provenance": [
+    "Pledge values for ETERNAL, HDFCLIFE, INDIGO, JIOFIN, NESTLEIND, SBILIFE (absent from the NSE pledged-data export; absence is not zero pledge)",
+    "ICICIBANK promoter-share pledge ratio (no promoter holding: undefined, not zero)",
+    "F&O ban-list completeness attestation / failed-dates ledger",
+    "Human verification of 105 news labels; 150 prospective outcomes (future sessions)",
+    "Primary-source copy of the NSE holiday circular"
+  ],
+  "tests": "42 passed, 0 failed (3 new regression tests; 1 pandas-3 stack() assumption in an existing test made version-robust)"
+}

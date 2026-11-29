@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+logs/*.log
+logs/*.lock
+.venv/
+.DS_Store

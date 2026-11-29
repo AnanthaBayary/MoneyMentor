@@ -1,0 +1,6 @@
+{
+  "status": "ok",
+  "returncode": 0,
+  "stdout": "columns seen in raw records: ['an_dt', 'attFileSize', 'attchmntFile', 'attchmntText', 'bflag', 'csvName', 'desc', 'difference', 'dt', 'exchdisstime', 'fileSize', 'hasXbrl', 'old_new', 'orgid', 'seq_id', 'smIndustry', 'sm_isin', 'sm_name', 'sort_date', 'symbol']\ntimestamps: exchdisstime is later than an_dt for 4% of records (median lag 0.00h, 95th pct 0.01h, earlier in 0%); using the later one\ndashboard script executed; streamlit calls: 54 | pyplot calls: 4 | dataframe calls: 11\n",
+  "stderr": ""
+}

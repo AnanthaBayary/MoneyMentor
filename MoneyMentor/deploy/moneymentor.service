@@ -1,0 +1,17 @@
+# systemd service: starts the dashboard AND the daily data job at boot and restarts them if they stop.
+# Edit User and the two paths if your server user is not "ubuntu" (DigitalOcean uses "root", so use /root/ui1).
+[Unit]
+Description=MoneyMentor dashboard and daily data job
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/ui1
+Environment=TZ=Asia/Kolkata
+ExecStart=/home/ubuntu/ui1/.venv/bin/python start.py --headless
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

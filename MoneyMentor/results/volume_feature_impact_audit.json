@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-11-05T18:26:56+05:30",
+  "treatment": "Non-positive and non-finite volume are treated as missing only in vsurge calculation; raw OHLCV is unchanged.",
+  "zero_volume_cells": 266,
+  "zero_volume_dates": 17,
+  "stocks_with_zero_volume": 50,
+  "zero_volume_rows_with_flat_ohlc": 266,
+  "zero_volume_rows_with_nonflat_ohlc": 0,
+  "dates_with_at_least_49_zero_volume_constituents": {
+    "2025-03-18": 49,
+    "2026-01-15": 50,
+    "2026-05-01": 49,
+    "2026-05-28": 50,
+    "2026-06-26": 50
+  },
+  "missing_volume_cells_from_date_alignment_or_source": 6733,
+  "dates_with_any_missing_volume": 2131,
+  "stocks_with_any_missing_volume": 6,
+  "stocks_audited": 50,
+  "total_vsurge_changed_rows": 17806,
+  "stocks_with_vsurge_changes": 50,
+  "mean_abs_vsurge_change_across_stocks": 0.004039776456322701,
+  "limitations": [
+    "Zero volume is treated as unverified/missing, not proof of no trade. The 6,733 NaN cells are pre-existing absent stock-date observations introduced by aligning the constituent histories on a common calendar and are not counted as zero-volume rows.",
+    "No official NSE bhavcopy was supplied to verify the affected rows.",
+    "Model performance changes must be evaluated from the refreshed walk-forward outputs; feature changes alone do not establish better predictive performance."
+  ],
+  "by_stock_csv": "results\\volume_feature_impact_by_stock.csv",
+  "zero_observation_csv": "results\\zero_volume_observations_audit.csv"
+}

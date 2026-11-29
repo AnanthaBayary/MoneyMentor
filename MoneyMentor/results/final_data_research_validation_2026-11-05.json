@@ -1,0 +1,59 @@
+{
+  "audit_date": "2026-11-05",
+  "price_data_end": "2026-11-04",
+  "historical_prices": {
+    "universe_stocks": 50,
+    "wide_panel_rows": 2927,
+    "wide_panel_start": "2015-01-01",
+    "wide_panel_end": "2026-11-04",
+    "missing_raw_files": 0,
+    "duplicate_dates": 0,
+    "ohlc_invariant_violations": 0,
+    "raw_to_wide_close_mismatches": 0,
+    "documented_large_return_outliers": 2,
+    "full_history_from_2015_stocks": 44,
+    "shorter_listing_history_stocks": ["INDIGO", "HDFCLIFE", "SBILIFE", "MAXHEALTH", "ETERNAL", "JIOFIN"]
+  },
+  "volume_feature": {
+    "zero_volume_rows": 266,
+    "zero_volume_dates": 17,
+    "zero_volume_rows_flat_ohlc": 266,
+    "zero_volume_rows_nonflat_ohlc": 0,
+    "vsurge_changed_stock_date_rows": 17806,
+    "feature_code_masks_nonpositive_and_nonfinite_volume": true,
+    "raw_ohlcv_modified": false,
+    "official_nse_bhavcopy_reconciliation": "not performed",
+    "walk_forward_refresh": "timed out; production evaluation files preserved; provisional as-of run stored separately"
+  },
+  "vulnerability_score": {
+    "pledge_source_rows_mapped": 44,
+    "pledge_values_matching_promoter_share_ratio": 43,
+    "promoter_ratio_undefined": ["ICICIBANK"],
+    "not_present_in_snapshot_export": ["ETERNAL", "HDFCLIFE", "INDIGO", "JIOFIN", "NESTLEIND", "SBILIFE"],
+    "fo_ban_rows": 2175,
+    "fo_ban_unique_dates": 703,
+    "fo_ban_date_range": ["2019-01-01", "2026-11-04"],
+    "circuit_frequency_source": "missing from supplied project archive",
+    "sensitivity_spearman": {"pledge_heavy": 0.995863, "ban_heavy": 0.999711, "circuit_heavy": 0.997114},
+    "sensitivity_top10_overlap": {"pledge_heavy": "9/10", "ban_heavy": "10/10", "circuit_heavy": "9/10"},
+    "prospective_outcomes_completed": 0,
+    "prospective_outcomes_expected": 150,
+    "predictive_validity": "not established; descriptive score only"
+  },
+  "news_review": {
+    "sample_rows": 105,
+    "raw_nse_records_matched": 105,
+    "assistant_audit_disagreements": 22,
+    "human_verified_rows": 0,
+    "manual_accuracy_metrics": "not calculated"
+  },
+  "verification": {
+    "automated_tests_passed": 36,
+    "automated_tests_failed": 0,
+    "dashboard_display_checks_passed": 57,
+    "data_quality_issues": 0,
+    "pipeline_check_issues": 0,
+    "historical_price_integrity_status": "passed_with_volume_caveat",
+    "research_validation_status": "partially_complete; human review, circuit provenance, prospective outcomes, NSE volume reconciliation and walk-forward refresh remain pending"
+  }
+}

@@ -1,0 +1,3 @@
+reviewed rows: 0 of 105
+
+No human-verified labels found. Existing reviewer_category values were preserved; 105 rows remain pending confirmation. No manual-review metrics calculated. Report: /mnt/data/trent_work/MoneyMentor_Final_Project_2026-11-05/results/news_classification_validation.json
