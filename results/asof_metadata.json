@@ -15,7 +15,7 @@
       "feature_set": "A",
       "train_rows": 24901,
       "interval_80pct_ratio": [
-        0.6759198761501325,
+        0.6759198761501326,
         1.2883910598611508
       ]
     },
@@ -23,7 +23,7 @@
       "feature_set": "A",
       "train_rows": 24301,
       "interval_80pct_ratio": [
-        0.6839392721584708,
+        0.6839392721584707,
         1.230267089346116
       ]
     },
@@ -53,7 +53,7 @@
   },
   "event_target_quality": {
     "short_20d": {
-      "event_rate": 0.2124358661128756,
+      "event_rate": 0.21243586611287565,
       "warning": "usable event rate"
     },
     "medium_63d": {
@@ -78,60 +78,60 @@
     "vol_short_20d": {
       "use_model_c": false,
       "metric": "QLIKE C minus B (negative = news better)",
-      "diff": -0.0012642367297043,
+      "diff": -0.001264236729704381,
       "ci95": [
-        -0.0056769109149065,
-        0.0032892567896389
+        -0.005676910914906544,
+        0.0032892567896389718
       ],
       "result": "no reliable difference"
     },
     "vol_medium_63d": {
       "use_model_c": false,
       "metric": "QLIKE C minus B (negative = news better)",
-      "diff": 0.0122522155345726,
+      "diff": 0.012252215534572628,
       "ci95": [
-        0.0047314574586642,
-        0.0199225939255767
+        0.004731457458664265,
+        0.019922593925576722
       ],
       "result": "news worse"
     },
     "vol_long_126d": {
       "use_model_c": false,
       "metric": "QLIKE C minus B (negative = news better)",
-      "diff": 0.0223549364460219,
+      "diff": 0.022354936446021923,
       "ci95": [
-        0.0077963993186127,
-        0.0393265399193002
+        0.00779639931861273,
+        0.03932653991930027
       ],
       "result": "news worse"
     },
     "event_short_20d": {
       "use_model_c": false,
       "metric": "Brier C minus B (negative = news better)",
-      "diff": 0.0027156050823943,
+      "diff": 0.0027156050823943234,
       "ci95": [
-        0.0010353574043716,
-        0.0046927954763445
+        0.001035357404371614,
+        0.004692795476344545
       ],
       "result": "news worse"
     },
     "event_medium_63d": {
       "use_model_c": false,
       "metric": "Brier C minus B (negative = news better)",
-      "diff": 0.0093210572990869,
+      "diff": 0.009321057299086999,
       "ci95": [
-        0.0020107675283654,
-        0.0184499626861689
+        0.0020107675283654483,
+        0.018449962686168914
       ],
       "result": "news worse"
     },
     "event_long_126d": {
       "use_model_c": false,
       "metric": "Brier C minus B (negative = news better)",
-      "diff": 0.007855993955349,
+      "diff": 0.007855993955349028,
       "ci95": [
-        0.0021504295409951,
-        0.0146214526194978
+        0.0021504295409951676,
+        0.01462145261949782
       ],
       "result": "news worse"
     }
@@ -150,7 +150,7 @@
     "deep_drawdown": "close more than 25% below its trailing-252d high",
     "high_transmission_exposure": "net volatility transmitter in the top decile in the latest stock-level connectedness window"
   },
-  "event_prob_top_decile_threshold_short": 0.29281372003952927,
+  "event_prob_top_decile_threshold_short": 0.29281372003953005,
   "n_stocks": 50,
   "stocks_missing_latest_features": []
 }
