@@ -575,9 +575,6 @@ with tabs[2]:
 with tabs[3]:
     st.title("News & company events")
     st.caption(da.NEWS_NOTE)
-    gate = meta.get("news_model_gate", {})
-    if gate and not any(gate.values()):
-        st.info("Company announcements are shown for context. The news-augmented model is not used in current forecasts because evaluation did not show reliable improvement.")
     if not da.news_available():
         st.info("No news data is currently available in the local project data.")
     else:
@@ -606,7 +603,6 @@ with tabs[4]:
              ("Walk-forward evaluation end dates", meta.get("evaluation_data_end")), ("Model selection", meta.get("models")),
              ("News model gate", meta.get("news_model_gate"))]
     _stretch(st.dataframe, pd.DataFrame({"Item": [k for k, _ in items], "Value": [meta_value(v) for _, v in items]}), hide_index=True)
-    st.info(meta.get("universe_note", "The current Nifty 50 constituent universe is applied retrospectively; historical index membership is not reconstructed."))
     st.markdown("**Model evaluation**")
     vr, vc = da.vol_eval()
     if vr is not None:
