@@ -16,7 +16,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
 
@@ -38,12 +38,12 @@ jobs:
           json.dump(c, open(p, "w"), indent=2)
           PY
 
-      - name: Run the daily job (prices, quality check, F&O ban list, news, connectedness, forecasts)
-        timeout-minutes: 90
+      - name: Run the daily job (prices, quality check, F&O ban list, news, news-model re-evaluation when stale, connectedness, forecasts)
+        timeout-minutes: 300
         continue-on-error: true   # a failed download must not stop the commit below; failures are recorded in results/pipeline_status.json
         env:
           PYTHONUNBUFFERED: "1"
-        run: python src/automation/daily_job.py --only prices,data_quality,ban_list,asof_early,news_fetch,news_features,connectedness,asof,check
+        run: python src/automation/daily_job.py --only prices,data_quality,ban_list,asof_early,news_fetch,news_features,retrain_news,connectedness,asof,check
 
       - name: Commit refreshed data
         if: always()
