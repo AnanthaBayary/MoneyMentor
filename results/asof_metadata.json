@@ -1,7 +1,7 @@
 {
   "asof_price_date": "2026-11-27",
-  "run_date": "2026-11-29",
-  "days_since_last_price": 2,
+  "run_date": "2026-11-30",
+  "days_since_last_price": 3,
   "models": {
     "vol_short_20d": {
       "feature_set": "A",
@@ -78,60 +78,60 @@
     "vol_short_20d": {
       "use_model_c": false,
       "metric": "QLIKE C minus B (negative = news better)",
-      "diff": -0.001264236729704381,
+      "diff": -0.001264236729704364,
       "ci95": [
-        -0.005676910914906544,
-        0.0032892567896389718
+        -0.005676910914906483,
+        0.003289256789639008
       ],
       "result": "no reliable difference"
     },
     "vol_medium_63d": {
       "use_model_c": false,
       "metric": "QLIKE C minus B (negative = news better)",
-      "diff": 0.012252215534572628,
+      "diff": 0.012252215534572803,
       "ci95": [
-        0.004731457458664265,
-        0.019922593925576722
+        0.004731457458664357,
+        0.01992259392557703
       ],
       "result": "news worse"
     },
     "vol_long_126d": {
       "use_model_c": false,
       "metric": "QLIKE C minus B (negative = news better)",
-      "diff": 0.022354936446021923,
+      "diff": 0.02235493644602205,
       "ci95": [
-        0.00779639931861273,
-        0.03932653991930027
+        0.007796399318612695,
+        0.0393265399193006
       ],
       "result": "news worse"
     },
     "event_short_20d": {
       "use_model_c": false,
       "metric": "Brier C minus B (negative = news better)",
-      "diff": 0.0027156050823943234,
+      "diff": 0.0027156050823812783,
       "ci95": [
-        0.001035357404371614,
-        0.004692795476344545
+        0.0010353574043427184,
+        0.0046927954763284424
       ],
       "result": "news worse"
     },
     "event_medium_63d": {
       "use_model_c": false,
       "metric": "Brier C minus B (negative = news better)",
-      "diff": 0.009321057299086999,
+      "diff": 0.009321057299086138,
       "ci95": [
-        0.0020107675283654483,
-        0.018449962686168914
+        0.0020107675283677854,
+        0.018449962686164213
       ],
       "result": "news worse"
     },
     "event_long_126d": {
       "use_model_c": false,
       "metric": "Brier C minus B (negative = news better)",
-      "diff": 0.007855993955349028,
+      "diff": 0.007855993955358215,
       "ci95": [
-        0.0021504295409951676,
-        0.01462145261949782
+        0.0021504295409950566,
+        0.014621452619511434
       ],
       "result": "news worse"
     }
@@ -140,7 +140,7 @@
   "news_features_file_present": true,
   "connectedness_window_end": "2026-11-27",
   "connectedness_stale": false,
-  "fo_ban_file_last_date": "2026-11-27",
+  "fo_ban_file_last_date": "2026-11-30",
   "fo_ban_covers_asof": true,
   "stocks_with_stale_price": [],
   "flag_rules": {

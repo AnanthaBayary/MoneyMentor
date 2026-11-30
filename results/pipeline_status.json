@@ -1,12 +1,12 @@
 {
   "last_run": {
-    "date": "2026-11-29",
-    "started": "2026-11-29T22:40:00+05:30",
+    "date": "2026-11-30",
+    "started": "2026-11-30T12:48:26+05:30",
     "steps": [
       {
         "name": "prices",
         "status": "ok",
-        "seconds": 41,
+        "seconds": 34,
         "retry_count": 0,
         "message": "-27)\nSUNPHARMA.NS: appended (last 2026-11-27)\nTCS.NS: appended (last 2026-11-27)\nTATACONSUM.NS: appended (last 2026-11-27)\nTMPV.NS: appended (last 2026-11-27)\nTATASTEEL.NS: appended (last 2026-11-27)\nTECHM.NS: appended (last 2026-11-27)\nTITAN.NS: appended (last 2026-11-27)\nTRENT.NS: appended; skipped_anchor_sessions_not_present (last 2026-11-27)\nULTRACEMCO.NS: appended (last 2026-11-27)\nWIPRO.NS: appended (last 2026-11-27)\n\n50/50 tickers are up to date; wide file (2942, 50), last date 2026-11-27"
       },
@@ -15,35 +15,42 @@
         "status": "ok",
         "seconds": 1,
         "retry_count": 0,
-        "message": "{\n  \"checked_at\": \"2026-11-29T17:10:41+00:00\",\n  \"n_stocks\": 50,\n  \"latest_raw_price_date\": \"2026-11-27\",\n  \"stale_stocks\": [],\n  \"anomalies\": {\n    \"missing_common_sessions\": [],\n    \"large_price_moves\": [],\n    \"volume_anomalies\": []\n  },\n  \"issues\": [],\n  \"warnings\": [],\n  \"status\": \"ok\"\n}"
+        "message": "{\n  \"checked_at\": \"2026-11-30T07:19:00+00:00\",\n  \"n_stocks\": 50,\n  \"latest_raw_price_date\": \"2026-11-27\",\n  \"stale_stocks\": [],\n  \"anomalies\": {\n    \"missing_common_sessions\": [],\n    \"large_price_moves\": [],\n    \"volume_anomalies\": []\n  },\n  \"issues\": [],\n  \"warnings\": [],\n  \"status\": \"ok\"\n}"
       },
       {
         "name": "ban_list",
         "status": "ok",
-        "seconds": 1,
+        "seconds": 3,
         "retry_count": 0,
-        "message": "Fetching ban list 28-11-2026 -> 29-11-2026\nTotal trading days in range: 0\nAlready fetched (skipping): 275\nRemaining to fetch: 0\nNothing new to fetch - all dates already cached."
+        "message": "Fetching ban list 28-11-2026 -> 30-11-2026\nTotal trading days in range: 1\nAlready fetched (skipping): 275\nRemaining to fetch: 1\n[1/1] Fetching ban list for 30-11-2026 ...\n\nDone. 2 new ban-list entries added.\nFailed/unavailable dates: 0\nSaved to: /home/runner/work/MoneyMentor/MoneyMentor/src/data_pipeline/../../data/raw/fo_ban_list_history.csv\nCoverage ledger: /home/runner/work/MoneyMentor/MoneyMentor/src/data_pipeline/../../data/raw/fo_ban_coverage_ledger.csv"
       },
       {
         "name": "asof_early",
         "status": "ok",
-        "seconds": 9,
+        "seconds": 8,
         "retry_count": 0,
         "message": "                    \nTATASTEEL         3            32.172                 0.296\nMARUTI            3            26.455                 0.220\nTMPV              3            32.783                 0.228\nICICIBANK         2            24.324                 0.269\nNESTLEIND         2            26.515                 0.308\nJIOFIN            2            27.302                 0.203\nHDFCBANK          2            24.683                 0.222\nAPOLLOHOSP        2            24.674                 0.272"
       },
       {
         "name": "news_fetch",
         "status": "ok",
-        "seconds": 98,
+        "seconds": 94,
         "retry_count": 0,
-        "message": "26-11-26..2026-11-29: 0 records\nSUNPHARMA 2026-11-26..2026-11-29: 1 records\nTCS 2026-11-26..2026-11-29: 0 records\nTATACONSUM 2026-11-26..2026-11-29: 1 records\nTMPV 2026-11-26..2026-11-29: 3 records\nTATASTEEL 2026-11-26..2026-11-29: 1 records\nTECHM 2026-11-26..2026-11-29: 0 records\nTITAN 2026-11-26..2026-11-29: 3 records\nTRENT 2026-11-26..2026-11-29: 2 records\nULTRACEMCO 2026-11-26..2026-11-29: 0 records\nWIPRO 2026-11-26..2026-11-29: 1 records\nNEW_RECORDS=38\nNext: python src/news/news_features.py"
+        "message": "26-11-26..2026-11-30: 0 records\nSUNPHARMA 2026-11-26..2026-11-30: 1 records\nTCS 2026-11-26..2026-11-30: 0 records\nTATACONSUM 2026-11-26..2026-11-30: 1 records\nTMPV 2026-11-26..2026-11-30: 3 records\nTATASTEEL 2026-11-26..2026-11-30: 1 records\nTECHM 2026-11-26..2026-11-30: 0 records\nTITAN 2026-11-26..2026-11-30: 3 records\nTRENT 2026-11-26..2026-11-30: 2 records\nULTRACEMCO 2026-11-26..2026-11-30: 0 records\nWIPRO 2026-11-26..2026-11-30: 1 records\nNEW_RECORDS=42\nNext: python src/news/news_features.py"
       },
       {
         "name": "news_features",
         "status": "ok",
-        "seconds": 14,
+        "seconds": 11,
         "retry_count": 0,
         "message": "ner/work/MoneyMentor/MoneyMentor/data/processed/news_daily_features.csv (146950 rows, 50 tickers)\ncoverage table -> /home/runner/work/MoneyMentor/MoneyMentor/data/processed/news_coverage.csv; INSPECT IT before running Model C\n\n[stderr]\n/home/runner/work/MoneyMentor/MoneyMentor/src/news/news_features.py:219: Pandas4Warning: Series.dt.dayofweek is deprecated and will be removed in a future version. Use Series.dt.day_of_week instead.\n  cal = pd.DatetimeIndex(cal[cal.dt.dayofweek < 5].sort_values())"
+      },
+      {
+        "name": "retrain_news",
+        "status": "ok",
+        "seconds": 126,
+        "retry_count": 0,
+        "message": " 0.003\n  C_logit - B_logit ROC_AUC -0.044 -0.057 -0.024\n  C_logit - B_logit   Brier  0.008  0.002  0.015\n        C_RF - B_RF ROC_AUC  0.004 -0.011  0.038\n        C_RF - B_RF   Brier -0.001 -0.003  0.000\n\nSaved event_model_results_long_126d_news.csv and event_model_comparisons_long_126d_news.csv in /home/runner/work/MoneyMentor/MoneyMentor/results\nBrier/ECE: lower is better. For 'diff' rows, AUC diff>0 or Brier diff<0 favours the first model;\nan improvement is only supported if the CI excludes 0."
       },
       {
         "name": "connectedness",
@@ -55,24 +62,22 @@
       {
         "name": "asof",
         "status": "ok",
-        "seconds": 9,
+        "seconds": 8,
         "retry_count": 0,
         "message": "                    \nTATASTEEL         3            32.172                 0.296\nMARUTI            3            26.455                 0.220\nTMPV              3            32.783                 0.228\nICICIBANK         2            24.324                 0.269\nNESTLEIND         2            26.515                 0.308\nJIOFIN            2            27.302                 0.203\nHDFCBANK          2            24.683                 0.222\nAPOLLOHOSP        2            24.674                 0.272"
       },
       {
         "name": "check",
-        "status": "failed",
+        "status": "ok",
         "seconds": 1,
         "retry_count": 0,
-        "message": "3d\": false,\n    \"event_long_126d\": false\n  },\n  \"issues_count\": 1\n}\nISSUES:\n - Model C evaluation is older than news_daily_features.csv - re-run: python run_all.py --steps vol,events --news data/processed/news_daily_features.csv --test-start 2022\n\n[stderr]\n/home/runner/work/MoneyMentor/MoneyMentor/tools/check_pipeline.py:26: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.\n  wide = wide[wide.index.dayofweek < 5]"
+        "message": "s_model_gate_recomputed\": {\n    \"vol_short_20d\": false,\n    \"vol_medium_63d\": false,\n    \"vol_long_126d\": false,\n    \"event_short_20d\": false,\n    \"event_medium_63d\": false,\n    \"event_long_126d\": false\n  },\n  \"issues_count\": 0\n}\nNo issues found.\n\n[stderr]\n/home/runner/work/MoneyMentor/MoneyMentor/tools/check_pipeline.py:26: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.\n  wide = wide[wide.index.dayofweek < 5]"
       }
     ],
-    "finished": "2026-11-29T22:42:56+05:30",
+    "finished": "2026-11-30T12:53:14+05:30",
     "mode": "targeted",
-    "status": "failed",
-    "failed_steps": [
-      "check"
-    ],
+    "status": "ok",
+    "failed_steps": [],
     "blocked_steps": [],
     "warning_steps": []
   },
@@ -122,6 +127,13 @@
       "failed": [
         "check"
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "started": "2026-11-30T12:48:26+05:30",
+      "finished": "2026-11-30T12:53:14+05:30",
+      "status": "ok",
+      "failed": []
     }
   ],
   "last_successful_run": {

@@ -1,7 +1,5 @@
 {
-  "issues": [
-    "Model C evaluation is older than news_daily_features.csv - re-run: python run_all.py --steps vol,events --news data/processed/news_daily_features.csv --test-start 2022"
-  ],
+  "issues": [],
   "info": {
     "price_end": "2026-11-27",
     "forecast_rows": 50,
@@ -39,6 +37,6 @@
       "event_medium_63d": false,
       "event_long_126d": false
     },
-    "issues_count": 1
+    "issues_count": 0
   }
 }
