@@ -1,12 +1,7 @@
 {
-  "issues": [
-    "forecasts were made for 2026-11-27 but prices end 2026-11-30 - re-run the as-of step",
-    "connectedness (sector) last window ends 2026-11-27, prices end 2026-11-30",
-    "connectedness (stock) last window ends 2026-11-27, prices end 2026-11-30",
-    "Model C evaluation is older than news_daily_features.csv - re-run: python run_all.py --steps vol,events --news data/processed/news_daily_features.csv --test-start 2022"
-  ],
+  "issues": [],
   "info": {
-    "price_end": "2026-11-30",
+    "price_end": "2026-12-02",
     "forecast_rows": 50,
     "min_test_rows_vol_short_20d": {
       "stock": "JIOFIN",
@@ -32,8 +27,8 @@
       "stock": "JIOFIN",
       "rows": 57
     },
-    "connectedness_sector_last_window_end": "2026-11-27",
-    "connectedness_stock_last_window_end": "2026-11-27",
+    "connectedness_sector_last_window_end": "2026-12-02",
+    "connectedness_stock_last_window_end": "2026-12-02",
     "news_model_gate_recomputed": {
       "vol_short_20d": false,
       "vol_medium_63d": false,
@@ -42,6 +37,6 @@
       "event_medium_63d": false,
       "event_long_126d": false
     },
-    "issues_count": 4
+    "issues_count": 0
   }
 }
