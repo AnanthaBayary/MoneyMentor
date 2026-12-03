@@ -1,70 +1,68 @@
 {
   "last_run": {
-    "date": "2026-12-02",
-    "started": "2026-12-02T17:31:27+05:30",
+    "date": "2026-12-03",
+    "started": "2026-12-03T21:39:06+05:30",
     "steps": [
       {
         "name": "prices",
         "status": "ok",
-        "seconds": 36,
+        "seconds": 44,
         "retry_count": 0,
-        "message": "-02)\nSUNPHARMA.NS: appended (last 2026-12-02)\nTCS.NS: appended (last 2026-12-02)\nTATACONSUM.NS: appended (last 2026-12-02)\nTMPV.NS: appended (last 2026-12-02)\nTATASTEEL.NS: appended (last 2026-12-02)\nTECHM.NS: appended (last 2026-12-02)\nTITAN.NS: appended (last 2026-12-02)\nTRENT.NS: appended; skipped_anchor_sessions_not_present (last 2026-12-02)\nULTRACEMCO.NS: appended (last 2026-12-02)\nWIPRO.NS: appended (last 2026-12-02)\n\n50/50 tickers are up to date; wide file (2945, 50), last date 2026-12-02"
+        "message": "-03)\nSUNPHARMA.NS: appended (last 2026-12-03)\nTCS.NS: appended (last 2026-12-03)\nTATACONSUM.NS: appended (last 2026-12-03)\nTMPV.NS: appended (last 2026-12-03)\nTATASTEEL.NS: appended (last 2026-12-03)\nTECHM.NS: appended (last 2026-12-03)\nTITAN.NS: appended (last 2026-12-03)\nTRENT.NS: appended; skipped_anchor_sessions_not_present (last 2026-12-03)\nULTRACEMCO.NS: appended (last 2026-12-03)\nWIPRO.NS: appended (last 2026-12-03)\n\n50/50 tickers are up to date; wide file (2946, 50), last date 2026-12-03"
       },
       {
         "name": "data_quality",
         "status": "ok",
         "seconds": 1,
         "retry_count": 0,
-        "message": "{\n  \"checked_at\": \"2026-12-02T12:02:04+00:00\",\n  \"n_stocks\": 50,\n  \"latest_raw_price_date\": \"2026-12-02\",\n  \"stale_stocks\": [],\n  \"anomalies\": {\n    \"missing_common_sessions\": [],\n    \"large_price_moves\": [],\n    \"volume_anomalies\": []\n  },\n  \"issues\": [],\n  \"warnings\": [],\n  \"status\": \"ok\"\n}"
+        "message": "{\n  \"checked_at\": \"2026-12-03T16:09:51+00:00\",\n  \"n_stocks\": 50,\n  \"latest_raw_price_date\": \"2026-12-03\",\n  \"stale_stocks\": [],\n  \"anomalies\": {\n    \"missing_common_sessions\": [],\n    \"large_price_moves\": [],\n    \"volume_anomalies\": []\n  },\n  \"issues\": [],\n  \"warnings\": [],\n  \"status\": \"ok\"\n}"
       },
       {
         "name": "ban_list",
         "status": "ok",
         "seconds": 3,
         "retry_count": 0,
-        "message": "Fetching ban list 02-12-2026 -> 02-12-2026\nTotal trading days in range: 1\nAlready fetched (skipping): 277\nRemaining to fetch: 1\n[1/1] Fetching ban list for 02-12-2026 ...\n\nDone. 2 new ban-list entries added.\nFailed/unavailable dates: 0\nSaved to: /home/runner/work/MoneyMentor/MoneyMentor/src/data_pipeline/../../data/raw/fo_ban_list_history.csv\nCoverage ledger: /home/runner/work/MoneyMentor/MoneyMentor/src/data_pipeline/../../data/raw/fo_ban_coverage_ledger.csv"
+        "message": "Fetching ban list 03-12-2026 -> 03-12-2026\nTotal trading days in range: 1\nAlready fetched (skipping): 278\nRemaining to fetch: 1\n[1/1] Fetching ban list for 03-12-2026 ...\n\nDone. 3 new ban-list entries added.\nFailed/unavailable dates: 0\nSaved to: /home/runner/work/MoneyMentor/MoneyMentor/src/data_pipeline/../../data/raw/fo_ban_list_history.csv\nCoverage ledger: /home/runner/work/MoneyMentor/MoneyMentor/src/data_pipeline/../../data/raw/fo_ban_coverage_ledger.csv"
       },
       {
         "name": "asof_early",
         "status": "ok",
-        "seconds": 12,
+        "seconds": 8,
         "retry_count": 0,
-        "message": "                            \nTATASTEEL        3            30.050                 0.266\nMARUTI           3            26.197                 0.233\nTMPV             3            33.867                 0.237\nICICIBANK        2            25.513                 0.268\nWIPRO            2            28.412                 0.310\nJIOFIN           2            27.172                 0.200\nHDFCBANK         2            23.942                 0.199\nNESTLEIND        1            25.969                 0.285"
+        "message": "                            \nMARUTI           3            26.164                 0.235\nHDFCBANK         2            23.540                 0.193\nICICIBANK        2            25.255                 0.261\nTMPV             2            34.186                 0.249\nTATASTEEL        2            29.390                 0.259\nMAXHEALTH        2            28.095                 0.219\nHDFCLIFE         2            27.082                 0.282\nJIOFIN           2            26.856                 0.204"
       },
       {
         "name": "news_fetch",
-        "status": "ok",
-        "seconds": 96,
+        "status": "failed",
+        "seconds": 2,
         "retry_count": 0,
-        "message": "26-11-28..2026-12-02: 3 records\nSUNPHARMA 2026-11-28..2026-12-02: 3 records\nTCS 2026-11-28..2026-12-02: 1 records\nTATACONSUM 2026-11-28..2026-12-02: 1 records\nTMPV 2026-11-28..2026-12-02: 3 records\nTATASTEEL 2026-11-28..2026-12-02: 8 records\nTECHM 2026-11-28..2026-12-02: 3 records\nTITAN 2026-11-28..2026-12-02: 0 records\nTRENT 2026-11-28..2026-12-02: 2 records\nULTRACEMCO 2026-11-28..2026-12-02: 2 records\nWIPRO 2026-11-28..2026-12-02: 1 records\nNEW_RECORDS=93\nNext: python src/news/news_features.py"
+        "message": "e HTTP 403 for CIPLA 2026-11-29..2026-12-03\n  non-retryable HTTP 403 for COALINDIA 2026-11-29..2026-12-03\n  non-retryable HTTP 403 for DRREDDY 2026-11-29..2026-12-03\n  non-retryable HTTP 403 for EICHERMOT 2026-11-29..2026-12-03\n  non-retryable HTTP 403 for ETERNAL 2026-11-29..2026-12-03\nToo many consecutive failures (blocked or offline?) - stopping early; progress is saved.\n15 chunks failed -> data/raw/news/_failed_chunks.csv (re-run to retry)\nNEW_RECORDS=0\nNext: python src/news/news_features.py"
       },
       {
         "name": "news_features",
-        "status": "ok",
-        "seconds": 17,
-        "retry_count": 0,
-        "message": "ner/work/MoneyMentor/MoneyMentor/data/processed/news_daily_features.csv (147100 rows, 50 tickers)\ncoverage table -> /home/runner/work/MoneyMentor/MoneyMentor/data/processed/news_coverage.csv; INSPECT IT before running Model C\n\n[stderr]\n/home/runner/work/MoneyMentor/MoneyMentor/src/news/news_features.py:219: Pandas4Warning: Series.dt.dayofweek is deprecated and will be removed in a future version. Use Series.dt.day_of_week instead.\n  cal = pd.DatetimeIndex(cal[cal.dt.dayofweek < 5].sort_values())"
+        "status": "skipped",
+        "seconds": 0,
+        "message": "no new announcements"
       },
       {
         "name": "retrain_news",
-        "status": "ok",
-        "seconds": 161,
-        "retry_count": 0,
-        "message": " 0.003\n  C_logit - B_logit ROC_AUC -0.044 -0.057 -0.024\n  C_logit - B_logit   Brier  0.008  0.002  0.015\n        C_RF - B_RF ROC_AUC  0.004 -0.011  0.038\n        C_RF - B_RF   Brier -0.001 -0.003  0.000\n\nSaved event_model_results_long_126d_news.csv and event_model_comparisons_long_126d_news.csv in /home/runner/work/MoneyMentor/MoneyMentor/results\nBrier/ECE: lower is better. For 'diff' rows, AUC diff>0 or Brier diff<0 favours the first model;\nan improvement is only supported if the CI excludes 0."
+        "status": "skipped",
+        "seconds": 0,
+        "message": "Model C already evaluated"
       },
       {
         "name": "connectedness",
         "status": "ok",
-        "seconds": 4,
+        "seconds": 3,
         "retry_count": 0,
-        "message": "INT -25.7, TRENT -25.0, NESTLEIND -23.2, ETERNAL -19.5, HDFCLIFE -18.3\ncross-sectional Spearman(predicted 20d vol, prior NET transmission): 338 weekly dates, mean rho=0.089, 95% block-bootstrap CI [0.049, 0.129], share of dates rho>0 = 0.75\n\n[stderr]\n/home/runner/work/MoneyMentor/MoneyMentor/src/analysis/rolling_connectedness.py:42: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.\n  keep = hi.index.dayofweek < 5"
+        "message": "INT -24.4, TRENT -24.1, NESTLEIND -23.0, ETERNAL -18.9, HDFCLIFE -17.9\ncross-sectional Spearman(predicted 20d vol, prior NET transmission): 338 weekly dates, mean rho=0.089, 95% block-bootstrap CI [0.050, 0.129], share of dates rho>0 = 0.74\n\n[stderr]\n/home/runner/work/MoneyMentor/MoneyMentor/src/analysis/rolling_connectedness.py:42: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.\n  keep = hi.index.dayofweek < 5"
       },
       {
         "name": "asof",
         "status": "ok",
-        "seconds": 12,
+        "seconds": 8,
         "retry_count": 0,
-        "message": "                    \nTATASTEEL         3            30.050                 0.266\nMARUTI            3            26.197                 0.233\nICICIBANK         2            25.513                 0.268\nJIOFIN            2            27.172                 0.200\nWIPRO             2            28.412                 0.310\nTMPV              2            33.867                 0.237\nHDFCBANK          2            23.942                 0.199\nBHARTIARTL        1            25.474                 0.314"
+        "message": "                            \nMARUTI           3            26.164                 0.235\nHDFCBANK         2            23.540                 0.193\nICICIBANK        2            25.255                 0.261\nTMPV             2            34.186                 0.249\nTATASTEEL        2            29.390                 0.259\nMAXHEALTH        2            28.095                 0.219\nHDFCLIFE         2            27.082                 0.282\nJIOFIN           2            26.856                 0.204"
       },
       {
         "name": "check",
@@ -74,10 +72,12 @@
         "message": "s_model_gate_recomputed\": {\n    \"vol_short_20d\": false,\n    \"vol_medium_63d\": false,\n    \"vol_long_126d\": false,\n    \"event_short_20d\": false,\n    \"event_medium_63d\": false,\n    \"event_long_126d\": false\n  },\n  \"issues_count\": 0\n}\nNo issues found.\n\n[stderr]\n/home/runner/work/MoneyMentor/MoneyMentor/tools/check_pipeline.py:26: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.\n  wide = wide[wide.index.dayofweek < 5]"
       }
     ],
-    "finished": "2026-12-02T17:37:09+05:30",
+    "finished": "2026-12-03T21:40:15+05:30",
     "mode": "targeted",
-    "status": "ok",
-    "failed_steps": [],
+    "status": "failed",
+    "failed_steps": [
+      "news_fetch"
+    ],
     "blocked_steps": [],
     "warning_steps": []
   },
@@ -167,6 +167,15 @@
       "finished": "2026-12-02T17:37:09+05:30",
       "status": "ok",
       "failed": []
+    },
+    {
+      "date": "2026-12-03",
+      "started": "2026-12-03T21:39:06+05:30",
+      "finished": "2026-12-03T21:40:15+05:30",
+      "status": "failed",
+      "failed": [
+        "news_fetch"
+      ]
     }
   ],
   "last_successful_run": {

@@ -1,11 +1,11 @@
 {
-  "asof_price_date": "2026-12-02",
-  "run_date": "2026-12-02",
+  "asof_price_date": "2026-12-03",
+  "run_date": "2026-12-03",
   "days_since_last_price": 0,
   "models": {
     "vol_short_20d": {
       "feature_set": "A",
-      "train_rows": 25351,
+      "train_rows": 25401,
       "interval_80pct_ratio": [
         0.631330625375907,
         1.3964067387524524
@@ -29,8 +29,8 @@
     },
     "event_short_20d": {
       "feature_set": "B",
-      "train_rows": 23854,
-      "base_event_rate_train": 0.21304603001593025
+      "train_rows": 23904,
+      "base_event_rate_train": 0.21318607764390896
     },
     "event_medium_63d": {
       "feature_set": "B",
@@ -138,9 +138,9 @@
   },
   "news_evaluation_present": true,
   "news_features_file_present": true,
-  "connectedness_window_end": "2026-12-02",
+  "connectedness_window_end": "2026-12-03",
   "connectedness_stale": false,
-  "fo_ban_file_last_date": "2026-12-02",
+  "fo_ban_file_last_date": "2026-12-03",
   "fo_ban_covers_asof": true,
   "stocks_with_stale_price": [],
   "flag_rules": {
@@ -150,7 +150,7 @@
     "deep_drawdown": "close more than 25% below its trailing-252d high",
     "high_transmission_exposure": "net volatility transmitter in the top decile in the latest stock-level connectedness window"
   },
-  "event_prob_top_decile_threshold_short": 0.30058071951071047,
+  "event_prob_top_decile_threshold_short": 0.29781109637597786,
   "n_stocks": 50,
   "stocks_missing_latest_features": []
 }

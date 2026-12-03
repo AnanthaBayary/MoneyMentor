@@ -1,7 +1,7 @@
 {
   "issues": [],
   "info": {
-    "price_end": "2026-12-02",
+    "price_end": "2026-12-03",
     "forecast_rows": 50,
     "min_test_rows_vol_short_20d": {
       "stock": "JIOFIN",
@@ -27,8 +27,8 @@
       "stock": "JIOFIN",
       "rows": 57
     },
-    "connectedness_sector_last_window_end": "2026-12-02",
-    "connectedness_stock_last_window_end": "2026-12-02",
+    "connectedness_sector_last_window_end": "2026-12-03",
+    "connectedness_stock_last_window_end": "2026-12-03",
     "news_model_gate_recomputed": {
       "vol_short_20d": false,
       "vol_medium_63d": false,
