@@ -1,102 +1,14 @@
 {
-  "checked_at": "2026-12-09T00:24:56+00:00",
+  "checked_at": "2026-12-10T04:45:41+00:00",
   "n_stocks": 50,
-  "latest_raw_price_date": "2026-12-07",
-  "stale_stocks": [
-    {
-      "ticker": "EICHERMOT.NS",
-      "last_price_date": "2026-12-03",
-      "days_behind_latest": 4
-    },
-    {
-      "ticker": "MAXHEALTH.NS",
-      "last_price_date": "2026-12-03",
-      "days_behind_latest": 4
-    },
-    {
-      "ticker": "NESTLEIND.NS",
-      "last_price_date": "2026-12-03",
-      "days_behind_latest": 4
-    },
-    {
-      "ticker": "TATACONSUM.NS",
-      "last_price_date": "2026-12-03",
-      "days_behind_latest": 4
-    },
-    {
-      "ticker": "TITAN.NS",
-      "last_price_date": "2026-12-03",
-      "days_behind_latest": 4
-    },
-    {
-      "ticker": "ULTRACEMCO.NS",
-      "last_price_date": "2026-12-03",
-      "days_behind_latest": 4
-    }
-  ],
+  "latest_raw_price_date": "2026-12-09",
+  "stale_stocks": [],
   "anomalies": {
-    "missing_common_sessions": [
-      {
-        "ticker": "EICHERMOT.NS",
-        "missing_count": 2,
-        "sample_dates": [
-          "2026-12-04",
-          "2026-12-07"
-        ]
-      },
-      {
-        "ticker": "MAXHEALTH.NS",
-        "missing_count": 2,
-        "sample_dates": [
-          "2026-12-04",
-          "2026-12-07"
-        ]
-      },
-      {
-        "ticker": "NESTLEIND.NS",
-        "missing_count": 2,
-        "sample_dates": [
-          "2026-12-04",
-          "2026-12-07"
-        ]
-      },
-      {
-        "ticker": "TATACONSUM.NS",
-        "missing_count": 2,
-        "sample_dates": [
-          "2026-12-04",
-          "2026-12-07"
-        ]
-      },
-      {
-        "ticker": "TITAN.NS",
-        "missing_count": 2,
-        "sample_dates": [
-          "2026-12-04",
-          "2026-12-07"
-        ]
-      },
-      {
-        "ticker": "ULTRACEMCO.NS",
-        "missing_count": 2,
-        "sample_dates": [
-          "2026-12-04",
-          "2026-12-07"
-        ]
-      }
-    ],
+    "missing_common_sessions": [],
     "large_price_moves": [],
     "volume_anomalies": []
   },
   "issues": [],
-  "warnings": [
-    "EICHERMOT: missing 2 recent common market session(s)",
-    "MAXHEALTH: missing 2 recent common market session(s)",
-    "NESTLEIND: missing 2 recent common market session(s)",
-    "TATACONSUM: missing 2 recent common market session(s)",
-    "TITAN: missing 2 recent common market session(s)",
-    "ULTRACEMCO: missing 2 recent common market session(s)",
-    "6 stock(s) are more than three calendar days behind the latest price"
-  ],
-  "status": "warning"
+  "warnings": [],
+  "status": "ok"
 }

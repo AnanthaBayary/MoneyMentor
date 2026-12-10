@@ -1,51 +1,51 @@
 ticker,status,last_price_date,download_attempts,days_behind_latest
-ADANIENT.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-ADANIPORTS.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-APOLLOHOSP.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-ASIANPAINT.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-AXISBANK.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-BAJAJ-AUTO.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-BAJFINANCE.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-BAJAJFINSV.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-BEL.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-BHARTIARTL.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-CIPLA.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-COALINDIA.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-DRREDDY.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-EICHERMOT.NS,kept_existing: download contains missing or non-finite Close values,2026-12-03,1,4
-ETERNAL.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-GRASIM.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-HCLTECH.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-HDFCBANK.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-HDFCLIFE.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-HINDALCO.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-HINDUNILVR.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-ICICIBANK.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-ITC.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-INFY.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-INDIGO.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-JSWSTEEL.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-JIOFIN.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-KOTAKBANK.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-LT.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-M&M.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-MARUTI.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-MAXHEALTH.NS,kept_existing: download contains missing or non-finite Close values,2026-12-03,1,4
-NTPC.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-NESTLEIND.NS,kept_existing: download contains missing or non-finite Close values,2026-12-03,1,4
-ONGC.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-POWERGRID.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-RELIANCE.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-SBILIFE.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-SHRIRAMFIN.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-SBIN.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-SUNPHARMA.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-TCS.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-TATACONSUM.NS,kept_existing: download contains missing or non-finite Close values,2026-12-03,1,4
-TMPV.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-TATASTEEL.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-TECHM.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-TITAN.NS,kept_existing: download contains missing or non-finite Close values,2026-12-03,1,4
-TRENT.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
-ULTRACEMCO.NS,kept_existing: download contains missing or non-finite Close values,2026-12-03,1,4
-WIPRO.NS,kept_existing: download contains missing or non-finite Close values,2026-12-07,1,0
+ADANIENT.NS,appended (last 2026-12-09),2026-12-09,1,0
+ADANIPORTS.NS,appended (last 2026-12-09),2026-12-09,1,0
+APOLLOHOSP.NS,appended (last 2026-12-08),2026-12-08,1,1
+ASIANPAINT.NS,appended (last 2026-12-09),2026-12-09,1,0
+AXISBANK.NS,appended (last 2026-12-08),2026-12-08,1,1
+BAJAJ-AUTO.NS,appended (last 2026-12-08),2026-12-08,1,1
+BAJFINANCE.NS,appended (last 2026-12-09),2026-12-09,1,0
+BAJAJFINSV.NS,appended (last 2026-12-08),2026-12-08,1,1
+BEL.NS,appended (last 2026-12-09),2026-12-09,1,0
+BHARTIARTL.NS,appended (last 2026-12-08),2026-12-08,1,1
+CIPLA.NS,appended (last 2026-12-08),2026-12-08,1,1
+COALINDIA.NS,appended (last 2026-12-09),2026-12-09,1,0
+DRREDDY.NS,appended (last 2026-12-09),2026-12-09,1,0
+EICHERMOT.NS,appended (last 2026-12-09),2026-12-09,1,0
+ETERNAL.NS,appended (last 2026-12-09),2026-12-09,1,0
+GRASIM.NS,appended (last 2026-12-09),2026-12-09,1,0
+HCLTECH.NS,appended (last 2026-12-09),2026-12-09,1,0
+HDFCBANK.NS,appended (last 2026-12-09),2026-12-09,1,0
+HDFCLIFE.NS,appended (last 2026-12-09),2026-12-09,1,0
+HINDALCO.NS,appended (last 2026-12-09),2026-12-09,1,0
+HINDUNILVR.NS,appended (last 2026-12-09),2026-12-09,1,0
+ICICIBANK.NS,appended (last 2026-12-09),2026-12-09,1,0
+ITC.NS,appended (last 2026-12-09),2026-12-09,1,0
+INFY.NS,appended (last 2026-12-09),2026-12-09,1,0
+INDIGO.NS,appended (last 2026-12-09),2026-12-09,1,0
+JSWSTEEL.NS,appended (last 2026-12-09),2026-12-09,1,0
+JIOFIN.NS,appended (last 2026-12-09),2026-12-09,1,0
+KOTAKBANK.NS,appended (last 2026-12-09),2026-12-09,1,0
+LT.NS,appended (last 2026-12-09),2026-12-09,1,0
+M&M.NS,appended (last 2026-12-09),2026-12-09,1,0
+MARUTI.NS,appended (last 2026-12-08),2026-12-08,1,1
+MAXHEALTH.NS,appended (last 2026-12-08),2026-12-08,1,1
+NTPC.NS,appended (last 2026-12-08),2026-12-08,1,1
+NESTLEIND.NS,appended (last 2026-12-09),2026-12-09,1,0
+ONGC.NS,appended (last 2026-12-09),2026-12-09,1,0
+POWERGRID.NS,appended (last 2026-12-09),2026-12-09,1,0
+RELIANCE.NS,appended (last 2026-12-09),2026-12-09,1,0
+SBILIFE.NS,appended (last 2026-12-09),2026-12-09,1,0
+SHRIRAMFIN.NS,appended (last 2026-12-09),2026-12-09,1,0
+SBIN.NS,appended (last 2026-12-09),2026-12-09,1,0
+SUNPHARMA.NS,appended (last 2026-12-08),2026-12-08,1,1
+TCS.NS,appended (last 2026-12-09),2026-12-09,1,0
+TATACONSUM.NS,appended (last 2026-12-08),2026-12-08,1,1
+TMPV.NS,appended (last 2026-12-09),2026-12-09,1,0
+TATASTEEL.NS,appended (last 2026-12-09),2026-12-09,1,0
+TECHM.NS,appended (last 2026-12-09),2026-12-09,1,0
+TITAN.NS,appended (last 2026-12-09),2026-12-09,1,0
+TRENT.NS,appended; skipped_anchor_sessions_not_present (last 2026-12-09),2026-12-09,1,0
+ULTRACEMCO.NS,appended (last 2026-12-08),2026-12-08,1,1
+WIPRO.NS,appended (last 2026-12-09),2026-12-09,1,0
