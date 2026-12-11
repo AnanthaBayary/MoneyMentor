@@ -1,7 +1,7 @@
-sector: total connectedness  calm=62.8%  mid=64.8%  stress=70.9%  | corr(connectedness, market vol)=0.42
-stock: total connectedness  calm=64.8%  mid=67.4%  stress=74.7%  | corr(connectedness, market vol)=0.43
-sector latest window (2026-12-09) top transmitters: Oil Gas & Consumable Fuels +52.5, Financial Services +46.3, Automobile and Auto Components +24.4, Metals & Mining +22.9, Healthcare +14.7
-sector latest window top receivers: Consumer Durables -32.1, Consumer Services -30.6, Telecommunication -30.4, Information Technology -29.7, Construction Materials -22.7
-stock latest window (2026-12-09) top transmitters: HDFCBANK +36.4, JIOFIN +29.7, MARUTI +27.9, ADANIENT +24.1, ADANIPORTS +22.2
-stock latest window top receivers: TRENT -24.1, NESTLEIND -23.9, ASIANPAINT -22.9, ETERNAL -20.2, HDFCLIFE -17.1
-cross-sectional Spearman(predicted 20d vol, prior NET transmission): 338 weekly dates, mean rho=0.086, 95% block-bootstrap CI [0.049, 0.125], share of dates rho>0 = 0.75
+sector: total connectedness  calm=62.6%  mid=64.9%  stress=71.0%  | corr(connectedness, market vol)=0.42
+stock: total connectedness  calm=65.0%  mid=67.3%  stress=74.7%  | corr(connectedness, market vol)=0.43
+sector latest window (2026-12-10) top transmitters: Oil Gas & Consumable Fuels +50.4, Financial Services +46.2, Automobile and Auto Components +23.2, Metals & Mining +22.2, Healthcare +14.6
+sector latest window top receivers: Consumer Durables -32.1, Telecommunication -29.9, Consumer Services -29.2, Information Technology -29.1, Construction Materials -22.0
+stock latest window (2026-12-10) top transmitters: HDFCBANK +36.2, JIOFIN +30.5, MARUTI +26.7, ADANIENT +25.5, ADANIPORTS +22.9
+stock latest window top receivers: NESTLEIND -24.0, ASIANPAINT -23.8, TRENT -22.9, ETERNAL -19.3, MAXHEALTH -16.9
+cross-sectional Spearman(predicted 20d vol, prior NET transmission): 338 weekly dates, mean rho=0.088, 95% block-bootstrap CI [0.051, 0.127], share of dates rho>0 = 0.74

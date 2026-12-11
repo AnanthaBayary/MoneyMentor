@@ -1,11 +1,11 @@
 {
-  "asof_price_date": "2026-12-09",
-  "run_date": "2026-12-10",
+  "asof_price_date": "2026-12-10",
+  "run_date": "2026-12-11",
   "days_since_last_price": 1,
   "models": {
     "vol_short_20d": {
       "feature_set": "A",
-      "train_rows": 25401,
+      "train_rows": 25451,
       "interval_80pct_ratio": [
         0.631330625375907,
         1.3964067387524524
@@ -29,8 +29,8 @@
     },
     "event_short_20d": {
       "feature_set": "B",
-      "train_rows": 23904,
-      "base_event_rate_train": 0.21318607764390896
+      "train_rows": 23954,
+      "base_event_rate_train": 0.21324204725724305
     },
     "event_medium_63d": {
       "feature_set": "B",
@@ -78,40 +78,40 @@
     "vol_short_20d": {
       "use_model_c": false,
       "metric": "QLIKE C minus B (negative = news better)",
-      "diff": -0.00122581009330297,
+      "diff": -0.0011993201066869286,
       "ci95": [
-        -0.005620889012525055,
-        0.003214677175408061
+        -0.005595523477202943,
+        0.003104761101126885
       ],
       "result": "no reliable difference"
     },
     "vol_medium_63d": {
       "use_model_c": false,
       "metric": "QLIKE C minus B (negative = news better)",
-      "diff": 0.012086997709887567,
+      "diff": 0.012086997709887557,
       "ci95": [
-        0.004273192227228612,
-        0.019854143231539778
+        0.004273192227228613,
+        0.01985414323153975
       ],
       "result": "news worse"
     },
     "vol_long_126d": {
       "use_model_c": false,
       "metric": "QLIKE C minus B (negative = news better)",
-      "diff": 0.022235281596474116,
+      "diff": 0.022235281596473977,
       "ci95": [
-        0.007747814428624892,
-        0.03927115257723519
+        0.007747814428624854,
+        0.03927115257723498
       ],
       "result": "news worse"
     },
     "event_short_20d": {
       "use_model_c": false,
       "metric": "Brier C minus B (negative = news better)",
-      "diff": 0.0026848334950054786,
+      "diff": 0.0026783171981808185,
       "ci95": [
-        0.0008412141723207082,
-        0.004468850681281214
+        0.0010081824071189968,
+        0.004307675866839841
       ],
       "result": "news worse"
     },
@@ -138,9 +138,9 @@
   },
   "news_evaluation_present": true,
   "news_features_file_present": true,
-  "connectedness_window_end": "2026-12-09",
+  "connectedness_window_end": "2026-12-10",
   "connectedness_stale": false,
-  "fo_ban_file_last_date": "2026-12-10",
+  "fo_ban_file_last_date": "2026-12-11",
   "fo_ban_covers_asof": true,
   "stocks_with_stale_price": [],
   "flag_rules": {
@@ -150,20 +150,20 @@
     "deep_drawdown": "close more than 25% below its trailing-252d high",
     "high_transmission_exposure": "net volatility transmitter in the top decile in the latest stock-level connectedness window"
   },
-  "event_prob_top_decile_threshold_short": 0.24867455047413484,
+  "event_prob_top_decile_threshold_short": 0.2768675466015166,
   "n_stocks": 50,
   "stocks_missing_latest_features": [
     "APOLLOHOSP",
-    "AXISBANK",
     "BAJAJ-AUTO",
     "BAJAJFINSV",
-    "BHARTIARTL",
+    "BAJFINANCE",
     "CIPLA",
-    "MARUTI",
-    "MAXHEALTH",
-    "NTPC",
-    "SUNPHARMA",
-    "TATACONSUM",
+    "HDFCLIFE",
+    "HINDALCO",
+    "HINDUNILVR",
+    "LT",
+    "TECHM",
+    "TITAN",
     "ULTRACEMCO"
   ]
 }
