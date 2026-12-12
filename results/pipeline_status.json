@@ -1,86 +1,88 @@
 {
   "last_run": {
-    "date": "2026-12-11",
-    "started": "2026-12-11T12:22:17+05:30",
+    "date": "2026-12-12",
+    "started": "2026-12-12T12:20:17+05:30",
     "steps": [
       {
         "name": "prices",
-        "status": "ok",
-        "seconds": 40,
+        "status": "failed",
+        "seconds": 10,
         "retry_count": 0,
-        "message": "-10)\nSUNPHARMA.NS: appended (last 2026-12-10)\nTCS.NS: appended (last 2026-12-10)\nTATACONSUM.NS: appended (last 2026-12-10)\nTMPV.NS: appended (last 2026-12-10)\nTATASTEEL.NS: appended (last 2026-12-10)\nTECHM.NS: appended (last 2026-12-09)\nTITAN.NS: appended (last 2026-12-09)\nTRENT.NS: appended; skipped_anchor_sessions_not_present (last 2026-12-10)\nULTRACEMCO.NS: appended (last 2026-12-09)\nWIPRO.NS: appended (last 2026-12-10)\n\n50/50 tickers are up to date; wide file (2951, 50), last date 2026-12-10"
+        "message": "Nothing could be updated (network/Yahoo problem?). Existing files left untouched."
       },
       {
         "name": "data_quality",
         "status": "ok",
         "seconds": 1,
         "retry_count": 0,
-        "message": "{\n  \"checked_at\": \"2026-12-11T06:52:57+00:00\",\n  \"n_stocks\": 50,\n  \"latest_raw_price_date\": \"2026-12-10\",\n  \"stale_stocks\": [],\n  \"anomalies\": {\n    \"missing_common_sessions\": [],\n    \"large_price_moves\": [],\n    \"volume_anomalies\": []\n  },\n  \"issues\": [],\n  \"warnings\": [],\n  \"status\": \"ok\"\n}"
+        "message": "{\n  \"checked_at\": \"2026-12-12T06:50:28+00:00\",\n  \"n_stocks\": 50,\n  \"latest_raw_price_date\": \"2026-12-10\",\n  \"stale_stocks\": [],\n  \"anomalies\": {\n    \"missing_common_sessions\": [],\n    \"large_price_moves\": [],\n    \"volume_anomalies\": []\n  },\n  \"issues\": [],\n  \"warnings\": [],\n  \"status\": \"ok\"\n}"
       },
       {
         "name": "ban_list",
         "status": "ok",
-        "seconds": 3,
+        "seconds": 1,
         "retry_count": 0,
-        "message": "Fetching ban list 11-12-2026 -> 11-12-2026\nTotal trading days in range: 1\nAlready fetched (skipping): 284\nRemaining to fetch: 1\n[1/1] Fetching ban list for 11-12-2026 ...\n\nDone. 5 new ban-list entries added.\nFailed/unavailable dates: 0\nSaved to: /home/runner/work/MoneyMentor/MoneyMentor/src/data_pipeline/../../data/raw/fo_ban_list_history.csv\nCoverage ledger: /home/runner/work/MoneyMentor/MoneyMentor/src/data_pipeline/../../data/raw/fo_ban_coverage_ledger.csv"
+        "message": "Fetching ban list 12-12-2026 -> 12-12-2026\nTotal trading days in range: 0\nAlready fetched (skipping): 285\nRemaining to fetch: 0\nNothing new to fetch - all dates already cached."
       },
       {
         "name": "asof_early",
-        "status": "ok",
-        "seconds": 11,
-        "retry_count": 0,
-        "message": "                            \nTATASTEEL        2            29.511                 0.237\nJIOFIN           2            26.343                 0.198\nTMPV             2            32.003                 0.209\nHDFCBANK         1            23.299                 0.198\nPOWERGRID        1            24.476                 0.314\nMARUTI           1            25.310                 0.222\nICICIBANK        1            23.222                 0.214\nNTPC             1            23.773                 0.339"
+        "status": "blocked",
+        "seconds": 0,
+        "message": "Skipped to protect last successful outputs: price refresh or data-quality preflight did not pass."
       },
       {
         "name": "news_fetch",
         "status": "ok",
-        "seconds": 92,
+        "seconds": 347,
         "retry_count": 0,
-        "message": "26-12-07..2026-12-11: 2 records\nSUNPHARMA 2026-12-07..2026-12-11: 0 records\nTCS 2026-12-07..2026-12-11: 3 records\nTATACONSUM 2026-12-07..2026-12-11: 1 records\nTMPV 2026-12-07..2026-12-11: 0 records\nTATASTEEL 2026-12-07..2026-12-11: 0 records\nTECHM 2026-12-07..2026-12-11: 1 records\nTITAN 2026-12-07..2026-12-11: 3 records\nTRENT 2026-12-07..2026-12-11: 1 records\nULTRACEMCO 2026-12-07..2026-12-11: 2 records\nWIPRO 2026-12-07..2026-12-11: 1 records\nNEW_RECORDS=75\nNext: python src/news/news_features.py"
+        "message": ": 0 records\n  invalid JSON for ULTRACEMCO 2026-12-08..2026-12-12: Expecting value: line 2 column 1 (char 1) (attempt 1)\n  invalid JSON for ULTRACEMCO 2026-12-08..2026-12-12: Expecting value: line 2 column 1 (char 1) (attempt 2)\n  invalid JSON for ULTRACEMCO 2026-12-08..2026-12-12: Expecting value: line 2 column 1 (char 1) (attempt 3)\nWIPRO 2026-12-08..2026-12-12: 3 records\n14 chunks failed -> data/raw/news/_failed_chunks.csv (re-run to retry)\nNEW_RECORDS=54\nNext: python src/news/news_features.py"
       },
       {
         "name": "news_features",
         "status": "ok",
-        "seconds": 15,
+        "seconds": 14,
         "retry_count": 0,
         "message": "ner/work/MoneyMentor/MoneyMentor/data/processed/news_daily_features.csv (147400 rows, 50 tickers)\ncoverage table -> /home/runner/work/MoneyMentor/MoneyMentor/data/processed/news_coverage.csv; INSPECT IT before running Model C\n\n[stderr]\n/home/runner/work/MoneyMentor/MoneyMentor/src/news/news_features.py:219: Pandas4Warning: Series.dt.dayofweek is deprecated and will be removed in a future version. Use Series.dt.day_of_week instead.\n  cal = pd.DatetimeIndex(cal[cal.dt.dayofweek < 5].sort_values())"
       },
       {
         "name": "retrain_news",
-        "status": "ok",
-        "seconds": 153,
-        "retry_count": 0,
-        "message": " 0.003\n  C_logit - B_logit ROC_AUC -0.043 -0.057 -0.024\n  C_logit - B_logit   Brier  0.008  0.002  0.015\n        C_RF - B_RF ROC_AUC  0.004 -0.011  0.036\n        C_RF - B_RF   Brier -0.001 -0.003  0.000\n\nSaved event_model_results_long_126d_news.csv and event_model_comparisons_long_126d_news.csv in /home/runner/work/MoneyMentor/MoneyMentor/results\nBrier/ECE: lower is better. For 'diff' rows, AUC diff>0 or Brier diff<0 favours the first model;\nan improvement is only supported if the CI excludes 0."
+        "status": "blocked",
+        "seconds": 0,
+        "message": "Skipped to protect last successful outputs: price refresh or data-quality preflight did not pass."
       },
       {
         "name": "connectedness",
-        "status": "ok",
-        "seconds": 4,
-        "retry_count": 0,
-        "message": "D -24.0, ASIANPAINT -23.8, TRENT -22.9, ETERNAL -19.3, MAXHEALTH -16.9\ncross-sectional Spearman(predicted 20d vol, prior NET transmission): 338 weekly dates, mean rho=0.088, 95% block-bootstrap CI [0.051, 0.127], share of dates rho>0 = 0.74\n\n[stderr]\n/home/runner/work/MoneyMentor/MoneyMentor/src/analysis/rolling_connectedness.py:42: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.\n  keep = hi.index.dayofweek < 5"
+        "status": "blocked",
+        "seconds": 0,
+        "message": "Skipped to protect last successful outputs: price refresh or data-quality preflight did not pass."
       },
       {
         "name": "asof",
-        "status": "ok",
-        "seconds": 11,
-        "retry_count": 0,
-        "message": "                            \nTATASTEEL        2            29.511                 0.237\nJIOFIN           2            26.343                 0.198\nTMPV             2            32.003                 0.209\nHDFCBANK         1            23.299                 0.198\nPOWERGRID        1            24.476                 0.314\nMARUTI           1            25.310                 0.222\nICICIBANK        1            23.222                 0.214\nNTPC             1            23.773                 0.339"
+        "status": "blocked",
+        "seconds": 0,
+        "message": "Skipped to protect last successful outputs: price refresh or data-quality preflight did not pass."
       },
       {
         "name": "check",
         "status": "failed",
         "seconds": 1,
         "retry_count": 0,
-        "message": "6d\n - HINDALCO: missing event_prob_long_126d\n - HINDUNILVR: missing event_prob_long_126d\n - LT: missing event_prob_long_126d\n - TECHM: missing event_prob_long_126d\n - TITAN: missing event_prob_long_126d\n - ULTRACEMCO: missing event_prob_long_126d\n\n[stderr]\n/home/runner/work/MoneyMentor/MoneyMentor/tools/check_pipeline.py:26: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.\n  wide = wide[wide.index.dayofweek < 5]"
+        "message": "N: missing event_prob_long_126d\n - ULTRACEMCO: missing event_prob_long_126d\n - Model C evaluation is older than news_daily_features.csv - re-run: python run_all.py --steps vol,events --news data/processed/news_daily_features.csv --test-start 2022\n\n[stderr]\n/home/runner/work/MoneyMentor/MoneyMentor/tools/check_pipeline.py:26: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.\n  wide = wide[wide.index.dayofweek < 5]"
       }
     ],
-    "finished": "2026-12-11T12:27:47+05:30",
+    "finished": "2026-12-12T12:26:30+05:30",
     "mode": "targeted",
     "status": "failed",
     "failed_steps": [
+      "prices",
       "check"
     ],
-    "blocked_steps": [],
+    "blocked_steps": [
+      "asof_early",
+      "retrain_news",
+      "connectedness",
+      "asof"
+    ],
     "warning_steps": []
   },
   "history": [
@@ -236,6 +238,20 @@
       "finished": "2026-12-11T12:27:47+05:30",
       "status": "failed",
       "failed": [
+        "check"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "started": "2026-12-12T12:20:17+05:30",
+      "finished": "2026-12-12T12:26:30+05:30",
+      "status": "failed",
+      "failed": [
+        "prices",
+        "asof_early",
+        "retrain_news",
+        "connectedness",
+        "asof",
         "check"
       ]
     }

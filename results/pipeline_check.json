@@ -143,7 +143,8 @@
     "LT: missing event_prob_long_126d",
     "TECHM: missing event_prob_long_126d",
     "TITAN: missing event_prob_long_126d",
-    "ULTRACEMCO: missing event_prob_long_126d"
+    "ULTRACEMCO: missing event_prob_long_126d",
+    "Model C evaluation is older than news_daily_features.csv - re-run: python run_all.py --steps vol,events --news data/processed/news_daily_features.csv --test-start 2022"
   ],
   "info": {
     "price_end": "2026-12-10",
@@ -182,6 +183,6 @@
       "event_medium_63d": false,
       "event_long_126d": false
     },
-    "issues_count": 144
+    "issues_count": 145
   }
 }
