@@ -1,7 +1,7 @@
 {
-  "asof_price_date": "2026-12-10",
-  "run_date": "2026-12-11",
-  "days_since_last_price": 1,
+  "asof_price_date": "2026-12-15",
+  "run_date": "2026-12-15",
+  "days_since_last_price": 0,
   "models": {
     "vol_short_20d": {
       "feature_set": "A",
@@ -13,7 +13,7 @@
     },
     "vol_medium_63d": {
       "feature_set": "A",
-      "train_rows": 25001,
+      "train_rows": 25051,
       "interval_80pct_ratio": [
         0.6759198761501326,
         1.2883910598611508
@@ -21,7 +21,7 @@
     },
     "vol_long_126d": {
       "feature_set": "A",
-      "train_rows": 24351,
+      "train_rows": 24401,
       "interval_80pct_ratio": [
         0.6839392721584707,
         1.230267089346116
@@ -34,13 +34,13 @@
     },
     "event_medium_63d": {
       "feature_set": "B",
-      "train_rows": 23504,
-      "base_event_rate_train": 0.5083815520762424
+      "train_rows": 23554,
+      "base_event_rate_train": 0.5086609493079731
     },
     "event_long_126d": {
       "feature_set": "B",
-      "train_rows": 22854,
-      "base_event_rate_train": 0.7382077535661153
+      "train_rows": 22904,
+      "base_event_rate_train": 0.7383863080684596
     }
   },
   "evaluation_data_end": {
@@ -78,69 +78,69 @@
     "vol_short_20d": {
       "use_model_c": false,
       "metric": "QLIKE C minus B (negative = news better)",
-      "diff": -0.0011993201066869286,
+      "diff": -0.0012021871932169116,
       "ci95": [
-        -0.005595523477202943,
-        0.003104761101126885
+        -0.005596406997855196,
+        0.00309917028239337
       ],
       "result": "no reliable difference"
     },
     "vol_medium_63d": {
       "use_model_c": false,
       "metric": "QLIKE C minus B (negative = news better)",
-      "diff": 0.012086997709887557,
+      "diff": 0.011981086104462392,
       "ci95": [
-        0.004273192227228613,
-        0.01985414323153975
+        0.004091288680895446,
+        0.019789459111299677
       ],
       "result": "news worse"
     },
     "vol_long_126d": {
       "use_model_c": false,
       "metric": "QLIKE C minus B (negative = news better)",
-      "diff": 0.022235281596473977,
+      "diff": 0.02210922501301362,
       "ci95": [
-        0.007747814428624854,
-        0.03927115257723498
+        0.007520268768480445,
+        0.039078043498871784
       ],
       "result": "news worse"
     },
     "event_short_20d": {
       "use_model_c": false,
       "metric": "Brier C minus B (negative = news better)",
-      "diff": 0.0026783171981808185,
+      "diff": 0.00267831719819539,
       "ci95": [
-        0.0010081824071189968,
-        0.004307675866839841
+        0.0010081824071316123,
+        0.004307675866841457
       ],
       "result": "news worse"
     },
     "event_medium_63d": {
       "use_model_c": false,
       "metric": "Brier C minus B (negative = news better)",
-      "diff": 0.009198392729396904,
+      "diff": 0.009130034767769635,
       "ci95": [
-        0.001768245261822346,
-        0.01798657714060048
+        0.001880694533643021,
+        0.018181359183883562
       ],
       "result": "news worse"
     },
     "event_long_126d": {
       "use_model_c": false,
       "metric": "Brier C minus B (negative = news better)",
-      "diff": 0.00780504984189917,
+      "diff": 0.007750362227760127,
       "ci95": [
-        0.0020778762958777518,
-        0.014571433458626703
+        0.0020344299571169117,
+        0.014470838509587435
       ],
       "result": "news worse"
     }
   },
   "news_evaluation_present": true,
   "news_features_file_present": true,
-  "connectedness_window_end": "2026-12-10",
+  "connectedness_window_end": "2026-12-15",
   "connectedness_stale": false,
-  "fo_ban_file_last_date": "2026-12-11",
+  "fo_ban_file_last_date": "2026-12-15",
   "fo_ban_covers_asof": true,
   "stocks_with_stale_price": [],
   "flag_rules": {
@@ -150,20 +150,7 @@
     "deep_drawdown": "close more than 25% below its trailing-252d high",
     "high_transmission_exposure": "net volatility transmitter in the top decile in the latest stock-level connectedness window"
   },
-  "event_prob_top_decile_threshold_short": 0.2768675466015166,
+  "event_prob_top_decile_threshold_short": 0.2724555639390579,
   "n_stocks": 50,
-  "stocks_missing_latest_features": [
-    "APOLLOHOSP",
-    "BAJAJ-AUTO",
-    "BAJAJFINSV",
-    "BAJFINANCE",
-    "CIPLA",
-    "HDFCLIFE",
-    "HINDALCO",
-    "HINDUNILVR",
-    "LT",
-    "TECHM",
-    "TITAN",
-    "ULTRACEMCO"
-  ]
+  "stocks_missing_latest_features": []
 }

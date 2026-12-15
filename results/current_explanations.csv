@@ -1,685 +1,901 @@
 ticker,task,horizon,feature,contribution_log_vol,effect,contribution_log_odds
-ADANIENT,volatility,short_20d,252d vol,0.08623995927112957,raises forecast,
-ADANIENT,volatility,short_20d,21d return,0.037791654722818015,raises forecast,
-ADANIENT,volatility,short_20d,21d vol,-0.03190063762780512,lowers forecast,
-ADANIPORTS,volatility,short_20d,21d vol,-0.053903237369335624,lowers forecast,
-ADANIPORTS,volatility,short_20d,5d vol,-0.042945546472933395,lowers forecast,
-ADANIPORTS,volatility,short_20d,252d vol,0.024739972464664195,raises forecast,
-ASIANPAINT,volatility,short_20d,252d vol,-0.05341428324491347,lowers forecast,
-ASIANPAINT,volatility,short_20d,126d vol,-0.03682506381370199,lowers forecast,
-ASIANPAINT,volatility,short_20d,21d vol,-0.03148484229524745,lowers forecast,
-AXISBANK,volatility,short_20d,21d return,-0.03069181593308037,lowers forecast,
-AXISBANK,volatility,short_20d,252d vol,-0.022701884800995595,lowers forecast,
-AXISBANK,volatility,short_20d,21d vol,0.018576145129551153,raises forecast,
-BEL,volatility,short_20d,252d vol,-0.03758763893822256,lowers forecast,
-BEL,volatility,short_20d,126d vol,-0.026988798484096212,lowers forecast,
-BEL,volatility,short_20d,21d return,-0.02107401611239134,lowers forecast,
-BHARTIARTL,volatility,short_20d,252d vol,-0.0834311712286517,lowers forecast,
-BHARTIARTL,volatility,short_20d,5d vol,-0.033524059185283527,lowers forecast,
-BHARTIARTL,volatility,short_20d,126d vol,-0.02342747563582742,lowers forecast,
-COALINDIA,volatility,short_20d,21d vol,-0.07251354590821749,lowers forecast,
-COALINDIA,volatility,short_20d,252d vol,-0.054080993894586614,lowers forecast,
-COALINDIA,volatility,short_20d,5d vol,-0.05040047872228996,lowers forecast,
-DRREDDY,volatility,short_20d,252d vol,-0.046017206275694465,lowers forecast,
-DRREDDY,volatility,short_20d,5d vol,0.025637246710805812,raises forecast,
-DRREDDY,volatility,short_20d,21d vol,-0.02372309672197627,lowers forecast,
-EICHERMOT,volatility,short_20d,5d vol,-0.03263743958183016,lowers forecast,
-EICHERMOT,volatility,short_20d,21d return,-0.02876993837010352,lowers forecast,
-EICHERMOT,volatility,short_20d,126d vol,-0.021756203339046102,lowers forecast,
-ETERNAL,volatility,short_20d,252d vol,0.06582948559386341,raises forecast,
-ETERNAL,volatility,short_20d,5d vol,0.048689609435675164,raises forecast,
-ETERNAL,volatility,short_20d,21d return,-0.04350637219763564,lowers forecast,
-GRASIM,volatility,short_20d,252d vol,-0.05537991656293846,lowers forecast,
-GRASIM,volatility,short_20d,126d vol,-0.021788259068433756,lowers forecast,
-GRASIM,volatility,short_20d,5d vol,-0.01512688958432504,lowers forecast,
-HCLTECH,volatility,short_20d,5d vol,0.06658238540325682,raises forecast,
-HCLTECH,volatility,short_20d,21d vol,0.06069561495592371,raises forecast,
-HCLTECH,volatility,short_20d,252d vol,0.04425312147946831,raises forecast,
-HDFCBANK,volatility,short_20d,252d vol,-0.05346810768217104,lowers forecast,
-HDFCBANK,volatility,short_20d,5d vol,-0.03899349413126992,lowers forecast,
-HDFCBANK,volatility,short_20d,21d return,-0.024034979456301012,lowers forecast,
-ICICIBANK,volatility,short_20d,252d vol,-0.07786669432283176,lowers forecast,
-ICICIBANK,volatility,short_20d,5d vol,-0.04264681765488947,lowers forecast,
-ICICIBANK,volatility,short_20d,126d vol,-0.025577325227582357,lowers forecast,
-ITC,volatility,short_20d,252d vol,-0.05825510866467754,lowers forecast,
-ITC,volatility,short_20d,5d vol,-0.04289399697888834,lowers forecast,
-ITC,volatility,short_20d,21d return,-0.02809396460517562,lowers forecast,
-INFY,volatility,short_20d,252d vol,0.04605525462633559,raises forecast,
-INFY,volatility,short_20d,5d vol,0.03660306468106812,raises forecast,
-INFY,volatility,short_20d,21d vol,0.02807709164800677,raises forecast,
-INDIGO,volatility,short_20d,252d vol,0.07112494266875187,raises forecast,
-INDIGO,volatility,short_20d,5d vol,-0.026294657107958135,lowers forecast,
-INDIGO,volatility,short_20d,21d return,-0.012945958827910152,lowers forecast,
-JSWSTEEL,volatility,short_20d,252d vol,-0.033907455286067256,lowers forecast,
-JSWSTEEL,volatility,short_20d,5d vol,0.02902263657631571,raises forecast,
-JSWSTEEL,volatility,short_20d,21d vol,-0.026069279666692178,lowers forecast,
-JIOFIN,volatility,short_20d,21d return,0.03962526682094263,raises forecast,
-JIOFIN,volatility,short_20d,21d vol,-0.027041091270983735,lowers forecast,
-JIOFIN,volatility,short_20d,5d vol,-0.02083734580132899,lowers forecast,
-KOTAKBANK,volatility,short_20d,252d vol,-0.0719843926782671,lowers forecast,
-KOTAKBANK,volatility,short_20d,126d vol,-0.023976104800300543,lowers forecast,
-KOTAKBANK,volatility,short_20d,21d return,-0.021434034533470574,lowers forecast,
-M&M,volatility,short_20d,5d vol,-0.03165716329399315,lowers forecast,
-M&M,volatility,short_20d,21d vol,0.02167454716419366,raises forecast,
-M&M,volatility,short_20d,21d return,-0.00958021457845648,lowers forecast,
-MARUTI,volatility,short_20d,5d vol,-0.04178759537267434,lowers forecast,
-MARUTI,volatility,short_20d,21d vol,0.032382396357288054,raises forecast,
-MARUTI,volatility,short_20d,252d vol,-0.025447919048193223,lowers forecast,
-MAXHEALTH,volatility,short_20d,21d return,-0.06031006814433332,lowers forecast,
-MAXHEALTH,volatility,short_20d,21d vol,0.05265125191786734,raises forecast,
-MAXHEALTH,volatility,short_20d,63d vol,0.020688060138021363,raises forecast,
-NTPC,volatility,short_20d,252d vol,-0.09925135419218552,lowers forecast,
-NTPC,volatility,short_20d,126d vol,-0.04383336966344627,lowers forecast,
-NTPC,volatility,short_20d,21d return,0.026074001307086245,raises forecast,
-NESTLEIND,volatility,short_20d,252d vol,-0.0567411220498575,lowers forecast,
-NESTLEIND,volatility,short_20d,5d vol,-0.035728440712142186,lowers forecast,
-NESTLEIND,volatility,short_20d,63d vol,0.012415280207252289,raises forecast,
-ONGC,volatility,short_20d,21d vol,-0.08494437774291097,lowers forecast,
-ONGC,volatility,short_20d,126d vol,-0.05498131627226505,lowers forecast,
-ONGC,volatility,short_20d,252d vol,-0.052694150899724616,lowers forecast,
-POWERGRID,volatility,short_20d,252d vol,-0.08173285175167909,lowers forecast,
-POWERGRID,volatility,short_20d,126d vol,-0.0313952395937828,lowers forecast,
-POWERGRID,volatility,short_20d,21d vol,0.016587047254290055,raises forecast,
-RELIANCE,volatility,short_20d,252d vol,-0.05001163544680071,lowers forecast,
-RELIANCE,volatility,short_20d,21d vol,-0.032110940876558275,lowers forecast,
-RELIANCE,volatility,short_20d,21d return,0.02071266156810247,raises forecast,
-SBILIFE,volatility,short_20d,252d vol,-0.08322199166966285,lowers forecast,
-SBILIFE,volatility,short_20d,126d vol,-0.03322255753031515,lowers forecast,
-SBILIFE,volatility,short_20d,5d vol,-0.03266319917995497,lowers forecast,
-SHRIRAMFIN,volatility,short_20d,252d vol,0.0937375886231532,raises forecast,
-SHRIRAMFIN,volatility,short_20d,21d return,0.035834243371215865,raises forecast,
-SHRIRAMFIN,volatility,short_20d,63d vol,0.03148769796911843,raises forecast,
-SBIN,volatility,short_20d,5d vol,-0.05133136133373681,lowers forecast,
-SBIN,volatility,short_20d,252d vol,-0.04302228306688615,lowers forecast,
-SBIN,volatility,short_20d,126d vol,-0.036095890041878284,lowers forecast,
-SUNPHARMA,volatility,short_20d,252d vol,-0.10703582187029505,lowers forecast,
-SUNPHARMA,volatility,short_20d,126d vol,-0.055110075755140854,lowers forecast,
-SUNPHARMA,volatility,short_20d,63d vol,-0.029512095891969296,lowers forecast,
-TCS,volatility,short_20d,21d vol,0.03981030154241028,raises forecast,
-TCS,volatility,short_20d,252d vol,0.03432660692219535,raises forecast,
-TCS,volatility,short_20d,5d vol,0.03287016362144921,raises forecast,
-TATACONSUM,volatility,short_20d,252d vol,-0.039909340830720653,lowers forecast,
-TATACONSUM,volatility,short_20d,21d vol,0.024229932855565118,raises forecast,
-TATACONSUM,volatility,short_20d,21d return,-0.013481633131630498,lowers forecast,
-TMPV,volatility,short_20d,21d vol,0.06884439201814342,raises forecast,
-TMPV,volatility,short_20d,21d return,0.06385052582415977,raises forecast,
-TMPV,volatility,short_20d,252d vol,0.050323216155651704,raises forecast,
-TATASTEEL,volatility,short_20d,21d return,0.06251924590341555,raises forecast,
-TATASTEEL,volatility,short_20d,21d vol,0.05052119383480576,raises forecast,
-TATASTEEL,volatility,short_20d,5d vol,-0.014917753099705664,lowers forecast,
-TRENT,volatility,short_20d,252d vol,0.07492832452186214,raises forecast,
-TRENT,volatility,short_20d,126d vol,0.03453633614454031,raises forecast,
-TRENT,volatility,short_20d,63d vol,0.027113305363548695,raises forecast,
-WIPRO,volatility,short_20d,5d vol,0.02416076620375358,raises forecast,
-WIPRO,volatility,short_20d,126d vol,-0.010174576148678253,lowers forecast,
-WIPRO,volatility,short_20d,63d vol,0.009301437951748431,raises forecast,
-ADANIENT,volatility,medium_63d,252d vol,0.083059525486571,raises forecast,
-ADANIENT,volatility,medium_63d,21d vol,-0.03462441891097927,lowers forecast,
-ADANIENT,volatility,medium_63d,126d vol,0.03141912570495368,raises forecast,
-ADANIPORTS,volatility,medium_63d,21d vol,-0.05840861769540298,lowers forecast,
-ADANIPORTS,volatility,medium_63d,5d vol,-0.03016804152624527,lowers forecast,
-ADANIPORTS,volatility,medium_63d,252d vol,0.02333300567110018,raises forecast,
-ASIANPAINT,volatility,medium_63d,126d vol,-0.05601883386032973,lowers forecast,
-ASIANPAINT,volatility,medium_63d,252d vol,-0.05256752609634304,lowers forecast,
-ASIANPAINT,volatility,medium_63d,21d vol,-0.03417495571302267,lowers forecast,
-AXISBANK,volatility,medium_63d,252d vol,-0.02274077702704966,lowers forecast,
-AXISBANK,volatility,medium_63d,21d return,-0.02254151241245501,lowers forecast,
-AXISBANK,volatility,medium_63d,126d vol,-0.021555111876570113,lowers forecast,
-BEL,volatility,medium_63d,126d vol,-0.041158638419204724,lowers forecast,
-BEL,volatility,medium_63d,252d vol,-0.03719727263969338,lowers forecast,
-BEL,volatility,medium_63d,21d vol,-0.02116965760633525,lowers forecast,
-BHARTIARTL,volatility,medium_63d,252d vol,-0.08171882104867033,lowers forecast,
-BHARTIARTL,volatility,medium_63d,126d vol,-0.03577834907351877,lowers forecast,
-BHARTIARTL,volatility,medium_63d,5d vol,-0.02354457040400793,lowers forecast,
-COALINDIA,volatility,medium_63d,21d vol,-0.07852584397447517,lowers forecast,
-COALINDIA,volatility,medium_63d,126d vol,-0.07174972458658298,lowers forecast,
-COALINDIA,volatility,medium_63d,252d vol,-0.053215010899131686,lowers forecast,
-DRREDDY,volatility,medium_63d,252d vol,-0.04538375765800289,lowers forecast,
-DRREDDY,volatility,medium_63d,126d vol,-0.03499453547805789,lowers forecast,
-DRREDDY,volatility,medium_63d,21d vol,-0.02578472447683143,lowers forecast,
-EICHERMOT,volatility,medium_63d,126d vol,-0.03325346466533215,lowers forecast,
-EICHERMOT,volatility,medium_63d,5d vol,-0.022921261242663433,lowers forecast,
-EICHERMOT,volatility,medium_63d,21d return,-0.021119668052038073,lowers forecast,
-ETERNAL,volatility,medium_63d,252d vol,0.06323762594105391,raises forecast,
-ETERNAL,volatility,medium_63d,21d vol,0.03876540458124578,raises forecast,
-ETERNAL,volatility,medium_63d,5d vol,0.03425308333564298,raises forecast,
-GRASIM,volatility,medium_63d,252d vol,-0.05447647670617679,lowers forecast,
-GRASIM,volatility,medium_63d,126d vol,-0.03330189304620091,lowers forecast,
-GRASIM,volatility,medium_63d,5d vol,-0.010611036890399947,lowers forecast,
-HCLTECH,volatility,medium_63d,21d vol,0.06546955652898484,raises forecast,
-HCLTECH,volatility,medium_63d,5d vol,0.046832019261533464,raises forecast,
-HCLTECH,volatility,medium_63d,252d vol,0.04228345658684592,raises forecast,
-HDFCBANK,volatility,medium_63d,252d vol,-0.05261979840541747,lowers forecast,
-HDFCBANK,volatility,medium_63d,126d vol,-0.03132289606034485,lowers forecast,
-HDFCBANK,volatility,medium_63d,5d vol,-0.027389679282643714,lowers forecast,
-ICICIBANK,volatility,medium_63d,252d vol,-0.07631480622791846,lowers forecast,
-ICICIBANK,volatility,medium_63d,126d vol,-0.03902624693230716,lowers forecast,
-ICICIBANK,volatility,medium_63d,5d vol,-0.02995802991775033,lowers forecast,
-ITC,volatility,medium_63d,252d vol,-0.057268757273296375,lowers forecast,
-ITC,volatility,medium_63d,126d vol,-0.040794758978578524,lowers forecast,
-ITC,volatility,medium_63d,5d vol,-0.030131801326078476,lowers forecast,
-INFY,volatility,medium_63d,252d vol,0.044033621858347576,raises forecast,
-INFY,volatility,medium_63d,126d vol,0.04043981851131024,raises forecast,
-INFY,volatility,medium_63d,21d vol,0.03020983942630533,raises forecast,
-INDIGO,volatility,medium_63d,252d vol,0.06838037862018215,raises forecast,
-INDIGO,volatility,medium_63d,5d vol,-0.01846217370503073,lowers forecast,
-INDIGO,volatility,medium_63d,126d vol,0.014785578356818813,raises forecast,
-JSWSTEEL,volatility,medium_63d,252d vol,-0.0336232139571,lowers forecast,
-JSWSTEEL,volatility,medium_63d,126d vol,-0.0284881781097217,lowers forecast,
-JSWSTEEL,volatility,medium_63d,21d vol,-0.028320883030696308,lowers forecast,
-JIOFIN,volatility,medium_63d,21d return,0.029480504744515697,raises forecast,
-JIOFIN,volatility,medium_63d,21d vol,-0.02937138436458424,lowers forecast,
-JIOFIN,volatility,medium_63d,126d vol,-0.014640492810770275,lowers forecast,
-KOTAKBANK,volatility,medium_63d,252d vol,-0.07060213173840567,lowers forecast,
-KOTAKBANK,volatility,medium_63d,126d vol,-0.03660719379614262,lowers forecast,
-KOTAKBANK,volatility,medium_63d,21d return,-0.015692416233497968,lowers forecast,
-M&M,volatility,medium_63d,21d vol,0.02328886679043562,raises forecast,
-M&M,volatility,medium_63d,5d vol,-0.0222321097864158,lowers forecast,
-M&M,volatility,medium_63d,126d vol,-0.009429295297682525,lowers forecast,
-MARUTI,volatility,medium_63d,21d vol,0.03486375415619892,raises forecast,
-MARUTI,volatility,medium_63d,5d vol,-0.029353981554675543,lowers forecast,
-MARUTI,volatility,medium_63d,252d vol,-0.025407624247608226,lowers forecast,
-MAXHEALTH,volatility,medium_63d,21d vol,0.05677382366837813,raises forecast,
-MAXHEALTH,volatility,medium_63d,21d return,-0.04445370166073741,lowers forecast,
-MAXHEALTH,volatility,medium_63d,126d vol,0.016453824094392944,raises forecast,
-NTPC,volatility,medium_63d,252d vol,-0.09708279948706153,lowers forecast,
-NTPC,volatility,medium_63d,126d vol,-0.06660667295866293,lowers forecast,
-NTPC,volatility,medium_63d,21d return,0.01945500113358596,raises forecast,
-NESTLEIND,volatility,medium_63d,252d vol,-0.05579842929038206,lowers forecast,
-NESTLEIND,volatility,medium_63d,5d vol,-0.025094289353868537,lowers forecast,
-NESTLEIND,volatility,medium_63d,21d return,0.007939671720042348,raises forecast,
-ONGC,volatility,medium_63d,21d vol,-0.09196322768754754,lowers forecast,
-ONGC,volatility,medium_63d,126d vol,-0.08344849857266487,lowers forecast,
-ONGC,volatility,medium_63d,252d vol,-0.05186816011241145,lowers forecast,
-POWERGRID,volatility,medium_63d,252d vol,-0.08006947578598582,lowers forecast,
-POWERGRID,volatility,medium_63d,126d vol,-0.04781569512676049,lowers forecast,
-POWERGRID,volatility,medium_63d,21d vol,0.017789420788857438,raises forecast,
-RELIANCE,volatility,medium_63d,252d vol,-0.04926300000305151,lowers forecast,
-RELIANCE,volatility,medium_63d,21d vol,-0.03485175087775198,lowers forecast,
-RELIANCE,volatility,medium_63d,126d vol,-0.01793327228481832,lowers forecast,
-SBILIFE,volatility,medium_63d,252d vol,-0.08151567357297647,lowers forecast,
-SBILIFE,volatility,medium_63d,126d vol,-0.050576326398897226,lowers forecast,
-SBILIFE,volatility,medium_63d,21d vol,-0.024978349747221497,lowers forecast,
-SHRIRAMFIN,volatility,medium_63d,252d vol,0.09034094669194301,raises forecast,
-SHRIRAMFIN,volatility,medium_63d,126d vol,0.04519982076224056,raises forecast,
-SHRIRAMFIN,volatility,medium_63d,21d return,0.02667582799713057,raises forecast,
-SBIN,volatility,medium_63d,126d vol,-0.05491723031500559,lowers forecast,
-SBIN,volatility,medium_63d,252d vol,-0.04247519865392359,lowers forecast,
-SBIN,volatility,medium_63d,5d vol,-0.036063416733063076,lowers forecast,
-SUNPHARMA,volatility,medium_63d,252d vol,-0.10464278749962193,lowers forecast,
-SUNPHARMA,volatility,medium_63d,126d vol,-0.0836430227153467,lowers forecast,
-SUNPHARMA,volatility,medium_63d,21d vol,-0.014412025089849009,lowers forecast,
-TCS,volatility,medium_63d,21d vol,0.042893113211498884,raises forecast,
-TCS,volatility,medium_63d,252d vol,0.03264319161785906,raises forecast,
-TCS,volatility,medium_63d,126d vol,0.03155639271872651,raises forecast,
-TATACONSUM,volatility,medium_63d,252d vol,-0.039452023921580245,lowers forecast,
-TATACONSUM,volatility,medium_63d,21d vol,0.026051167698892864,raises forecast,
-TATACONSUM,volatility,medium_63d,126d vol,-0.016514440868737445,lowers forecast,
-TMPV,volatility,medium_63d,21d vol,0.0742781580476481,raises forecast,
-TMPV,volatility,medium_63d,252d vol,0.04817850874514554,raises forecast,
-TMPV,volatility,medium_63d,21d return,0.04740284722715118,raises forecast,
-TATASTEEL,volatility,medium_63d,21d vol,0.05447129008302731,raises forecast,
-TATASTEEL,volatility,medium_63d,21d return,0.046417939091528554,raises forecast,
-TATASTEEL,volatility,medium_63d,126d vol,-0.016642340396554805,lowers forecast,
-TRENT,volatility,medium_63d,252d vol,0.07207408285349284,raises forecast,
-TRENT,volatility,medium_63d,126d vol,0.0517908189699961,raises forecast,
-TRENT,volatility,medium_63d,63d vol,0.010236942568979515,raises forecast,
-WIPRO,volatility,medium_63d,5d vol,0.01700887551067594,raises forecast,
-WIPRO,volatility,medium_63d,126d vol,-0.01575645357341895,lowers forecast,
-WIPRO,volatility,medium_63d,21d vol,0.007852453485914056,raises forecast,
-ADANIENT,volatility,long_126d,252d vol,0.05597483189833224,raises forecast,
-ADANIENT,volatility,long_126d,126d vol,0.03828368832122082,raises forecast,
-ADANIENT,volatility,long_126d,21d vol,-0.0326142951632078,lowers forecast,
-ADANIPORTS,volatility,long_126d,21d vol,-0.054638619241210995,lowers forecast,
-ADANIPORTS,volatility,long_126d,5d vol,-0.022425277917527527,lowers forecast,
-ADANIPORTS,volatility,long_126d,252d vol,0.015066082682769388,raises forecast,
-ASIANPAINT,volatility,long_126d,126d vol,-0.06836867965685332,lowers forecast,
-ASIANPAINT,volatility,long_126d,252d vol,-0.036920804030122864,lowers forecast,
-ASIANPAINT,volatility,long_126d,21d vol,-0.03219808929381292,lowers forecast,
-AXISBANK,volatility,long_126d,126d vol,-0.026331587561152607,lowers forecast,
-AXISBANK,volatility,long_126d,21d vol,0.017912326005316326,raises forecast,
-AXISBANK,volatility,long_126d,252d vol,-0.016491436952297805,lowers forecast,
-BEL,volatility,long_126d,126d vol,-0.050242970407775346,lowers forecast,
-BEL,volatility,long_126d,252d vol,-0.026393188391703425,lowers forecast,
-BEL,volatility,long_126d,21d vol,-0.02015509794359303,lowers forecast,
-BHARTIARTL,volatility,long_126d,252d vol,-0.05688752933402645,lowers forecast,
-BHARTIARTL,volatility,long_126d,126d vol,-0.04368036759799476,lowers forecast,
-BHARTIARTL,volatility,long_126d,5d vol,-0.01753713001161112,lowers forecast,
-COALINDIA,volatility,long_126d,126d vol,-0.08755641865145548,lowers forecast,
-COALINDIA,volatility,long_126d,21d vol,-0.07326730272711315,lowers forecast,
-COALINDIA,volatility,long_126d,252d vol,-0.03736428865805706,lowers forecast,
-DRREDDY,volatility,long_126d,126d vol,-0.042724311710769985,lowers forecast,
-DRREDDY,volatility,long_126d,252d vol,-0.032000393760535886,lowers forecast,
-DRREDDY,volatility,long_126d,21d vol,-0.024428680136491215,lowers forecast,
-EICHERMOT,volatility,long_126d,126d vol,-0.04060064224366548,lowers forecast,
-EICHERMOT,volatility,long_126d,5d vol,-0.017077125383292393,lowers forecast,
-EICHERMOT,volatility,long_126d,21d return,-0.010583655391723956,lowers forecast,
-ETERNAL,volatility,long_126d,252d vol,0.042398130627457335,raises forecast,
-ETERNAL,volatility,long_126d,21d vol,0.035345162763908616,raises forecast,
-ETERNAL,volatility,long_126d,5d vol,0.025117767228874283,raises forecast,
-GRASIM,volatility,long_126d,126d vol,-0.04065971271514808,lowers forecast,
-GRASIM,volatility,long_126d,252d vol,-0.03822831000910602,lowers forecast,
-GRASIM,volatility,long_126d,63d vol,-0.00800364064009273,lowers forecast,
-HCLTECH,volatility,long_126d,21d vol,0.060073382623491156,raises forecast,
-HCLTECH,volatility,long_126d,126d vol,0.047687716387193706,raises forecast,
-HCLTECH,volatility,long_126d,5d vol,0.03440107173342058,raises forecast,
-HDFCBANK,volatility,long_126d,126d vol,-0.03824583302476677,lowers forecast,
-HDFCBANK,volatility,long_126d,252d vol,-0.03695660713382706,lowers forecast,
-HDFCBANK,volatility,long_126d,5d vol,-0.020374835584150125,lowers forecast,
-ICICIBANK,volatility,long_126d,252d vol,-0.0531861335764578,lowers forecast,
-ICICIBANK,volatility,long_126d,126d vol,-0.04764198792071135,lowers forecast,
-ICICIBANK,volatility,long_126d,5d vol,-0.022270288519168693,lowers forecast,
-ITC,volatility,long_126d,126d vol,-0.0497991288063214,lowers forecast,
-ITC,volatility,long_126d,252d vol,-0.04014083908015691,lowers forecast,
-ITC,volatility,long_126d,5d vol,-0.022398532506354745,lowers forecast,
-INFY,volatility,long_126d,126d vol,0.049286669788124716,raises forecast,
-INFY,volatility,long_126d,252d vol,0.029244647227097156,raises forecast,
-INFY,volatility,long_126d,21d vol,0.027422653313378658,raises forecast,
-INDIGO,volatility,long_126d,252d vol,0.045920578951553825,raises forecast,
-INDIGO,volatility,long_126d,126d vol,0.01799493477100239,raises forecast,
-INDIGO,volatility,long_126d,5d vol,-0.013786301130100124,lowers forecast,
-JSWSTEEL,volatility,long_126d,126d vol,-0.03478818850187296,lowers forecast,
-JSWSTEEL,volatility,long_126d,21d vol,-0.02677717959236109,lowers forecast,
-JSWSTEEL,volatility,long_126d,252d vol,-0.023945192580468413,lowers forecast,
-JIOFIN,volatility,long_126d,21d vol,-0.02774995071791503,lowers forecast,
-JIOFIN,volatility,long_126d,126d vol,-0.017897487535256135,lowers forecast,
-JIOFIN,volatility,long_126d,21d return,0.014836289035495326,raises forecast,
-KOTAKBANK,volatility,long_126d,252d vol,-0.049273326187652136,lowers forecast,
-KOTAKBANK,volatility,long_126d,126d vol,-0.04469135015972715,lowers forecast,
-KOTAKBANK,volatility,long_126d,21d vol,-0.011958254965022924,lowers forecast,
-M&M,volatility,long_126d,21d vol,0.021013787257011318,raises forecast,
-M&M,volatility,long_126d,5d vol,-0.0165685288807114,lowers forecast,
-M&M,volatility,long_126d,126d vol,-0.011541134327387704,lowers forecast,
-MARUTI,volatility,long_126d,21d vol,0.03173220887888696,raises forecast,
-MARUTI,volatility,long_126d,5d vol,-0.021824498436213084,lowers forecast,
-MARUTI,volatility,long_126d,252d vol,-0.018318052406858278,lowers forecast,
-MAXHEALTH,volatility,long_126d,21d vol,0.05202107695813618,raises forecast,
-MAXHEALTH,volatility,long_126d,21d return,-0.02230594416691964,lowers forecast,
-MAXHEALTH,volatility,long_126d,126d vol,0.02002977592198749,raises forecast,
-NTPC,volatility,long_126d,126d vol,-0.08128318632217607,lowers forecast,
-NTPC,volatility,long_126d,252d vol,-0.06741084699645379,lowers forecast,
-NTPC,volatility,long_126d,63d vol,-0.01674012661025992,lowers forecast,
-NESTLEIND,volatility,long_126d,252d vol,-0.03913376083579408,lowers forecast,
-NESTLEIND,volatility,long_126d,5d vol,-0.018680828730865334,lowers forecast,
-NESTLEIND,volatility,long_126d,63d vol,0.011033785877486211,raises forecast,
-ONGC,volatility,long_126d,126d vol,-0.10182598708899845,lowers forecast,
-ONGC,volatility,long_126d,21d vol,-0.08571040818295071,lowers forecast,
-ONGC,volatility,long_126d,252d vol,-0.036441784195467404,lowers forecast,
-POWERGRID,volatility,long_126d,126d vol,-0.058362908992287334,lowers forecast,
-POWERGRID,volatility,long_126d,252d vol,-0.05575783599295285,lowers forecast,
-POWERGRID,volatility,long_126d,21d vol,0.015921264187974432,raises forecast,
-RELIANCE,volatility,long_126d,252d vol,-0.03465742036664461,lowers forecast,
-RELIANCE,volatility,long_126d,21d vol,-0.03282480605553902,lowers forecast,
-RELIANCE,volatility,long_126d,126d vol,-0.02191385216547854,lowers forecast,
-SBILIFE,volatility,long_126d,126d vol,-0.0617301863595946,lowers forecast,
-SBILIFE,volatility,long_126d,252d vol,-0.05674838663556334,lowers forecast,
-SBILIFE,volatility,long_126d,21d vol,-0.023681971847756583,lowers forecast,
-SHRIRAMFIN,volatility,long_126d,252d vol,0.06096212790927924,raises forecast,
-SHRIRAMFIN,volatility,long_126d,126d vol,0.05509267800431194,raises forecast,
-SHRIRAMFIN,volatility,long_126d,63d vol,0.02866716032257083,raises forecast,
-SBIN,volatility,long_126d,126d vol,-0.06702499978067619,lowers forecast,
-SBIN,volatility,long_126d,252d vol,-0.030008221585693596,lowers forecast,
-SBIN,volatility,long_126d,5d vol,-0.02677608815584011,lowers forecast,
-SUNPHARMA,volatility,long_126d,126d vol,-0.10206325772693496,lowers forecast,
-SUNPHARMA,volatility,long_126d,252d vol,-0.07258894300194689,lowers forecast,
-SUNPHARMA,volatility,long_126d,63d vol,-0.027730105071656182,lowers forecast,
-TCS,volatility,long_126d,21d vol,0.03916744802969618,raises forecast,
-TCS,volatility,long_126d,126d vol,0.03845111963065367,raises forecast,
-TCS,volatility,long_126d,252d vol,0.02144294949541701,raises forecast,
-TATACONSUM,volatility,long_126d,252d vol,-0.027937545153476212,lowers forecast,
-TATACONSUM,volatility,long_126d,21d vol,0.023571696016530582,raises forecast,
-TATACONSUM,volatility,long_126d,126d vol,-0.020183233895804387,lowers forecast,
-TMPV,volatility,long_126d,21d vol,0.06823020540652659,raises forecast,
-TMPV,volatility,long_126d,126d vol,0.03828337343085458,raises forecast,
-TMPV,volatility,long_126d,252d vol,0.03208362292336687,raises forecast,
-TATASTEEL,volatility,long_126d,21d vol,0.049888915755486624,raises forecast,
-TATASTEEL,volatility,long_126d,21d return,0.02334512637824182,raises forecast,
-TATASTEEL,volatility,long_126d,126d vol,-0.020339239223156686,lowers forecast,
-TRENT,volatility,long_126d,126d vol,0.06313204179655064,raises forecast,
-TRENT,volatility,long_126d,252d vol,0.04845052411868927,raises forecast,
-TRENT,volatility,long_126d,63d vol,0.024622822381418625,raises forecast,
-WIPRO,volatility,long_126d,126d vol,-0.01925867961360325,lowers forecast,
-WIPRO,volatility,long_126d,5d vol,0.01239147359624998,raises forecast,
-WIPRO,volatility,long_126d,63d vol,0.008154887819579265,raises forecast,
-NESTLEIND,extreme_event,short_20d,252d vol,,raises probability,0.4209449892257498
-NESTLEIND,extreme_event,short_20d,idiosyncratic share,,raises probability,0.2652544350427302
-NESTLEIND,extreme_event,short_20d,intraday range,,lowers probability,-0.1921681098231262
-TMPV,extreme_event,short_20d,252d vol,,lowers probability,-0.39987514120992906
-TMPV,extreme_event,short_20d,beta to market,,raises probability,0.2699462546345052
-TMPV,extreme_event,short_20d,21d return,,raises probability,0.2365224052293245
-TRENT,extreme_event,short_20d,252d vol,,lowers probability,-0.5885128214282488
-TRENT,extreme_event,short_20d,idiosyncratic share,,raises probability,0.24864078572748508
-TRENT,extreme_event,short_20d,beta to market,,raises probability,0.06856136842208403
-SBIN,extreme_event,short_20d,252d vol,,raises probability,0.31576805232737054
-SBIN,extreme_event,short_20d,5d vol,,lowers probability,-0.196582451132377
-SBIN,extreme_event,short_20d,intraday range,,lowers probability,-0.13639362662144208
-ONGC,extreme_event,short_20d,beta to market,,lowers probability,-0.8141977543832312
-ONGC,extreme_event,short_20d,intraday range,,lowers probability,-0.6039305398274858
-ONGC,extreme_event,short_20d,idiosyncratic share,,raises probability,0.4764702448544333
-POWERGRID,extreme_event,short_20d,252d vol,,raises probability,0.6125467402540516
-POWERGRID,extreme_event,short_20d,beta to market,,lowers probability,-0.12452350866769984
-POWERGRID,extreme_event,short_20d,idiosyncratic share,,raises probability,0.09071123130369194
-GRASIM,extreme_event,short_20d,252d vol,,raises probability,0.4105091627196482
-GRASIM,extreme_event,short_20d,idiosyncratic share,,lowers probability,-0.22103519961196905
-GRASIM,extreme_event,short_20d,beta to market,,raises probability,0.18658071555833028
-ASIANPAINT,extreme_event,short_20d,252d vol,,raises probability,0.3954394260171367
-ASIANPAINT,extreme_event,short_20d,intraday range,,lowers probability,-0.17041730000316557
-ASIANPAINT,extreme_event,short_20d,idiosyncratic share,,lowers probability,-0.1296316928325485
-TATACONSUM,extreme_event,short_20d,252d vol,,raises probability,0.2919023498512878
-TATACONSUM,extreme_event,short_20d,idiosyncratic share,,raises probability,0.22786759010894506
-TATACONSUM,extreme_event,short_20d,beta to market,,lowers probability,-0.1638593641216066
-HCLTECH,extreme_event,short_20d,252d vol,,lowers probability,-0.35333811484211547
-HCLTECH,extreme_event,short_20d,idiosyncratic share,,raises probability,0.2709037220209235
-HCLTECH,extreme_event,short_20d,5d vol,,raises probability,0.25792625974172884
-INDIGO,extreme_event,short_20d,252d vol,,lowers probability,-0.5593537899077133
-INDIGO,extreme_event,short_20d,beta to market,,raises probability,0.42438942178087113
-INDIGO,extreme_event,short_20d,idiosyncratic share,,lowers probability,-0.18148124184168601
-JIOFIN,extreme_event,short_20d,beta to market,,raises probability,0.424117790845721
-JIOFIN,extreme_event,short_20d,idiosyncratic share,,lowers probability,-0.4057499762707683
-JIOFIN,extreme_event,short_20d,intraday range,,lowers probability,-0.21640864671412638
-BEL,extreme_event,short_20d,252d vol,,raises probability,0.2741027755517102
-BEL,extreme_event,short_20d,intraday range,,lowers probability,-0.20378809861077654
-BEL,extreme_event,short_20d,beta to market,,lowers probability,-0.12940627764289184
-SHRIRAMFIN,extreme_event,short_20d,252d vol,,lowers probability,-0.7327160454313714
-SHRIRAMFIN,extreme_event,short_20d,beta to market,,raises probability,0.6765666817596464
-SHRIRAMFIN,extreme_event,short_20d,idiosyncratic share,,lowers probability,-0.21478003149393712
-TATASTEEL,extreme_event,short_20d,21d return,,raises probability,0.23158511517541303
-TATASTEEL,extreme_event,short_20d,21d vol,,lowers probability,-0.10691069469676173
-TATASTEEL,extreme_event,short_20d,drawdown from 1y high,,raises probability,0.09292220377922349
-ADANIPORTS,extreme_event,short_20d,idiosyncratic share,,raises probability,0.2631555240392652
-ADANIPORTS,extreme_event,short_20d,252d vol,,lowers probability,-0.20373848294991664
-ADANIPORTS,extreme_event,short_20d,beta to market,,lowers probability,-0.1647337066147149
-DRREDDY,extreme_event,short_20d,beta to market,,lowers probability,-0.43443580588894565
-DRREDDY,extreme_event,short_20d,idiosyncratic share,,raises probability,0.3730914342618586
-DRREDDY,extreme_event,short_20d,252d vol,,raises probability,0.33872894937930936
-ITC,extreme_event,short_20d,252d vol,,raises probability,0.4325521284811629
-ITC,extreme_event,short_20d,intraday range,,lowers probability,-0.18982203243372808
-ITC,extreme_event,short_20d,5d vol,,lowers probability,-0.16405990368935683
-INFY,extreme_event,short_20d,252d vol,,lowers probability,-0.3671543602602225
-INFY,extreme_event,short_20d,idiosyncratic share,,raises probability,0.21150905941988435
-INFY,extreme_event,short_20d,5d vol,,raises probability,0.14236837844691824
-MAXHEALTH,extreme_event,short_20d,idiosyncratic share,,raises probability,0.2747453030139708
-MAXHEALTH,extreme_event,short_20d,21d return,,lowers probability,-0.22394939798520208
-MAXHEALTH,extreme_event,short_20d,intraday range,,raises probability,0.20579481222496143
-WIPRO,extreme_event,short_20d,idiosyncratic share,,raises probability,0.20247180886476593
-WIPRO,extreme_event,short_20d,beta to market,,lowers probability,-0.12989884666125362
-WIPRO,extreme_event,short_20d,5d vol,,raises probability,0.09440846458471808
-ETERNAL,extreme_event,short_20d,252d vol,,lowers probability,-0.5187556050121418
-ETERNAL,extreme_event,short_20d,5d vol,,raises probability,0.1889570090896273
-ETERNAL,extreme_event,short_20d,beta to market,,raises probability,0.1796783799719077
-HDFCBANK,extreme_event,short_20d,252d vol,,raises probability,0.3958520767848531
-HDFCBANK,extreme_event,short_20d,intraday range,,lowers probability,-0.15744262886272214
-HDFCBANK,extreme_event,short_20d,5d vol,,lowers probability,-0.14902507947254692
-SBILIFE,extreme_event,short_20d,252d vol,,raises probability,0.6239633896298366
-SBILIFE,extreme_event,short_20d,5d vol,,lowers probability,-0.12462441214131947
-SBILIFE,extreme_event,short_20d,beta to market,,lowers probability,-0.10291976416120953
-NTPC,extreme_event,short_20d,252d vol,,raises probability,0.7468542000904635
-NTPC,extreme_event,short_20d,beta to market,,lowers probability,-0.20241003308063776
-NTPC,extreme_event,short_20d,intraday range,,lowers probability,-0.13753691156404974
-COALINDIA,extreme_event,short_20d,beta to market,,lowers probability,-0.5339525581371765
-COALINDIA,extreme_event,short_20d,intraday range,,lowers probability,-0.42355840032956943
-COALINDIA,extreme_event,short_20d,252d vol,,raises probability,0.4005508340585216
-BHARTIARTL,extreme_event,short_20d,252d vol,,raises probability,0.6255670869402328
-BHARTIARTL,extreme_event,short_20d,intraday range,,lowers probability,-0.17709344288351625
-BHARTIARTL,extreme_event,short_20d,5d vol,,lowers probability,-0.12794267121694874
-SUNPHARMA,extreme_event,short_20d,252d vol,,raises probability,0.8065346483285285
-SUNPHARMA,extreme_event,short_20d,beta to market,,lowers probability,-0.2977491877782885
-SUNPHARMA,extreme_event,short_20d,intraday range,,lowers probability,-0.18141036987014011
-ADANIENT,extreme_event,short_20d,252d vol,,lowers probability,-0.6752346724424787
-ADANIENT,extreme_event,short_20d,beta to market,,raises probability,0.22490768128258587
-ADANIENT,extreme_event,short_20d,21d return,,raises probability,0.1398784139093836
-AXISBANK,extreme_event,short_20d,252d vol,,raises probability,0.15997955934556476
-AXISBANK,extreme_event,short_20d,21d return,,lowers probability,-0.11410480423882272
-AXISBANK,extreme_event,short_20d,drawdown from 1y high,,lowers probability,-0.06964402378184911
-MARUTI,extreme_event,short_20d,252d vol,,raises probability,0.1810323227754753
-MARUTI,extreme_event,short_20d,5d vol,,lowers probability,-0.15979518339975463
-MARUTI,extreme_event,short_20d,beta to market,,raises probability,0.09557579876522189
-RELIANCE,extreme_event,short_20d,252d vol,,raises probability,0.36935266509574904
-RELIANCE,extreme_event,short_20d,intraday range,,lowers probability,-0.16336216752990462
-RELIANCE,extreme_event,short_20d,beta to market,,raises probability,0.10059111410752294
-EICHERMOT,extreme_event,short_20d,5d vol,,lowers probability,-0.12452511955045159
-EICHERMOT,extreme_event,short_20d,21d return,,lowers probability,-0.10697717703686153
-EICHERMOT,extreme_event,short_20d,drawdown from 1y high,,lowers probability,-0.07612518064842398
-JSWSTEEL,extreme_event,short_20d,252d vol,,raises probability,0.24588825645772183
-JSWSTEEL,extreme_event,short_20d,intraday range,,lowers probability,-0.17519028649451457
-JSWSTEEL,extreme_event,short_20d,5d vol,,raises probability,0.11314896372334833
-M&M,extreme_event,short_20d,beta to market,,raises probability,0.2998192596963495
-M&M,extreme_event,short_20d,idiosyncratic share,,lowers probability,-0.20342459679113567
-M&M,extreme_event,short_20d,5d vol,,lowers probability,-0.12074656011923814
-ICICIBANK,extreme_event,short_20d,252d vol,,raises probability,0.5829064336045244
-ICICIBANK,extreme_event,short_20d,intraday range,,lowers probability,-0.1997089377960186
-ICICIBANK,extreme_event,short_20d,5d vol,,lowers probability,-0.16310712969505178
-KOTAKBANK,extreme_event,short_20d,252d vol,,raises probability,0.5378091431100306
-KOTAKBANK,extreme_event,short_20d,idiosyncratic share,,raises probability,0.14083736008222456
-KOTAKBANK,extreme_event,short_20d,beta to market,,lowers probability,-0.1401955575899789
-TCS,extreme_event,short_20d,252d vol,,lowers probability,-0.2772354353972335
-TCS,extreme_event,short_20d,idiosyncratic share,,raises probability,0.26837705838900167
-TCS,extreme_event,short_20d,intraday range,,raises probability,0.16825055013297838
-NESTLEIND,extreme_event,medium_63d,252d vol,,raises probability,0.42320495592428115
-NESTLEIND,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.38072549152588264
-NESTLEIND,extreme_event,medium_63d,beta to market,,lowers probability,-0.2251221165859102
-TMPV,extreme_event,medium_63d,252d vol,,lowers probability,-0.3912748718418636
-TMPV,extreme_event,medium_63d,beta to market,,raises probability,0.32518947579818486
-TMPV,extreme_event,medium_63d,21d return,,raises probability,0.17729393687918105
-TRENT,extreme_event,medium_63d,252d vol,,lowers probability,-0.578455448435266
-TRENT,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.35693912347688767
-TRENT,extreme_event,medium_63d,63d vol,,lowers probability,-0.093872522419101
-SBIN,extreme_event,medium_63d,252d vol,,raises probability,0.31884044258748806
-SBIN,extreme_event,medium_63d,intraday range,,lowers probability,-0.14563736521423676
-SBIN,extreme_event,medium_63d,5d vol,,lowers probability,-0.12556865665831282
-ONGC,extreme_event,medium_63d,beta to market,,lowers probability,-0.980784343493958
-ONGC,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.6831308748715806
-ONGC,extreme_event,medium_63d,intraday range,,lowers probability,-0.6346416372965823
-POWERGRID,extreme_event,medium_63d,252d vol,,raises probability,0.6133267078047948
-POWERGRID,extreme_event,medium_63d,beta to market,,lowers probability,-0.14999387538945272
-POWERGRID,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.1308256166815445
-GRASIM,extreme_event,medium_63d,252d vol,,raises probability,0.4128497394034881
-GRASIM,extreme_event,medium_63d,idiosyncratic share,,lowers probability,-0.31551312581953916
-GRASIM,extreme_event,medium_63d,beta to market,,raises probability,0.22476627504342292
-ASIANPAINT,extreme_event,medium_63d,252d vol,,raises probability,0.3978964066344345
-ASIANPAINT,extreme_event,medium_63d,idiosyncratic share,,lowers probability,-0.18464738934169977
-ASIANPAINT,extreme_event,medium_63d,intraday range,,lowers probability,-0.18122326477777548
-TATACONSUM,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.32719738118051295
-TATACONSUM,extreme_event,medium_63d,252d vol,,raises probability,0.29515908717053396
-TATACONSUM,extreme_event,medium_63d,beta to market,,lowers probability,-0.19737835287119088
-HCLTECH,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.3888137818664276
-HCLTECH,extreme_event,medium_63d,252d vol,,lowers probability,-0.34509731379307795
-HCLTECH,extreme_event,medium_63d,intraday range,,raises probability,0.2457138729679356
-INDIGO,extreme_event,medium_63d,252d vol,,lowers probability,-0.5495216515045457
-INDIGO,extreme_event,medium_63d,beta to market,,raises probability,0.5112337016427374
-INDIGO,extreme_event,medium_63d,idiosyncratic share,,lowers probability,-0.25888228093616894
-JIOFIN,extreme_event,medium_63d,idiosyncratic share,,lowers probability,-0.579976012830302
-JIOFIN,extreme_event,medium_63d,beta to market,,raises probability,0.5109064915240952
-JIOFIN,extreme_event,medium_63d,intraday range,,lowers probability,-0.2293263436689364
-BEL,extreme_event,medium_63d,252d vol,,raises probability,0.27749700302776853
-BEL,extreme_event,medium_63d,intraday range,,lowers probability,-0.21612631226127926
-BEL,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.17528554910357694
-SHRIRAMFIN,extreme_event,medium_63d,beta to market,,raises probability,0.8150096729285973
-SHRIRAMFIN,extreme_event,medium_63d,252d vol,,lowers probability,-0.7215447961429606
-SHRIRAMFIN,extreme_event,medium_63d,idiosyncratic share,,lowers probability,-0.3065573733391185
-TATASTEEL,extreme_event,medium_63d,21d return,,raises probability,0.17360663856342332
-TATASTEEL,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.07720294194120325
-TATASTEEL,extreme_event,medium_63d,extreme moves (63d),,raises probability,0.057046567579650674
-ADANIPORTS,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.3777204040412991
-ADANIPORTS,extreme_event,medium_63d,beta to market,,lowers probability,-0.19843159708560903
-ADANIPORTS,extreme_event,medium_63d,252d vol,,lowers probability,-0.19665324194415443
-DRREDDY,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.5351196588790851
-DRREDDY,extreme_event,medium_63d,beta to market,,lowers probability,-0.5233182152198551
-DRREDDY,extreme_event,medium_63d,252d vol,,raises probability,0.3416239816148423
-ITC,extreme_event,medium_63d,252d vol,,raises probability,0.43472243756375867
-ITC,extreme_event,medium_63d,intraday range,,lowers probability,-0.20151898216207986
-ITC,extreme_event,medium_63d,extreme moves (63d),,raises probability,0.11006655747217745
-INFY,extreme_event,medium_63d,252d vol,,lowers probability,-0.3588068376841912
-INFY,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.30377627577932215
-INFY,extreme_event,medium_63d,beta to market,,raises probability,0.10246021068686952
-MAXHEALTH,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.3943139135748054
-MAXHEALTH,extreme_event,medium_63d,intraday range,,raises probability,0.21226294966279763
-MAXHEALTH,extreme_event,medium_63d,21d return,,lowers probability,-0.1665985397440497
-WIPRO,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.29083731434008103
-WIPRO,extreme_event,medium_63d,beta to market,,lowers probability,-0.15646907668285645
-WIPRO,extreme_event,medium_63d,intraday range,,raises probability,0.06325771923120105
-ETERNAL,extreme_event,medium_63d,252d vol,,lowers probability,-0.5092370612328474
-ETERNAL,extreme_event,medium_63d,beta to market,,raises probability,0.21645163280691457
-ETERNAL,extreme_event,medium_63d,intraday range,,raises probability,0.12956065555981514
-HDFCBANK,extreme_event,medium_63d,252d vol,,raises probability,0.39830586994284395
-HDFCBANK,extreme_event,medium_63d,intraday range,,lowers probability,-0.1676528504696666
-HDFCBANK,extreme_event,medium_63d,idiosyncratic share,,lowers probability,-0.1534321660599205
-SBILIFE,extreme_event,medium_63d,252d vol,,raises probability,0.6246551709753071
-SBILIFE,extreme_event,medium_63d,beta to market,,lowers probability,-0.12396972685431909
-SBILIFE,extreme_event,medium_63d,intraday range,,lowers probability,-0.08656345382554555
-NTPC,extreme_event,medium_63d,252d vol,,raises probability,0.7465967297000987
-NTPC,extreme_event,medium_63d,beta to market,,lowers probability,-0.24381698460085194
-NTPC,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.1548205083760129
-COALINDIA,extreme_event,medium_63d,beta to market,,lowers probability,-0.6431973751249352
-COALINDIA,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.5650443573800704
-COALINDIA,extreme_event,medium_63d,intraday range,,lowers probability,-0.44598755611552515
-BHARTIARTL,extreme_event,medium_63d,252d vol,,raises probability,0.6262464807650259
-BHARTIARTL,extreme_event,medium_63d,intraday range,,lowers probability,-0.18820594849174538
-BHARTIARTL,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.1671471918896422
-SUNPHARMA,extreme_event,medium_63d,252d vol,,raises probability,0.8058161852172835
-SUNPHARMA,extreme_event,medium_63d,beta to market,,lowers probability,-0.35866375675742657
-SUNPHARMA,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.23466647587368034
-ADANIENT,extreme_event,medium_63d,252d vol,,lowers probability,-0.6645074294461852
-ADANIENT,extreme_event,medium_63d,beta to market,,raises probability,0.27093543097883727
-ADANIENT,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.12663624763900544
-AXISBANK,extreme_event,medium_63d,252d vol,,raises probability,0.1642553145833552
-AXISBANK,extreme_event,medium_63d,21d return,,lowers probability,-0.0845637025978621
-AXISBANK,extreme_event,medium_63d,beta to market,,raises probability,0.07060911077832278
-MARUTI,extreme_event,medium_63d,252d vol,,raises probability,0.18514545908224017
-MARUTI,extreme_event,medium_63d,beta to market,,raises probability,0.11514058162070065
-MARUTI,extreme_event,medium_63d,extreme moves (63d),,raises probability,0.11006655747217745
-RELIANCE,extreme_event,medium_63d,252d vol,,raises probability,0.37201114900685806
-RELIANCE,extreme_event,medium_63d,intraday range,,lowers probability,-0.17384418983827205
-RELIANCE,extreme_event,medium_63d,beta to market,,raises probability,0.12118209499720654
-EICHERMOT,extreme_event,medium_63d,idiosyncratic share,,lowers probability,-0.08872130219479431
-EICHERMOT,extreme_event,medium_63d,5d vol,,lowers probability,-0.07950368352866682
-EICHERMOT,extreme_event,medium_63d,21d return,,lowers probability,-0.07924060278193787
-JSWSTEEL,extreme_event,medium_63d,252d vol,,raises probability,0.24950042277823356
-JSWSTEEL,extreme_event,medium_63d,intraday range,,lowers probability,-0.18621540704277
-JSWSTEEL,extreme_event,medium_63d,extreme moves (63d),,raises probability,0.11006655747217745
-M&M,extreme_event,medium_63d,beta to market,,raises probability,0.3611748819710211
-M&M,extreme_event,medium_63d,idiosyncratic share,,lowers probability,-0.29029938305222164
-M&M,extreme_event,medium_63d,5d vol,,lowers probability,-0.07708811755021086
-ICICIBANK,extreme_event,medium_63d,252d vol,,raises probability,0.5839153532830328
-ICICIBANK,extreme_event,medium_63d,intraday range,,lowers probability,-0.21185985327465282
-ICICIBANK,extreme_event,medium_63d,extreme moves (63d),,raises probability,0.1630865473647042
-KOTAKBANK,extreme_event,medium_63d,252d vol,,raises probability,0.5391664100825548
-KOTAKBANK,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.20259302463467813
-KOTAKBANK,extreme_event,medium_63d,beta to market,,lowers probability,-0.16887262712069734
-TCS,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.3851962653326127
-TCS,extreme_event,medium_63d,252d vol,,lowers probability,-0.2695824781446036
-TCS,extreme_event,medium_63d,intraday range,,raises probability,0.17299481053499355
-NESTLEIND,extreme_event,long_126d,252d vol,,raises probability,0.4498526178213955
-NESTLEIND,extreme_event,long_126d,idiosyncratic share,,raises probability,0.42204322428663726
-NESTLEIND,extreme_event,long_126d,beta to market,,lowers probability,-0.2687183892556665
-TMPV,extreme_event,long_126d,252d vol,,lowers probability,-0.3944434269135198
-TMPV,extreme_event,long_126d,beta to market,,raises probability,0.38820899365081313
-TMPV,extreme_event,long_126d,63d vol,,lowers probability,-0.22007802531427847
-TRENT,extreme_event,long_126d,252d vol,,lowers probability,-0.5884762501725704
-TRENT,extreme_event,long_126d,idiosyncratic share,,raises probability,0.39532320236970675
-TRENT,extreme_event,long_126d,63d vol,,lowers probability,-0.21990415582781897
-SBIN,extreme_event,long_126d,252d vol,,raises probability,0.34166756176837026
-SBIN,extreme_event,long_126d,intraday range,,lowers probability,-0.1771785013316298
-SBIN,extreme_event,long_126d,idiosyncratic share,,lowers probability,-0.14571153189393166
-ONGC,extreme_event,long_126d,beta to market,,lowers probability,-1.1707804500118002
-ONGC,extreme_event,long_126d,idiosyncratic share,,raises probability,0.7617452945712275
-ONGC,extreme_event,long_126d,intraday range,,lowers probability,-0.7462250328460879
-POWERGRID,extreme_event,long_126d,252d vol,,raises probability,0.6469342859715356
-POWERGRID,extreme_event,long_126d,beta to market,,lowers probability,-0.17903501795370663
-POWERGRID,extreme_event,long_126d,idiosyncratic share,,raises probability,0.14132234587741582
-GRASIM,extreme_event,long_126d,252d vol,,raises probability,0.439118320847021
-GRASIM,extreme_event,long_126d,idiosyncratic share,,lowers probability,-0.3600648754688068
-GRASIM,extreme_event,long_126d,beta to market,,raises probability,0.26833008982995216
-ASIANPAINT,extreme_event,long_126d,252d vol,,raises probability,0.4236175812557859
-ASIANPAINT,extreme_event,long_126d,intraday range,,lowers probability,-0.21858924940387478
-ASIANPAINT,extreme_event,long_126d,idiosyncratic share,,lowers probability,-0.21305902154186118
-TATACONSUM,extreme_event,long_126d,idiosyncratic share,,raises probability,0.36191330959541207
-TATACONSUM,extreme_event,long_126d,252d vol,,raises probability,0.3171192868683849
-TATACONSUM,extreme_event,long_126d,beta to market,,lowers probability,-0.23559962828221861
-HCLTECH,extreme_event,long_126d,idiosyncratic share,,raises probability,0.43112907105083004
-HCLTECH,extreme_event,long_126d,252d vol,,lowers probability,-0.34657541559267846
-HCLTECH,extreme_event,long_126d,intraday range,,raises probability,0.27823074027506284
-INDIGO,extreme_event,long_126d,beta to market,,raises probability,0.6102968945424612
-INDIGO,extreme_event,long_126d,252d vol,,lowers probability,-0.5584832540602293
-INDIGO,extreme_event,long_126d,idiosyncratic share,,lowers probability,-0.2964495554106493
-JIOFIN,extreme_event,long_126d,idiosyncratic share,,lowers probability,-0.6571448719855879
-JIOFIN,extreme_event,long_126d,beta to market,,raises probability,0.6099062916733321
-JIOFIN,extreme_event,long_126d,intraday range,,lowers probability,-0.27456604093908665
-BEL,extreme_event,long_126d,252d vol,,raises probability,0.2988106347997253
-BEL,extreme_event,long_126d,intraday range,,lowers probability,-0.25920537331869353
-BEL,extreme_event,long_126d,idiosyncratic share,,raises probability,0.19126567334527408
-SHRIRAMFIN,extreme_event,long_126d,beta to market,,raises probability,0.9729255517767247
-SHRIRAMFIN,extreme_event,long_126d,252d vol,,lowers probability,-0.7368037669444073
-SHRIRAMFIN,extreme_event,long_126d,idiosyncratic share,,lowers probability,-0.3500045795015308
-TATASTEEL,extreme_event,long_126d,63d vol,,lowers probability,-0.11836691607853078
-TATASTEEL,extreme_event,long_126d,idiosyncratic share,,raises probability,0.08108620384198251
-TATASTEEL,extreme_event,long_126d,21d return,,raises probability,0.07852364201007604
-ADANIPORTS,extreme_event,long_126d,idiosyncratic share,,raises probability,0.4186675091171346
-ADANIPORTS,extreme_event,long_126d,beta to market,,lowers probability,-0.2368569250117707
-ADANIPORTS,extreme_event,long_126d,252d vol,,lowers probability,-0.19269715065131884
-DRREDDY,extreme_event,long_126d,beta to market,,lowers probability,-0.6246861453043059
-DRREDDY,extreme_event,long_126d,idiosyncratic share,,raises probability,0.595479350685855
-DRREDDY,extreme_event,long_126d,252d vol,,raises probability,0.3652851533035923
-ITC,extreme_event,long_126d,252d vol,,raises probability,0.4617917277440908
-ITC,extreme_event,long_126d,intraday range,,lowers probability,-0.24220705448552707
-ITC,extreme_event,long_126d,extreme moves (63d),,raises probability,0.14606206393588672
-INFY,extreme_event,long_126d,252d vol,,lowers probability,-0.3607868133484853
-INFY,extreme_event,long_126d,idiosyncratic share,,raises probability,0.3356035994139537
-INFY,extreme_event,long_126d,63d vol,,lowers probability,-0.18508299966829167
-MAXHEALTH,extreme_event,long_126d,idiosyncratic share,,raises probability,0.43730755275476835
-MAXHEALTH,extreme_event,long_126d,intraday range,,raises probability,0.2393044302825409
-MAXHEALTH,extreme_event,long_126d,beta to market,,lowers probability,-0.17338168086519026
-WIPRO,extreme_event,long_126d,idiosyncratic share,,raises probability,0.3210688317467457
-WIPRO,extreme_event,long_126d,beta to market,,lowers probability,-0.18676470618549557
-WIPRO,extreme_event,long_126d,63d vol,,lowers probability,-0.07489240904213135
-ETERNAL,extreme_event,long_126d,252d vol,,lowers probability,-0.5167239383955973
-ETERNAL,extreme_event,long_126d,beta to market,,raises probability,0.25840459263922466
-ETERNAL,extreme_event,long_126d,intraday range,,raises probability,0.14306507963804196
-HDFCBANK,extreme_event,long_126d,252d vol,,raises probability,0.42404203406599533
-HDFCBANK,extreme_event,long_126d,intraday range,,lowers probability,-0.20279757306460724
-HDFCBANK,extreme_event,long_126d,idiosyncratic share,,lowers probability,-0.17799391834859482
-SBILIFE,extreme_event,long_126d,252d vol,,raises probability,0.658677457897624
-SBILIFE,extreme_event,long_126d,beta to market,,lowers probability,-0.14796902547571691
-SBILIFE,extreme_event,long_126d,63d vol,,raises probability,0.12470463698994114
-NTPC,extreme_event,long_126d,252d vol,,raises probability,0.7850830141930126
-NTPC,extreme_event,long_126d,beta to market,,lowers probability,-0.29103514741377184
-NTPC,extreme_event,long_126d,intraday range,,lowers probability,-0.17857001141938383
-COALINDIA,extreme_event,long_126d,beta to market,,lowers probability,-0.7677903500336624
-COALINDIA,extreme_event,long_126d,idiosyncratic share,,raises probability,0.6290947642772399
-COALINDIA,extreme_event,long_126d,intraday range,,lowers probability,-0.5266912645724847
-BHARTIARTL,extreme_event,long_126d,252d vol,,raises probability,0.6603270218470375
-BHARTIARTL,extreme_event,long_126d,intraday range,,lowers probability,-0.22671488792064418
-BHARTIARTL,extreme_event,long_126d,idiosyncratic share,,raises probability,0.18212358478950008
-SUNPHARMA,extreme_event,long_126d,252d vol,,raises probability,0.8464703565924491
-SUNPHARMA,extreme_event,long_126d,beta to market,,lowers probability,-0.42813200401681634
-SUNPHARMA,extreme_event,long_126d,idiosyncratic share,,raises probability,0.2579702522652933
-ADANIENT,extreme_event,long_126d,252d vol,,lowers probability,-0.67767839457483
-ADANIENT,extreme_event,long_126d,beta to market,,raises probability,0.32344392569929353
-ADANIENT,extreme_event,long_126d,63d vol,,lowers probability,-0.17924964451713024
-AXISBANK,extreme_event,long_126d,252d vol,,raises probability,0.18142343085270093
-AXISBANK,extreme_event,long_126d,beta to market,,raises probability,0.08430695842865299
-AXISBANK,extreme_event,long_126d,intraday range,,lowers probability,-0.053013822499447645
-MARUTI,extreme_event,long_126d,252d vol,,raises probability,0.20307831507828486
-MARUTI,extreme_event,long_126d,extreme moves (63d),,raises probability,0.14606206393588672
-MARUTI,extreme_event,long_126d,beta to market,,raises probability,0.13746582878921307
-RELIANCE,extreme_event,long_126d,252d vol,,raises probability,0.3967847243981179
-RELIANCE,extreme_event,long_126d,intraday range,,lowers probability,-0.21000233669199037
-RELIANCE,extreme_event,long_126d,beta to market,,raises probability,0.14467780765018615
-EICHERMOT,extreme_event,long_126d,idiosyncratic share,,lowers probability,-0.10530204301991321
-EICHERMOT,extreme_event,long_126d,beta to market,,raises probability,0.09065197806231026
-EICHERMOT,extreme_event,long_126d,extreme moves (63d),,lowers probability,-0.06469890055053368
-JSWSTEEL,extreme_event,long_126d,252d vol,,raises probability,0.2697891646970024
-JSWSTEEL,extreme_event,long_126d,intraday range,,lowers probability,-0.2243985263425505
-JSWSTEEL,extreme_event,long_126d,extreme moves (63d),,raises probability,0.14606206393588672
-M&M,extreme_event,long_126d,beta to market,,raises probability,0.4311661092687744
-M&M,extreme_event,long_126d,idiosyncratic share,,lowers probability,-0.331741435843099
-M&M,extreme_event,long_126d,5d vol,,lowers probability,-0.05581013273896892
-ICICIBANK,extreme_event,long_126d,252d vol,,raises probability,0.6164462499926386
-ICICIBANK,extreme_event,long_126d,intraday range,,lowers probability,-0.2542405625250167
-ICICIBANK,extreme_event,long_126d,extreme moves (63d),,raises probability,0.21631571876469352
-KOTAKBANK,extreme_event,long_126d,252d vol,,raises probability,0.5700591517954335
-KOTAKBANK,extreme_event,long_126d,idiosyncratic share,,raises probability,0.22194107293482587
-KOTAKBANK,extreme_event,long_126d,beta to market,,lowers probability,-0.20157128493223617
-TCS,extreme_event,long_126d,idiosyncratic share,,raises probability,0.427065393869459
-TCS,extreme_event,long_126d,252d vol,,lowers probability,-0.2682961569992782
-TCS,extreme_event,long_126d,intraday range,,raises probability,0.19360871831145768
+ADANIENT,volatility,short_20d,252d vol,0.08554932609322836,raises forecast,
+ADANIENT,volatility,short_20d,21d return,0.046803974009733816,raises forecast,
+ADANIENT,volatility,short_20d,21d vol,-0.0355547619094106,lowers forecast,
+ADANIPORTS,volatility,short_20d,21d vol,-0.06756178873238959,lowers forecast,
+ADANIPORTS,volatility,short_20d,5d vol,-0.027623071930620684,lowers forecast,
+ADANIPORTS,volatility,short_20d,252d vol,0.024268983933686324,raises forecast,
+APOLLOHOSP,volatility,short_20d,252d vol,-0.07974121224649788,lowers forecast,
+APOLLOHOSP,volatility,short_20d,21d return,-0.045209523409766285,lowers forecast,
+APOLLOHOSP,volatility,short_20d,5d vol,-0.026186952597570902,lowers forecast,
+ASIANPAINT,volatility,short_20d,252d vol,-0.05919970328110853,lowers forecast,
+ASIANPAINT,volatility,short_20d,126d vol,-0.037336348619926116,lowers forecast,
+ASIANPAINT,volatility,short_20d,21d vol,-0.03086900891723918,lowers forecast,
+AXISBANK,volatility,short_20d,21d return,-0.03556998779228168,lowers forecast,
+AXISBANK,volatility,short_20d,21d vol,0.02231190177474164,raises forecast,
+AXISBANK,volatility,short_20d,252d vol,-0.020664074011055404,lowers forecast,
+BAJAJ-AUTO,volatility,short_20d,252d vol,-0.035751488651687674,lowers forecast,
+BAJAJ-AUTO,volatility,short_20d,126d vol,-0.009416186358970189,lowers forecast,
+BAJAJ-AUTO,volatility,short_20d,21d return,0.008953390015223458,raises forecast,
+BAJFINANCE,volatility,short_20d,252d vol,0.03730785359480403,raises forecast,
+BAJFINANCE,volatility,short_20d,63d vol,0.02312198710721789,raises forecast,
+BAJFINANCE,volatility,short_20d,21d vol,0.016884804635197474,raises forecast,
+BAJAJFINSV,volatility,short_20d,252d vol,-0.04704726623793104,lowers forecast,
+BAJAJFINSV,volatility,short_20d,5d vol,-0.02412333295223798,lowers forecast,
+BAJAJFINSV,volatility,short_20d,126d vol,-0.01693296691306757,lowers forecast,
+BEL,volatility,short_20d,252d vol,-0.04463807337484949,lowers forecast,
+BEL,volatility,short_20d,126d vol,-0.027695900903640318,lowers forecast,
+BEL,volatility,short_20d,21d vol,-0.02471285939472644,lowers forecast,
+BHARTIARTL,volatility,short_20d,252d vol,-0.08369497330707705,lowers forecast,
+BHARTIARTL,volatility,short_20d,5d vol,-0.029880766766959086,lowers forecast,
+BHARTIARTL,volatility,short_20d,126d vol,-0.024539120362030115,lowers forecast,
+CIPLA,volatility,short_20d,252d vol,-0.1113948313166271,lowers forecast,
+CIPLA,volatility,short_20d,126d vol,-0.06508596523763582,lowers forecast,
+CIPLA,volatility,short_20d,63d vol,-0.05226314086143822,lowers forecast,
+COALINDIA,volatility,short_20d,21d vol,-0.07276747735851714,lowers forecast,
+COALINDIA,volatility,short_20d,252d vol,-0.053987012578093435,lowers forecast,
+COALINDIA,volatility,short_20d,126d vol,-0.04720358481978448,lowers forecast,
+DRREDDY,volatility,short_20d,252d vol,-0.043296121267027136,lowers forecast,
+DRREDDY,volatility,short_20d,126d vol,-0.019816454508212233,lowers forecast,
+DRREDDY,volatility,short_20d,5d vol,0.01855374950724995,raises forecast,
+EICHERMOT,volatility,short_20d,5d vol,-0.0390097479545906,lowers forecast,
+EICHERMOT,volatility,short_20d,21d return,-0.03843130803160953,lowers forecast,
+EICHERMOT,volatility,short_20d,126d vol,-0.026274132685555614,lowers forecast,
+ETERNAL,volatility,short_20d,252d vol,0.06323496541691519,raises forecast,
+ETERNAL,volatility,short_20d,21d return,-0.045363405397353083,lowers forecast,
+ETERNAL,volatility,short_20d,5d vol,0.04496070427957323,raises forecast,
+GRASIM,volatility,short_20d,252d vol,-0.0548548732831968,lowers forecast,
+GRASIM,volatility,short_20d,5d vol,-0.03666291973126543,lowers forecast,
+GRASIM,volatility,short_20d,126d vol,-0.022347949718504578,lowers forecast,
+HCLTECH,volatility,short_20d,21d vol,0.061219459488154514,raises forecast,
+HCLTECH,volatility,short_20d,252d vol,0.04412496239851724,raises forecast,
+HCLTECH,volatility,short_20d,21d return,-0.039829141918202395,lowers forecast,
+HDFCBANK,volatility,short_20d,252d vol,-0.0528017307918994,lowers forecast,
+HDFCBANK,volatility,short_20d,21d return,-0.03104919501982073,lowers forecast,
+HDFCBANK,volatility,short_20d,126d vol,-0.023048165865091574,lowers forecast,
+HDFCLIFE,volatility,short_20d,252d vol,-0.027646582902397115,lowers forecast,
+HDFCLIFE,volatility,short_20d,21d vol,0.0190763078533077,raises forecast,
+HDFCLIFE,volatility,short_20d,63d vol,0.014804507080006775,raises forecast,
+HINDALCO,volatility,short_20d,21d return,0.014617880170806835,raises forecast,
+HINDALCO,volatility,short_20d,126d vol,-0.012428502339333755,lowers forecast,
+HINDALCO,volatility,short_20d,252d vol,0.010287715430443302,raises forecast,
+HINDUNILVR,volatility,short_20d,252d vol,-0.062136007292614225,lowers forecast,
+HINDUNILVR,volatility,short_20d,5d vol,-0.04542155297568989,lowers forecast,
+HINDUNILVR,volatility,short_20d,21d return,-0.03367535787306533,lowers forecast,
+ICICIBANK,volatility,short_20d,252d vol,-0.0780857167275487,lowers forecast,
+ICICIBANK,volatility,short_20d,5d vol,-0.06760250021617593,lowers forecast,
+ICICIBANK,volatility,short_20d,126d vol,-0.027192962428993297,lowers forecast,
+ITC,volatility,short_20d,252d vol,-0.057030207764067226,lowers forecast,
+ITC,volatility,short_20d,126d vol,-0.02599947229319782,lowers forecast,
+ITC,volatility,short_20d,5d vol,-0.021051640548171657,lowers forecast,
+INFY,volatility,short_20d,252d vol,0.047387212071178915,raises forecast,
+INFY,volatility,short_20d,21d vol,0.03468120253495938,raises forecast,
+INFY,volatility,short_20d,126d vol,0.027008099262825047,raises forecast,
+INDIGO,volatility,short_20d,252d vol,0.06034688946481446,raises forecast,
+INDIGO,volatility,short_20d,21d return,-0.010317509894725524,lowers forecast,
+INDIGO,volatility,short_20d,63d vol,0.008770461576741375,raises forecast,
+JSWSTEEL,volatility,short_20d,252d vol,-0.03795006549461367,lowers forecast,
+JSWSTEEL,volatility,short_20d,21d vol,-0.02549682460183454,lowers forecast,
+JSWSTEEL,volatility,short_20d,21d return,0.020412530299672764,raises forecast,
+JIOFIN,volatility,short_20d,5d vol,-0.04465388077768368,lowers forecast,
+JIOFIN,volatility,short_20d,21d return,0.03528132691622011,raises forecast,
+JIOFIN,volatility,short_20d,21d vol,-0.03194309283708637,lowers forecast,
+KOTAKBANK,volatility,short_20d,252d vol,-0.0705515096456333,lowers forecast,
+KOTAKBANK,volatility,short_20d,126d vol,-0.02464870124938794,lowers forecast,
+KOTAKBANK,volatility,short_20d,21d return,-0.018556147492630817,lowers forecast,
+LT,volatility,short_20d,126d vol,-0.05187838830039415,lowers forecast,
+LT,volatility,short_20d,21d vol,-0.044879311792958454,lowers forecast,
+LT,volatility,short_20d,252d vol,-0.027376694392771673,lowers forecast,
+M&M,volatility,short_20d,21d return,-0.01874985466422204,lowers forecast,
+M&M,volatility,short_20d,21d vol,-0.0076588567299263185,lowers forecast,
+M&M,volatility,short_20d,126d vol,-0.007323841341960984,lowers forecast,
+MARUTI,volatility,short_20d,5d vol,-0.03799940762824172,lowers forecast,
+MARUTI,volatility,short_20d,21d vol,0.027820764936208452,raises forecast,
+MARUTI,volatility,short_20d,252d vol,-0.025569115087222802,lowers forecast,
+MAXHEALTH,volatility,short_20d,21d return,-0.058371072183477146,lowers forecast,
+MAXHEALTH,volatility,short_20d,21d vol,0.05178580615237611,raises forecast,
+MAXHEALTH,volatility,short_20d,63d vol,0.017860068444400582,raises forecast,
+NTPC,volatility,short_20d,252d vol,-0.09905743811520429,lowers forecast,
+NTPC,volatility,short_20d,126d vol,-0.044117586969513845,lowers forecast,
+NTPC,volatility,short_20d,63d vol,-0.017298369971253606,lowers forecast,
+NESTLEIND,volatility,short_20d,252d vol,-0.05878730817325898,lowers forecast,
+NESTLEIND,volatility,short_20d,5d vol,-0.05585506727463395,lowers forecast,
+NESTLEIND,volatility,short_20d,63d vol,0.012331657630351019,raises forecast,
+ONGC,volatility,short_20d,21d vol,-0.08291740895174497,lowers forecast,
+ONGC,volatility,short_20d,126d vol,-0.057382874610177464,lowers forecast,
+ONGC,volatility,short_20d,252d vol,-0.0526330158061676,lowers forecast,
+POWERGRID,volatility,short_20d,252d vol,-0.08122910456968946,lowers forecast,
+POWERGRID,volatility,short_20d,126d vol,-0.03027209911957467,lowers forecast,
+POWERGRID,volatility,short_20d,21d vol,0.013209608577378303,raises forecast,
+RELIANCE,volatility,short_20d,252d vol,-0.0499690263704454,lowers forecast,
+RELIANCE,volatility,short_20d,21d vol,-0.0312955000849307,lowers forecast,
+RELIANCE,volatility,short_20d,21d return,0.028392569072546003,raises forecast,
+SBILIFE,volatility,short_20d,252d vol,-0.0816605299183643,lowers forecast,
+SBILIFE,volatility,short_20d,21d vol,-0.036424640327844864,lowers forecast,
+SBILIFE,volatility,short_20d,126d vol,-0.034710745677455426,lowers forecast,
+SHRIRAMFIN,volatility,short_20d,252d vol,0.09277317013121353,raises forecast,
+SHRIRAMFIN,volatility,short_20d,21d return,0.03955211316635597,raises forecast,
+SHRIRAMFIN,volatility,short_20d,5d vol,-0.0320470532520164,lowers forecast,
+SBIN,volatility,short_20d,252d vol,-0.04294964835599488,lowers forecast,
+SBIN,volatility,short_20d,126d vol,-0.03610461729847314,lowers forecast,
+SBIN,volatility,short_20d,5d vol,-0.033718229198433335,lowers forecast,
+SUNPHARMA,volatility,short_20d,252d vol,-0.10094167528252643,lowers forecast,
+SUNPHARMA,volatility,short_20d,126d vol,-0.04874775345942431,lowers forecast,
+SUNPHARMA,volatility,short_20d,21d return,-0.03071865743499217,lowers forecast,
+TCS,volatility,short_20d,21d vol,0.03921794765566205,raises forecast,
+TCS,volatility,short_20d,252d vol,0.034579279515741586,raises forecast,
+TCS,volatility,short_20d,21d return,-0.03309161973353284,lowers forecast,
+TATACONSUM,volatility,short_20d,252d vol,-0.04016565054302337,lowers forecast,
+TATACONSUM,volatility,short_20d,5d vol,-0.03313181246417799,lowers forecast,
+TATACONSUM,volatility,short_20d,21d vol,0.024256424198482847,raises forecast,
+TMPV,volatility,short_20d,21d vol,0.06858064615063625,raises forecast,
+TMPV,volatility,short_20d,252d vol,0.05179819238108743,raises forecast,
+TMPV,volatility,short_20d,21d return,0.04644793048376814,raises forecast,
+TATASTEEL,volatility,short_20d,21d return,0.07267600318495147,raises forecast,
+TATASTEEL,volatility,short_20d,21d vol,0.047305101496912416,raises forecast,
+TATASTEEL,volatility,short_20d,5d vol,-0.04047444518944508,lowers forecast,
+TECHM,volatility,short_20d,21d vol,0.036311549932627384,raises forecast,
+TECHM,volatility,short_20d,21d return,-0.03074884960100613,lowers forecast,
+TECHM,volatility,short_20d,252d vol,0.027543811089461183,raises forecast,
+TITAN,volatility,short_20d,252d vol,-0.03893062586663612,lowers forecast,
+TITAN,volatility,short_20d,5d vol,-0.033282515474649374,lowers forecast,
+TITAN,volatility,short_20d,126d vol,-0.028420092564396024,lowers forecast,
+TRENT,volatility,short_20d,252d vol,0.07465289957720869,raises forecast,
+TRENT,volatility,short_20d,126d vol,0.031811942405350076,raises forecast,
+TRENT,volatility,short_20d,63d vol,0.027786893423588036,raises forecast,
+ULTRACEMCO,volatility,short_20d,5d vol,-0.07082696004274915,lowers forecast,
+ULTRACEMCO,volatility,short_20d,252d vol,-0.041130037307258914,lowers forecast,
+ULTRACEMCO,volatility,short_20d,126d vol,-0.03247470484385772,lowers forecast,
+WIPRO,volatility,short_20d,126d vol,-0.010303054928234261,lowers forecast,
+WIPRO,volatility,short_20d,21d vol,0.0086898078259833,raises forecast,
+WIPRO,volatility,short_20d,63d vol,0.008186511245142096,raises forecast,
+ADANIENT,volatility,medium_63d,252d vol,0.08215607189054824,raises forecast,
+ADANIENT,volatility,medium_63d,21d vol,-0.0385246043826667,lowers forecast,
+ADANIENT,volatility,medium_63d,21d return,0.03498378220350559,raises forecast,
+ADANIPORTS,volatility,medium_63d,21d vol,-0.0731583922483034,lowers forecast,
+ADANIPORTS,volatility,medium_63d,252d vol,0.022879492407552618,raises forecast,
+ADANIPORTS,volatility,medium_63d,5d vol,-0.01929074575152205,lowers forecast,
+APOLLOHOSP,volatility,medium_63d,252d vol,-0.07772974774429335,lowers forecast,
+APOLLOHOSP,volatility,medium_63d,21d return,-0.03353064379067841,lowers forecast,
+APOLLOHOSP,volatility,medium_63d,126d vol,-0.027347530991897698,lowers forecast,
+ASIANPAINT,volatility,medium_63d,252d vol,-0.057859911089049254,lowers forecast,
+ASIANPAINT,volatility,medium_63d,126d vol,-0.0571918802025841,lowers forecast,
+ASIANPAINT,volatility,medium_63d,21d vol,-0.033454299789266395,lowers forecast,
+AXISBANK,volatility,medium_63d,21d return,-0.026352922388878035,lowers forecast,
+AXISBANK,volatility,medium_63d,21d vol,0.024091075780734973,raises forecast,
+AXISBANK,volatility,medium_63d,126d vol,-0.021751170800746896,lowers forecast,
+BAJAJ-AUTO,volatility,medium_63d,252d vol,-0.03517841308767462,lowers forecast,
+BAJAJ-AUTO,volatility,medium_63d,126d vol,-0.014696931798103344,lowers forecast,
+BAJAJ-AUTO,volatility,medium_63d,21d return,0.006799753678806409,raises forecast,
+BAJFINANCE,volatility,medium_63d,252d vol,0.03549201326821355,raises forecast,
+BAJFINANCE,volatility,medium_63d,126d vol,0.024253852531324376,raises forecast,
+BAJFINANCE,volatility,medium_63d,21d vol,0.018218586214717787,raises forecast,
+BAJAJFINSV,volatility,medium_63d,252d vol,-0.04610483801151025,lowers forecast,
+BAJAJFINSV,volatility,medium_63d,126d vol,-0.026137596033098235,lowers forecast,
+BAJAJFINSV,volatility,medium_63d,5d vol,-0.016839276459166556,lowers forecast,
+BEL,volatility,medium_63d,252d vol,-0.043774421646234095,lowers forecast,
+BEL,volatility,medium_63d,126d vol,-0.04251895944837524,lowers forecast,
+BEL,volatility,medium_63d,21d vol,-0.0267929257787702,lowers forecast,
+BHARTIARTL,volatility,medium_63d,252d vol,-0.08155422756123089,lowers forecast,
+BHARTIARTL,volatility,medium_63d,126d vol,-0.03771428729116545,lowers forecast,
+BHARTIARTL,volatility,medium_63d,5d vol,-0.02087219785323017,lowers forecast,
+CIPLA,volatility,medium_63d,252d vol,-0.10834834745527451,lowers forecast,
+CIPLA,volatility,medium_63d,126d vol,-0.09942725531939484,lowers forecast,
+CIPLA,volatility,medium_63d,21d vol,-0.050847736118632615,lowers forecast,
+COALINDIA,volatility,medium_63d,21d vol,-0.07879130268915761,lowers forecast,
+COALINDIA,volatility,medium_63d,126d vol,-0.0722099767769788,lowers forecast,
+COALINDIA,volatility,medium_63d,252d vol,-0.05281766648191086,lowers forecast,
+DRREDDY,volatility,medium_63d,252d vol,-0.04247634908367222,lowers forecast,
+DRREDDY,volatility,medium_63d,126d vol,-0.030526311809008534,lowers forecast,
+DRREDDY,volatility,medium_63d,5d vol,0.013054826439074614,raises forecast,
+EICHERMOT,volatility,medium_63d,126d vol,-0.04035500472254151,lowers forecast,
+EICHERMOT,volatility,medium_63d,21d return,-0.028483498003119848,lowers forecast,
+EICHERMOT,volatility,medium_63d,5d vol,-0.027266793904593866,lowers forecast,
+ETERNAL,volatility,medium_63d,252d vol,0.06057135275177386,raises forecast,
+ETERNAL,volatility,medium_63d,21d vol,0.03885471702616031,raises forecast,
+ETERNAL,volatility,medium_63d,21d return,-0.033645226285051885,lowers forecast,
+GRASIM,volatility,medium_63d,252d vol,-0.05365714962207178,lowers forecast,
+GRASIM,volatility,medium_63d,126d vol,-0.03437928935770994,lowers forecast,
+GRASIM,volatility,medium_63d,5d vol,-0.025622906357707868,lowers forecast,
+HCLTECH,volatility,medium_63d,21d vol,0.0661917091094429,raises forecast,
+HCLTECH,volatility,medium_63d,252d vol,0.04208621424045165,raises forecast,
+HCLTECH,volatility,medium_63d,126d vol,0.03916596374982586,raises forecast,
+HDFCBANK,volatility,medium_63d,252d vol,-0.05167114138865732,lowers forecast,
+HDFCBANK,volatility,medium_63d,126d vol,-0.03544502990545774,lowers forecast,
+HDFCBANK,volatility,medium_63d,21d return,-0.022986682320514155,lowers forecast,
+HDFCLIFE,volatility,medium_63d,252d vol,-0.027338523933674502,lowers forecast,
+HDFCLIFE,volatility,medium_63d,21d vol,0.02058994229170268,raises forecast,
+HDFCLIFE,volatility,medium_63d,63d vol,0.005535336248440253,raises forecast,
+HINDALCO,volatility,medium_63d,126d vol,-0.019281726505494843,lowers forecast,
+HINDALCO,volatility,medium_63d,21d return,0.011017605433643114,raises forecast,
+HINDALCO,volatility,medium_63d,252d vol,0.00935538753966652,raises forecast,
+HINDUNILVR,volatility,medium_63d,252d vol,-0.0607002029671708,lowers forecast,
+HINDUNILVR,volatility,medium_63d,5d vol,-0.031758084030767623,lowers forecast,
+HINDUNILVR,volatility,medium_63d,21d return,-0.024942156740065675,lowers forecast,
+ICICIBANK,volatility,medium_63d,252d vol,-0.07612838410540815,lowers forecast,
+ICICIBANK,volatility,medium_63d,5d vol,-0.047295217334502475,lowers forecast,
+ICICIBANK,volatility,medium_63d,126d vol,-0.0417534787777761,lowers forecast,
+ITC,volatility,medium_63d,252d vol,-0.05576135437539557,lowers forecast,
+ITC,volatility,medium_63d,126d vol,-0.03993696706599391,lowers forecast,
+ITC,volatility,medium_63d,21d vol,-0.017841825202999772,lowers forecast,
+INFY,volatility,medium_63d,252d vol,0.04524179391250144,raises forecast,
+INFY,volatility,medium_63d,126d vol,0.040741432911288,raises forecast,
+INFY,volatility,medium_63d,21d vol,0.03747550354857997,raises forecast,
+INDIGO,volatility,medium_63d,252d vol,0.057777711957766466,raises forecast,
+INDIGO,volatility,medium_63d,126d vol,0.00961275128453107,raises forecast,
+INDIGO,volatility,medium_63d,21d return,-0.007549604651765131,lowers forecast,
+JSWSTEEL,volatility,medium_63d,252d vol,-0.03730510021745403,lowers forecast,
+JSWSTEEL,volatility,medium_63d,126d vol,-0.02928096917661228,lowers forecast,
+JSWSTEEL,volatility,medium_63d,21d vol,-0.02764122964739222,lowers forecast,
+JIOFIN,volatility,medium_63d,21d vol,-0.03461653190896994,lowers forecast,
+JIOFIN,volatility,medium_63d,5d vol,-0.03122035112221885,lowers forecast,
+JIOFIN,volatility,medium_63d,21d return,0.02640387193288115,raises forecast,
+KOTAKBANK,volatility,medium_63d,252d vol,-0.06884053274567214,lowers forecast,
+KOTAKBANK,volatility,medium_63d,126d vol,-0.03788107121279401,lowers forecast,
+KOTAKBANK,volatility,medium_63d,21d return,-0.013684199486489442,lowers forecast,
+LT,volatility,medium_63d,126d vol,-0.07932510493607974,lowers forecast,
+LT,volatility,medium_63d,21d vol,-0.04861440386311986,lowers forecast,
+LT,volatility,medium_63d,252d vol,-0.027077460318025798,lowers forecast,
+M&M,volatility,medium_63d,21d return,-0.013828436321787879,lowers forecast,
+M&M,volatility,medium_63d,126d vol,-0.011512348101520832,lowers forecast,
+M&M,volatility,medium_63d,21d vol,-0.008339330766044895,lowers forecast,
+MARUTI,volatility,medium_63d,21d vol,0.0300520417639323,raises forecast,
+MARUTI,volatility,medium_63d,5d vol,-0.026559078757786746,lowers forecast,
+MARUTI,volatility,medium_63d,252d vol,-0.02532898577298768,lowers forecast,
+MAXHEALTH,volatility,medium_63d,21d vol,0.05598385224612628,raises forecast,
+MAXHEALTH,volatility,medium_63d,21d return,-0.04333090119545944,lowers forecast,
+MAXHEALTH,volatility,medium_63d,126d vol,0.016913798636741768,raises forecast,
+NTPC,volatility,medium_63d,252d vol,-0.09641436597042678,lowers forecast,
+NTPC,volatility,medium_63d,126d vol,-0.06751303704583057,lowers forecast,
+NTPC,volatility,medium_63d,5d vol,-0.010521466758976004,lowers forecast,
+NESTLEIND,volatility,medium_63d,252d vol,-0.05746100059789698,lowers forecast,
+NESTLEIND,volatility,medium_63d,5d vol,-0.03906646904839347,lowers forecast,
+NESTLEIND,volatility,medium_63d,126d vol,-0.010880238110037478,lowers forecast,
+ONGC,volatility,medium_63d,21d vol,-0.08977422152116234,lowers forecast,
+ONGC,volatility,medium_63d,126d vol,-0.08770302407355268,lowers forecast,
+ONGC,volatility,medium_63d,252d vol,-0.05150794309521982,lowers forecast,
+POWERGRID,volatility,medium_63d,252d vol,-0.07916898852607922,lowers forecast,
+POWERGRID,volatility,medium_63d,126d vol,-0.04643997571048121,lowers forecast,
+POWERGRID,volatility,medium_63d,21d vol,0.014241773206277083,raises forecast,
+RELIANCE,volatility,medium_63d,252d vol,-0.04893106157067926,lowers forecast,
+RELIANCE,volatility,medium_63d,21d vol,-0.03391579234557566,lowers forecast,
+RELIANCE,volatility,medium_63d,21d return,0.021274414812906067,raises forecast,
+SBILIFE,volatility,medium_63d,252d vol,-0.0795863070016374,lowers forecast,
+SBILIFE,volatility,medium_63d,126d vol,-0.0531956691301659,lowers forecast,
+SBILIFE,volatility,medium_63d,21d vol,-0.03946587221049626,lowers forecast,
+SHRIRAMFIN,volatility,medium_63d,252d vol,0.08914370854857424,raises forecast,
+SHRIRAMFIN,volatility,medium_63d,126d vol,0.03195164844828238,raises forecast,
+SHRIRAMFIN,volatility,medium_63d,21d return,0.029583953949955968,raises forecast,
+SBIN,volatility,medium_63d,126d vol,-0.05531716477420984,lowers forecast,
+SBIN,volatility,medium_63d,252d vol,-0.04214120524592995,lowers forecast,
+SBIN,volatility,medium_63d,5d vol,-0.02356023298083112,lowers forecast,
+SUNPHARMA,volatility,medium_63d,252d vol,-0.09823699179589622,lowers forecast,
+SUNPHARMA,volatility,medium_63d,126d vol,-0.07456022696736092,lowers forecast,
+SUNPHARMA,volatility,medium_63d,21d return,-0.022740559811000316,lowers forecast,
+TCS,volatility,medium_63d,21d vol,0.04238457145357117,raises forecast,
+TCS,volatility,medium_63d,252d vol,0.032852658908022504,raises forecast,
+TCS,volatility,medium_63d,126d vol,0.031898766226482425,raises forecast,
+TATACONSUM,volatility,medium_63d,252d vol,-0.03944823941340489,lowers forecast,
+TATACONSUM,volatility,medium_63d,21d vol,0.026195181778967725,raises forecast,
+TATACONSUM,volatility,medium_63d,5d vol,-0.02314946445625541,lowers forecast,
+TMPV,volatility,medium_63d,21d vol,0.07415701556285931,raises forecast,
+TMPV,volatility,medium_63d,252d vol,0.04950854268909108,raises forecast,
+TMPV,volatility,medium_63d,21d return,0.03471866764428752,raises forecast,
+TATASTEEL,volatility,medium_63d,21d return,0.054248425739043656,raises forecast,
+TATASTEEL,volatility,medium_63d,21d vol,0.051135423949922015,raises forecast,
+TATASTEEL,volatility,medium_63d,5d vol,-0.028292773360782647,lowers forecast,
+TECHM,volatility,medium_63d,21d vol,0.03923965072258703,raises forecast,
+TECHM,volatility,medium_63d,252d vol,0.026047238300468362,raises forecast,
+TECHM,volatility,medium_63d,21d return,-0.022763041283631838,lowers forecast,
+TITAN,volatility,medium_63d,126d vol,-0.04362119112493697,lowers forecast,
+TITAN,volatility,medium_63d,252d vol,-0.03825359793763221,lowers forecast,
+TITAN,volatility,medium_63d,5d vol,-0.023255027701033982,lowers forecast,
+TRENT,volatility,medium_63d,252d vol,0.07161593993802312,raises forecast,
+TRENT,volatility,medium_63d,126d vol,0.048052961568493965,raises forecast,
+TRENT,volatility,medium_63d,63d vol,0.010463616767532385,raises forecast,
+ULTRACEMCO,volatility,medium_63d,126d vol,-0.049792378025840016,lowers forecast,
+ULTRACEMCO,volatility,medium_63d,5d vol,-0.049553861278552,lowers forecast,
+ULTRACEMCO,volatility,medium_63d,252d vol,-0.04038109237518711,lowers forecast,
+WIPRO,volatility,medium_63d,126d vol,-0.0160467604180156,lowers forecast,
+WIPRO,volatility,medium_63d,21d vol,0.00935104026552247,raises forecast,
+WIPRO,volatility,medium_63d,252d vol,-0.006691599674072082,lowers forecast,
+ADANIENT,volatility,long_126d,252d vol,0.05606904624414995,raises forecast,
+ADANIENT,volatility,long_126d,126d vol,0.03850116853105041,raises forecast,
+ADANIENT,volatility,long_126d,21d vol,-0.03631933426477907,lowers forecast,
+ADANIPORTS,volatility,long_126d,21d vol,-0.06843331384111667,lowers forecast,
+ADANIPORTS,volatility,long_126d,252d vol,0.014959508396681469,raises forecast,
+ADANIPORTS,volatility,long_126d,5d vol,-0.014447722687113687,lowers forecast,
+APOLLOHOSP,volatility,long_126d,252d vol,-0.05481508726826967,lowers forecast,
+APOLLOHOSP,volatility,long_126d,126d vol,-0.03300107143785728,lowers forecast,
+APOLLOHOSP,volatility,long_126d,21d return,-0.016599861791427303,lowers forecast,
+ASIANPAINT,volatility,long_126d,126d vol,-0.06894845084381337,lowers forecast,
+ASIANPAINT,volatility,long_126d,252d vol,-0.0410349432531094,lowers forecast,
+ASIANPAINT,volatility,long_126d,21d vol,-0.031617923642586504,lowers forecast,
+AXISBANK,volatility,long_126d,126d vol,-0.02626028169359131,lowers forecast,
+AXISBANK,volatility,long_126d,21d vol,0.021740693177991755,raises forecast,
+AXISBANK,volatility,long_126d,252d vol,-0.015183555122330362,lowers forecast,
+BAJAJ-AUTO,volatility,long_126d,252d vol,-0.025304853753051935,lowers forecast,
+BAJAJ-AUTO,volatility,long_126d,126d vol,-0.01776348372161473,lowers forecast,
+BAJAJ-AUTO,volatility,long_126d,market vol,0.0067891245237375695,raises forecast,
+BAJFINANCE,volatility,long_126d,126d vol,0.02915255430504608,raises forecast,
+BAJFINANCE,volatility,long_126d,252d vol,0.0237065533205888,raises forecast,
+BAJFINANCE,volatility,long_126d,63d vol,0.02068680144913842,raises forecast,
+BAJAJFINSV,volatility,long_126d,252d vol,-0.032882556158650385,lowers forecast,
+BAJAJFINSV,volatility,long_126d,126d vol,-0.03154371042410395,lowers forecast,
+BAJAJFINSV,volatility,long_126d,5d vol,-0.012634314309623512,lowers forecast,
+BEL,volatility,long_126d,126d vol,-0.05127498624180397,lowers forecast,
+BEL,volatility,long_126d,252d vol,-0.0312663640537034,lowers forecast,
+BEL,volatility,long_126d,21d vol,-0.025441203101554562,lowers forecast,
+BHARTIARTL,volatility,long_126d,252d vol,-0.05746744337843244,lowers forecast,
+BHARTIARTL,volatility,long_126d,126d vol,-0.04548778104134312,lowers forecast,
+BHARTIARTL,volatility,long_126d,21d vol,-0.016409680189160943,lowers forecast,
+CIPLA,volatility,long_126d,126d vol,-0.1198207631518744,lowers forecast,
+CIPLA,volatility,long_126d,252d vol,-0.07604972149705726,lowers forecast,
+CIPLA,volatility,long_126d,63d vol,-0.0482449118448586,lowers forecast,
+COALINDIA,volatility,long_126d,126d vol,-0.08703767811105588,lowers forecast,
+COALINDIA,volatility,long_126d,21d vol,-0.07365639748286912,lowers forecast,
+COALINDIA,volatility,long_126d,252d vol,-0.03753804199259027,lowers forecast,
+DRREDDY,volatility,long_126d,126d vol,-0.0368298981036484,lowers forecast,
+DRREDDY,volatility,long_126d,252d vol,-0.030366123796846035,lowers forecast,
+DRREDDY,volatility,long_126d,5d vol,0.009479043097001804,raises forecast,
+EICHERMOT,volatility,long_126d,126d vol,-0.048668512868981925,lowers forecast,
+EICHERMOT,volatility,long_126d,5d vol,-0.020347789469572913,lowers forecast,
+EICHERMOT,volatility,long_126d,21d return,-0.01409608660906314,lowers forecast,
+ETERNAL,volatility,long_126d,252d vol,0.04109959564322638,raises forecast,
+ETERNAL,volatility,long_126d,21d vol,0.03543019417243485,raises forecast,
+ETERNAL,volatility,long_126d,5d vol,0.023161947251832384,raises forecast,
+GRASIM,volatility,long_126d,126d vol,-0.041470791587638514,lowers forecast,
+GRASIM,volatility,long_126d,252d vol,-0.03812024096938273,lowers forecast,
+GRASIM,volatility,long_126d,5d vol,-0.019131767935682716,lowers forecast,
+HCLTECH,volatility,long_126d,21d vol,0.06077826204323462,raises forecast,
+HCLTECH,volatility,long_126d,126d vol,0.0471141227055171,raises forecast,
+HCLTECH,volatility,long_126d,252d vol,0.02827976852305844,raises forecast,
+HDFCBANK,volatility,long_126d,126d vol,-0.042754471105920115,lowers forecast,
+HDFCBANK,volatility,long_126d,252d vol,-0.03674290305027496,lowers forecast,
+HDFCBANK,volatility,long_126d,21d return,-0.011369240334468862,lowers forecast,
+HDFCLIFE,volatility,long_126d,252d vol,-0.019867727948774033,lowers forecast,
+HDFCLIFE,volatility,long_126d,21d vol,0.018494287390758413,raises forecast,
+HDFCLIFE,volatility,long_126d,63d vol,0.013081347110682597,raises forecast,
+HINDALCO,volatility,long_126d,126d vol,-0.023285847559456684,lowers forecast,
+HINDALCO,volatility,long_126d,market vol,0.0067891245237375695,raises forecast,
+HINDALCO,volatility,long_126d,252d vol,0.005580261048595458,raises forecast,
+HINDUNILVR,volatility,long_126d,252d vol,-0.043004744606019614,lowers forecast,
+HINDUNILVR,volatility,long_126d,126d vol,-0.02901841381385671,lowers forecast,
+HINDUNILVR,volatility,long_126d,5d vol,-0.023670100365303825,lowers forecast,
+ICICIBANK,volatility,long_126d,252d vol,-0.05370450835675882,lowers forecast,
+ICICIBANK,volatility,long_126d,126d vol,-0.050352968344891676,lowers forecast,
+ICICIBANK,volatility,long_126d,5d vol,-0.03516327622642272,lowers forecast,
+ITC,volatility,long_126d,126d vol,-0.04816498846173793,lowers forecast,
+ITC,volatility,long_126d,252d vol,-0.039579550627599464,lowers forecast,
+ITC,volatility,long_126d,21d vol,-0.01714134684005549,lowers forecast,
+INFY,volatility,long_126d,126d vol,0.04901176796122882,raises forecast,
+INFY,volatility,long_126d,21d vol,0.034151326448746716,raises forecast,
+INFY,volatility,long_126d,252d vol,0.030468228503210404,raises forecast,
+INDIGO,volatility,long_126d,252d vol,0.03916214778514908,raises forecast,
+INDIGO,volatility,long_126d,126d vol,0.011517416151286647,raises forecast,
+INDIGO,volatility,long_126d,63d vol,0.007563851739354682,raises forecast,
+JSWSTEEL,volatility,long_126d,126d vol,-0.03532988871221793,lowers forecast,
+JSWSTEEL,volatility,long_126d,252d vol,-0.026779755405845016,lowers forecast,
+JSWSTEEL,volatility,long_126d,21d vol,-0.02622778795958811,lowers forecast,
+JIOFIN,volatility,long_126d,21d vol,-0.03269559665657859,lowers forecast,
+JIOFIN,volatility,long_126d,5d vol,-0.023272326930304947,lowers forecast,
+JIOFIN,volatility,long_126d,126d vol,-0.023213579050404377,lowers forecast,
+KOTAKBANK,volatility,long_126d,252d vol,-0.04865023221746612,lowers forecast,
+KOTAKBANK,volatility,long_126d,126d vol,-0.04568867149692888,lowers forecast,
+KOTAKBANK,volatility,long_126d,63d vol,-0.010786993951342546,lowers forecast,
+LT,volatility,long_126d,126d vol,-0.09560781678794884,lowers forecast,
+LT,volatility,long_126d,21d vol,-0.045675042502690506,lowers forecast,
+LT,volatility,long_126d,63d vol,-0.022213478125252404,lowers forecast,
+M&M,volatility,long_126d,126d vol,-0.01392766751456932,lowers forecast,
+M&M,volatility,long_126d,21d vol,-0.00833021380844706,lowers forecast,
+M&M,volatility,long_126d,21d return,-0.006826041066850979,lowers forecast,
+MARUTI,volatility,long_126d,21d vol,0.027267964424853477,raises forecast,
+MARUTI,volatility,long_126d,5d vol,-0.019824276252377527,lowers forecast,
+MARUTI,volatility,long_126d,252d vol,-0.01847407153686205,lowers forecast,
+MAXHEALTH,volatility,long_126d,21d vol,0.05131308577956689,raises forecast,
+MAXHEALTH,volatility,long_126d,21d return,-0.021461548436453037,lowers forecast,
+MAXHEALTH,volatility,long_126d,126d vol,0.020311493629001996,raises forecast,
+NTPC,volatility,long_126d,126d vol,-0.08138023611523454,lowers forecast,
+NTPC,volatility,long_126d,252d vol,-0.06777325770981947,lowers forecast,
+NTPC,volatility,long_126d,63d vol,-0.016273333002482526,lowers forecast,
+NESTLEIND,volatility,long_126d,252d vol,-0.04075829055019018,lowers forecast,
+NESTLEIND,volatility,long_126d,5d vol,-0.02907628132715147,lowers forecast,
+NESTLEIND,volatility,long_126d,126d vol,-0.013166293978502684,lowers forecast,
+ONGC,volatility,long_126d,126d vol,-0.1056989813076068,lowers forecast,
+ONGC,volatility,long_126d,21d vol,-0.08384024547627686,lowers forecast,
+ONGC,volatility,long_126d,252d vol,-0.03662972164744729,lowers forecast,
+POWERGRID,volatility,long_126d,126d vol,-0.055997832038702,lowers forecast,
+POWERGRID,volatility,long_126d,252d vol,-0.055813230614368416,lowers forecast,
+POWERGRID,volatility,long_126d,21d vol,0.012607984305823017,raises forecast,
+RELIANCE,volatility,long_126d,252d vol,-0.034842600840452494,lowers forecast,
+RELIANCE,volatility,long_126d,21d vol,-0.03204583994748055,lowers forecast,
+RELIANCE,volatility,long_126d,126d vol,-0.023904332099889385,lowers forecast,
+SBILIFE,volatility,long_126d,126d vol,-0.06413503324866401,lowers forecast,
+SBILIFE,volatility,long_126d,252d vol,-0.056102649636434763,lowers forecast,
+SBILIFE,volatility,long_126d,21d vol,-0.037192119416552025,lowers forecast,
+SHRIRAMFIN,volatility,long_126d,252d vol,0.060915117258417605,raises forecast,
+SHRIRAMFIN,volatility,long_126d,126d vol,0.0384245135782416,raises forecast,
+SHRIRAMFIN,volatility,long_126d,63d vol,0.028319580189816604,raises forecast,
+SBIN,volatility,long_126d,126d vol,-0.06669036485553395,lowers forecast,
+SBIN,volatility,long_126d,252d vol,-0.030133694591210715,lowers forecast,
+SBIN,volatility,long_126d,5d vol,-0.017605960864258946,lowers forecast,
+SUNPHARMA,volatility,long_126d,126d vol,-0.08986854350189293,lowers forecast,
+SUNPHARMA,volatility,long_126d,252d vol,-0.06903728653886827,lowers forecast,
+SUNPHARMA,volatility,long_126d,63d vol,-0.020675504627542446,lowers forecast,
+TCS,volatility,long_126d,21d vol,0.038703231283740536,raises forecast,
+TCS,volatility,long_126d,126d vol,0.038360817188769235,raises forecast,
+TCS,volatility,long_126d,252d vol,0.021876106305772768,raises forecast,
+TATACONSUM,volatility,long_126d,252d vol,-0.02826606690790476,lowers forecast,
+TATACONSUM,volatility,long_126d,21d vol,0.023691713300764392,raises forecast,
+TATACONSUM,volatility,long_126d,126d vol,-0.01968422242170323,lowers forecast,
+TMPV,volatility,long_126d,21d vol,0.06816404640377477,raises forecast,
+TMPV,volatility,long_126d,126d vol,0.03699619908633812,raises forecast,
+TMPV,volatility,long_126d,252d vol,0.03342730731387574,raises forecast,
+TATASTEEL,volatility,long_126d,21d vol,0.046817408671255924,raises forecast,
+TATASTEEL,volatility,long_126d,21d return,0.02694535466760613,raises forecast,
+TATASTEEL,volatility,long_126d,126d vol,-0.02164544722209248,lowers forecast,
+TECHM,volatility,long_126d,21d vol,0.03578712171709875,raises forecast,
+TECHM,volatility,long_126d,126d vol,0.01896051645201622,raises forecast,
+TECHM,volatility,long_126d,63d vol,0.018302646329711302,raises forecast,
+TITAN,volatility,long_126d,126d vol,-0.052602619154517645,lowers forecast,
+TITAN,volatility,long_126d,252d vol,-0.02743755825590805,lowers forecast,
+TITAN,volatility,long_126d,5d vol,-0.017380193479383167,lowers forecast,
+TRENT,volatility,long_126d,126d vol,0.057818470121917646,raises forecast,
+TRENT,volatility,long_126d,252d vol,0.04875924602964969,raises forecast,
+TRENT,volatility,long_126d,63d vol,0.02495236407943709,raises forecast,
+ULTRACEMCO,volatility,long_126d,126d vol,-0.060035784989220936,lowers forecast,
+ULTRACEMCO,volatility,long_126d,5d vol,-0.03683404724634905,lowers forecast,
+ULTRACEMCO,volatility,long_126d,252d vol,-0.028913019793394897,lowers forecast,
+WIPRO,volatility,long_126d,126d vol,-0.01938934599760061,lowers forecast,
+WIPRO,volatility,long_126d,21d vol,0.008073080460420951,raises forecast,
+WIPRO,volatility,long_126d,63d vol,0.007029891024285359,raises forecast,
+APOLLOHOSP,extreme_event,short_20d,252d vol,,raises probability,0.5972517510463813
+APOLLOHOSP,extreme_event,short_20d,beta to market,,lowers probability,-0.3719356335377474
+APOLLOHOSP,extreme_event,short_20d,idiosyncratic share,,raises probability,0.35320638930193066
+NESTLEIND,extreme_event,short_20d,252d vol,,raises probability,0.43661321804448594
+NESTLEIND,extreme_event,short_20d,5d vol,,lowers probability,-0.21404524441541417
+NESTLEIND,extreme_event,short_20d,idiosyncratic share,,raises probability,0.21319152718511744
+TMPV,extreme_event,short_20d,252d vol,,lowers probability,-0.41116639652018033
+TMPV,extreme_event,short_20d,beta to market,,raises probability,0.24621429536251163
+TMPV,extreme_event,short_20d,21d return,,raises probability,0.17193685662545338
+TITAN,extreme_event,short_20d,252d vol,,raises probability,0.28438629587750547
+TITAN,extreme_event,short_20d,5d vol,,lowers probability,-0.12702698138886853
+TITAN,extreme_event,short_20d,beta to market,,lowers probability,-0.07761518073524883
+TRENT,extreme_event,short_20d,252d vol,,lowers probability,-0.586377024420238
+TRENT,extreme_event,short_20d,idiosyncratic share,,raises probability,0.28164904764773346
+TRENT,extreme_event,short_20d,volume surge,,raises probability,0.06602918077215604
+HDFCLIFE,extreme_event,short_20d,252d vol,,raises probability,0.19787964250980306
+HDFCLIFE,extreme_event,short_20d,beta to market,,raises probability,0.1337295038474702
+HDFCLIFE,extreme_event,short_20d,intraday range,,raises probability,0.07670575429738025
+SBIN,extreme_event,short_20d,252d vol,,raises probability,0.315197254870152
+SBIN,extreme_event,short_20d,intraday range,,lowers probability,-0.180002947158092
+SBIN,extreme_event,short_20d,5d vol,,lowers probability,-0.12870667858371534
+ONGC,extreme_event,short_20d,beta to market,,lowers probability,-0.7646229303872731
+ONGC,extreme_event,short_20d,intraday range,,lowers probability,-0.6057079771540121
+ONGC,extreme_event,short_20d,idiosyncratic share,,raises probability,0.47336446101516105
+POWERGRID,extreme_event,short_20d,252d vol,,raises probability,0.6086583528359242
+POWERGRID,extreme_event,short_20d,beta to market,,lowers probability,-0.0870892130725349
+POWERGRID,extreme_event,short_20d,idiosyncratic share,,raises probability,0.07472059703973954
+GRASIM,extreme_event,short_20d,252d vol,,raises probability,0.4064660640491424
+GRASIM,extreme_event,short_20d,idiosyncratic share,,lowers probability,-0.22052585882445852
+GRASIM,extreme_event,short_20d,beta to market,,raises probability,0.20587988505574828
+ASIANPAINT,extreme_event,short_20d,252d vol,,raises probability,0.4397747551499589
+ASIANPAINT,extreme_event,short_20d,intraday range,,lowers probability,-0.17833000838356516
+ASIANPAINT,extreme_event,short_20d,idiosyncratic share,,lowers probability,-0.1244965674617029
+TATACONSUM,extreme_event,short_20d,252d vol,,raises probability,0.29385434308707203
+TATACONSUM,extreme_event,short_20d,idiosyncratic share,,raises probability,0.20264083282915527
+TATACONSUM,extreme_event,short_20d,5d vol,,lowers probability,-0.12644601409266515
+CIPLA,extreme_event,short_20d,252d vol,,raises probability,0.8399173132825807
+CIPLA,extreme_event,short_20d,beta to market,,lowers probability,-0.45316860496141836
+CIPLA,extreme_event,short_20d,idiosyncratic share,,raises probability,0.3048957334349205
+HINDALCO,extreme_event,short_20d,idiosyncratic share,,raises probability,0.12887610549936526
+HINDALCO,extreme_event,short_20d,252d vol,,lowers probability,-0.09293537975461823
+HINDALCO,extreme_event,short_20d,intraday range,,lowers probability,-0.0623295049360103
+HCLTECH,extreme_event,short_20d,252d vol,,lowers probability,-0.35234125254157467
+HCLTECH,extreme_event,short_20d,idiosyncratic share,,raises probability,0.27486677845444574
+HCLTECH,extreme_event,short_20d,intraday range,,raises probability,0.2523149942823846
+INDIGO,extreme_event,short_20d,252d vol,,lowers probability,-0.4767031181222265
+INDIGO,extreme_event,short_20d,beta to market,,raises probability,0.3817329111483158
+INDIGO,extreme_event,short_20d,intraday range,,lowers probability,-0.14806652261536693
+JIOFIN,extreme_event,short_20d,beta to market,,raises probability,0.4024776456743847
+JIOFIN,extreme_event,short_20d,idiosyncratic share,,lowers probability,-0.37579630087352023
+JIOFIN,extreme_event,short_20d,intraday range,,lowers probability,-0.21993670237285023
+BEL,extreme_event,short_20d,252d vol,,raises probability,0.3281411968703687
+BEL,extreme_event,short_20d,intraday range,,lowers probability,-0.22632216849772424
+BEL,extreme_event,short_20d,idiosyncratic share,,raises probability,0.1323613281335198
+SHRIRAMFIN,extreme_event,short_20d,252d vol,,lowers probability,-0.7252921266735828
+SHRIRAMFIN,extreme_event,short_20d,beta to market,,raises probability,0.5624848147797181
+SHRIRAMFIN,extreme_event,short_20d,idiosyncratic share,,lowers probability,-0.1703849764175711
+TATASTEEL,extreme_event,short_20d,21d return,,raises probability,0.26918300471657025
+TATASTEEL,extreme_event,short_20d,5d vol,,lowers probability,-0.1547522134884535
+TATASTEEL,extreme_event,short_20d,drawdown from 1y high,,raises probability,0.10102900862718969
+ADANIPORTS,extreme_event,short_20d,idiosyncratic share,,raises probability,0.2758150034516016
+ADANIPORTS,extreme_event,short_20d,252d vol,,lowers probability,-0.20011972482200582
+ADANIPORTS,extreme_event,short_20d,intraday range,,lowers probability,-0.17445349049564307
+DRREDDY,extreme_event,short_20d,beta to market,,lowers probability,-0.43707718356556746
+DRREDDY,extreme_event,short_20d,idiosyncratic share,,raises probability,0.3839306741044815
+DRREDDY,extreme_event,short_20d,252d vol,,raises probability,0.31785341384395205
+ULTRACEMCO,extreme_event,short_20d,252d vol,,raises probability,0.3012476037930411
+ULTRACEMCO,extreme_event,short_20d,idiosyncratic share,,lowers probability,-0.28002820265562567
+ULTRACEMCO,extreme_event,short_20d,5d vol,,lowers probability,-0.2717626030030104
+ITC,extreme_event,short_20d,252d vol,,raises probability,0.4231427911729197
+ITC,extreme_event,short_20d,intraday range,,lowers probability,-0.15536514655501218
+ITC,extreme_event,short_20d,5d vol,,lowers probability,-0.07987637465298579
+INFY,extreme_event,short_20d,252d vol,,lowers probability,-0.3773505780908952
+INFY,extreme_event,short_20d,idiosyncratic share,,raises probability,0.22904323158543227
+INFY,extreme_event,short_20d,drawdown from 1y high,,raises probability,0.11640892859635216
+MAXHEALTH,extreme_event,short_20d,idiosyncratic share,,raises probability,0.27580127388998843
+MAXHEALTH,extreme_event,short_20d,intraday range,,raises probability,0.232806855183638
+MAXHEALTH,extreme_event,short_20d,21d return,,lowers probability,-0.21670185016302593
+WIPRO,extreme_event,short_20d,idiosyncratic share,,raises probability,0.22510034514322488
+WIPRO,extreme_event,short_20d,beta to market,,lowers probability,-0.14312483790595815
+WIPRO,extreme_event,short_20d,drawdown from 1y high,,raises probability,0.1006756105414834
+TECHM,extreme_event,short_20d,idiosyncratic share,,raises probability,0.22763899522417394
+TECHM,extreme_event,short_20d,252d vol,,lowers probability,-0.22522547285386427
+TECHM,extreme_event,short_20d,intraday range,,raises probability,0.179533177151097
+ETERNAL,extreme_event,short_20d,252d vol,,lowers probability,-0.4988439224907268
+ETERNAL,extreme_event,short_20d,5d vol,,raises probability,0.17460437326185807
+ETERNAL,extreme_event,short_20d,21d return,,lowers probability,-0.16847316386133468
+HDFCBANK,extreme_event,short_20d,252d vol,,raises probability,0.39072609514599027
+HDFCBANK,extreme_event,short_20d,intraday range,,lowers probability,-0.14304757270829646
+HDFCBANK,extreme_event,short_20d,21d return,,lowers probability,-0.11540018979877194
+BAJFINANCE,extreme_event,short_20d,beta to market,,raises probability,0.49286078285258683
+BAJFINANCE,extreme_event,short_20d,252d vol,,lowers probability,-0.3000793748795376
+BAJFINANCE,extreme_event,short_20d,idiosyncratic share,,lowers probability,-0.1558385554737802
+SBILIFE,extreme_event,short_20d,252d vol,,raises probability,0.6119657811201424
+SBILIFE,extreme_event,short_20d,intraday range,,lowers probability,-0.13183848728128061
+SBILIFE,extreme_event,short_20d,beta to market,,lowers probability,-0.09992996775916746
+BAJAJ-AUTO,extreme_event,short_20d,252d vol,,raises probability,0.2600141340734641
+BAJAJ-AUTO,extreme_event,short_20d,idiosyncratic share,,raises probability,0.10155293991789356
+BAJAJ-AUTO,extreme_event,short_20d,intraday range,,raises probability,0.06780240646848304
+NTPC,extreme_event,short_20d,252d vol,,raises probability,0.7453353810580013
+NTPC,extreme_event,short_20d,beta to market,,lowers probability,-0.15512526805823224
+NTPC,extreme_event,short_20d,intraday range,,lowers probability,-0.1497383395588803
+COALINDIA,extreme_event,short_20d,beta to market,,lowers probability,-0.5158939313332732
+COALINDIA,extreme_event,short_20d,252d vol,,raises probability,0.39981279932569386
+COALINDIA,extreme_event,short_20d,intraday range,,lowers probability,-0.39793474171706095
+BHARTIARTL,extreme_event,short_20d,252d vol,,raises probability,0.6275623973736513
+BHARTIARTL,extreme_event,short_20d,intraday range,,lowers probability,-0.16481704595179741
+BHARTIARTL,extreme_event,short_20d,idiosyncratic share,,raises probability,0.13233463325723022
+SUNPHARMA,extreme_event,short_20d,252d vol,,raises probability,0.7597804740596842
+SUNPHARMA,extreme_event,short_20d,beta to market,,lowers probability,-0.278893090622598
+SUNPHARMA,extreme_event,short_20d,idiosyncratic share,,raises probability,0.18436106842063826
+ADANIENT,extreme_event,short_20d,252d vol,,lowers probability,-0.6699121018187898
+ADANIENT,extreme_event,short_20d,beta to market,,raises probability,0.2429236219673528
+ADANIENT,extreme_event,short_20d,21d return,,raises probability,0.1732569635905137
+AXISBANK,extreme_event,short_20d,252d vol,,raises probability,0.14434976152065915
+AXISBANK,extreme_event,short_20d,21d return,,lowers probability,-0.13216198882414043
+AXISBANK,extreme_event,short_20d,drawdown from 1y high,,lowers probability,-0.08010200769197896
+MARUTI,extreme_event,short_20d,252d vol,,raises probability,0.18195318876605454
+MARUTI,extreme_event,short_20d,5d vol,,lowers probability,-0.1452108256590285
+MARUTI,extreme_event,short_20d,21d return,,lowers probability,-0.07756821365388211
+RELIANCE,extreme_event,short_20d,252d vol,,raises probability,0.3690097848030322
+RELIANCE,extreme_event,short_20d,intraday range,,lowers probability,-0.16196459659358503
+RELIANCE,extreme_event,short_20d,21d return,,raises probability,0.10499277081181571
+EICHERMOT,extreme_event,short_20d,5d vol,,lowers probability,-0.14910573580220352
+EICHERMOT,extreme_event,short_20d,21d return,,lowers probability,-0.14277094110591568
+EICHERMOT,extreme_event,short_20d,drawdown from 1y high,,lowers probability,-0.08224796997417591
+JSWSTEEL,extreme_event,short_20d,252d vol,,raises probability,0.27686904373437565
+JSWSTEEL,extreme_event,short_20d,intraday range,,lowers probability,-0.18555333393899057
+JSWSTEEL,extreme_event,short_20d,beta to market,,raises probability,0.0998667551679634
+M&M,extreme_event,short_20d,beta to market,,raises probability,0.3174759749148248
+M&M,extreme_event,short_20d,idiosyncratic share,,lowers probability,-0.20569523839095377
+M&M,extreme_event,short_20d,21d return,,lowers probability,-0.06979777412491127
+BAJAJFINSV,extreme_event,short_20d,252d vol,,raises probability,0.34661074827532334
+BAJAJFINSV,extreme_event,short_20d,beta to market,,raises probability,0.26993115210419844
+BAJAJFINSV,extreme_event,short_20d,idiosyncratic share,,lowers probability,-0.24866793146540853
+ICICIBANK,extreme_event,short_20d,252d vol,,raises probability,0.5845602559302476
+ICICIBANK,extreme_event,short_20d,5d vol,,lowers probability,-0.25933215716525176
+ICICIBANK,extreme_event,short_20d,intraday range,,lowers probability,-0.22710710408227006
+KOTAKBANK,extreme_event,short_20d,252d vol,,raises probability,0.526800901495591
+KOTAKBANK,extreme_event,short_20d,idiosyncratic share,,raises probability,0.14976419699700802
+KOTAKBANK,extreme_event,short_20d,beta to market,,lowers probability,-0.13517546072155368
+HINDUNILVR,extreme_event,short_20d,252d vol,,raises probability,0.4622852891175223
+HINDUNILVR,extreme_event,short_20d,5d vol,,lowers probability,-0.17382354983725187
+HINDUNILVR,extreme_event,short_20d,beta to market,,raises probability,0.1298552977167064
+LT,extreme_event,short_20d,intraday range,,lowers probability,-0.4064125006753965
+LT,extreme_event,short_20d,idiosyncratic share,,lowers probability,-0.3089080807818258
+LT,extreme_event,short_20d,252d vol,,raises probability,0.19581060113517146
+TCS,extreme_event,short_20d,252d vol,,lowers probability,-0.2791613568821339
+TCS,extreme_event,short_20d,idiosyncratic share,,raises probability,0.2732464244949693
+TCS,extreme_event,short_20d,intraday range,,raises probability,0.16762219042525384
+APOLLOHOSP,extreme_event,medium_63d,252d vol,,raises probability,0.5985782533859779
+APOLLOHOSP,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.5052548051214384
+APOLLOHOSP,extreme_event,medium_63d,beta to market,,lowers probability,-0.44521076271378285
+NESTLEIND,extreme_event,medium_63d,252d vol,,raises probability,0.43886236207515283
+NESTLEIND,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.30542676413856995
+NESTLEIND,extreme_event,medium_63d,intraday range,,lowers probability,-0.21868251684582826
+TMPV,extreme_event,medium_63d,252d vol,,lowers probability,-0.40404795492671997
+TMPV,extreme_event,medium_63d,beta to market,,raises probability,0.2947335605635636
+TMPV,extreme_event,medium_63d,intraday range,,raises probability,0.16997198471228225
+TITAN,extreme_event,medium_63d,252d vol,,raises probability,0.2875097687648291
+TITAN,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.10793598389812889
+TITAN,extreme_event,medium_63d,beta to market,,lowers probability,-0.0929002016447598
+TRENT,extreme_event,medium_63d,252d vol,,lowers probability,-0.5782522450135625
+TRENT,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.40312876518169
+TRENT,extreme_event,medium_63d,63d vol,,lowers probability,-0.09449809569496752
+HDFCLIFE,extreme_event,medium_63d,252d vol,,raises probability,0.20149997404903597
+HDFCLIFE,extreme_event,medium_63d,beta to market,,raises probability,0.16008583345847702
+HDFCLIFE,extreme_event,medium_63d,intraday range,,raises probability,0.07822159754756282
+SBIN,extreme_event,medium_63d,252d vol,,raises probability,0.3181437622761727
+SBIN,extreme_event,medium_63d,intraday range,,lowers probability,-0.19089714130251736
+SBIN,extreme_event,medium_63d,idiosyncratic share,,lowers probability,-0.11054111879761404
+ONGC,extreme_event,medium_63d,beta to market,,lowers probability,-0.9152694370614053
+ONGC,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.6767434008013865
+ONGC,extreme_event,medium_63d,intraday range,,lowers probability,-0.6371819775588748
+POWERGRID,extreme_event,medium_63d,252d vol,,raises probability,0.609919340344379
+POWERGRID,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.1078022099613046
+POWERGRID,extreme_event,medium_63d,beta to market,,lowers probability,-0.10424090738421152
+GRASIM,extreme_event,medium_63d,252d vol,,raises probability,0.40888836093811437
+GRASIM,extreme_event,medium_63d,idiosyncratic share,,lowers probability,-0.3135710642076594
+GRASIM,extreme_event,medium_63d,beta to market,,raises probability,0.24645204091294096
+ASIANPAINT,extreme_event,medium_63d,252d vol,,raises probability,0.4420057406112784
+ASIANPAINT,extreme_event,medium_63d,intraday range,,lowers probability,-0.18914332785318183
+ASIANPAINT,extreme_event,medium_63d,idiosyncratic share,,lowers probability,-0.1765188621779703
+TATACONSUM,extreme_event,medium_63d,252d vol,,raises probability,0.29692343540377336
+TATACONSUM,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.29036890133539145
+TATACONSUM,extreme_event,medium_63d,beta to market,,lowers probability,-0.13662039172576054
+CIPLA,extreme_event,medium_63d,252d vol,,raises probability,0.8398500443985351
+CIPLA,extreme_event,medium_63d,beta to market,,lowers probability,-0.5424491077457612
+CIPLA,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.43630624084368297
+HINDALCO,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.1850924990085462
+HINDALCO,extreme_event,medium_63d,252d vol,,lowers probability,-0.08764472628878059
+HINDALCO,extreme_event,medium_63d,intraday range,,lowers probability,-0.06753502623822749
+HCLTECH,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.393449167274559
+HCLTECH,extreme_event,medium_63d,252d vol,,lowers probability,-0.34556067839064897
+HCLTECH,extreme_event,medium_63d,intraday range,,raises probability,0.2623202935685192
+INDIGO,extreme_event,medium_63d,252d vol,,lowers probability,-0.4692082605436588
+INDIGO,extreme_event,medium_63d,beta to market,,raises probability,0.4569534780316598
+INDIGO,extreme_event,medium_63d,idiosyncratic share,,lowers probability,-0.1972967418209913
+JIOFIN,extreme_event,medium_63d,idiosyncratic share,,lowers probability,-0.535171741365218
+JIOFIN,extreme_event,medium_63d,beta to market,,raises probability,0.48178555813521845
+JIOFIN,extreme_event,medium_63d,intraday range,,lowers probability,-0.2327614091672655
+BEL,extreme_event,medium_63d,252d vol,,raises probability,0.3310133595951164
+BEL,extreme_event,medium_63d,intraday range,,lowers probability,-0.23945556710095783
+BEL,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.19006657962286852
+SHRIRAMFIN,extreme_event,medium_63d,252d vol,,lowers probability,-0.7163694760310146
+SHRIRAMFIN,extreme_event,medium_63d,beta to market,,raises probability,0.6733190210182557
+SHRIRAMFIN,extreme_event,medium_63d,idiosyncratic share,,lowers probability,-0.242010415909042
+TATASTEEL,extreme_event,medium_63d,21d return,,raises probability,0.2010419137613935
+TATASTEEL,extreme_event,medium_63d,5d vol,,lowers probability,-0.0997162137619006
+TATASTEEL,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.09418506663383602
+ADANIPORTS,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.3948024660653298
+ADANIPORTS,extreme_event,medium_63d,beta to market,,lowers probability,-0.20761885999066843
+ADANIPORTS,extreme_event,medium_63d,252d vol,,lowers probability,-0.1942134485442488
+DRREDDY,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.5491042476011322
+DRREDDY,extreme_event,medium_63d,beta to market,,lowers probability,-0.5231871854213396
+DRREDDY,extreme_event,medium_63d,252d vol,,raises probability,0.3207846653648402
+ULTRACEMCO,extreme_event,medium_63d,idiosyncratic share,,lowers probability,-0.39849231200884844
+ULTRACEMCO,extreme_event,medium_63d,252d vol,,raises probability,0.3042742322598006
+ULTRACEMCO,extreme_event,medium_63d,beta to market,,raises probability,0.20037576819349667
+ITC,extreme_event,medium_63d,252d vol,,raises probability,0.42546930379750963
+ITC,extreme_event,medium_63d,intraday range,,lowers probability,-0.16506827851466718
+ITC,extreme_event,medium_63d,extreme moves (63d),,raises probability,0.11014242977610987
+INFY,extreme_event,medium_63d,252d vol,,lowers probability,-0.3704263606559694
+INFY,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.32805018417173554
+INFY,extreme_event,medium_63d,beta to market,,raises probability,0.09069932070737473
+MAXHEALTH,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.3947828713497459
+MAXHEALTH,extreme_event,medium_63d,intraday range,,raises probability,0.2418690748844605
+MAXHEALTH,extreme_event,medium_63d,21d return,,lowers probability,-0.16090553716411168
+WIPRO,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.32242292959566865
+WIPRO,extreme_event,medium_63d,beta to market,,lowers probability,-0.1713172598324877
+WIPRO,extreme_event,medium_63d,drawdown from 1y high,,raises probability,0.05207220013088406
+TECHM,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.32604606977341505
+TECHM,extreme_event,medium_63d,252d vol,,lowers probability,-0.21917499948100908
+TECHM,extreme_event,medium_63d,intraday range,,raises probability,0.1860199939427711
+ETERNAL,extreme_event,medium_63d,252d vol,,lowers probability,-0.4912218972345012
+ETERNAL,extreme_event,medium_63d,beta to market,,raises probability,0.1503831831037724
+ETERNAL,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.12676692037805293
+HDFCBANK,extreme_event,medium_63d,252d vol,,raises probability,0.3932387959452496
+HDFCBANK,extreme_event,medium_63d,intraday range,,lowers probability,-0.1521552377002098
+HDFCBANK,extreme_event,medium_63d,idiosyncratic share,,lowers probability,-0.11719755543162584
+BAJFINANCE,extreme_event,medium_63d,beta to market,,raises probability,0.5899769307266395
+BAJFINANCE,extreme_event,medium_63d,252d vol,,lowers probability,-0.29359897146774616
+BAJFINANCE,extreme_event,medium_63d,idiosyncratic share,,lowers probability,-0.22124988551559846
+SBILIFE,extreme_event,medium_63d,252d vol,,raises probability,0.6132077721202986
+SBILIFE,extreme_event,medium_63d,intraday range,,lowers probability,-0.14040427282571155
+SBILIFE,extreme_event,medium_63d,beta to market,,lowers probability,-0.119611682487065
+BAJAJ-AUTO,extreme_event,medium_63d,252d vol,,raises probability,0.2632775906381888
+BAJAJ-AUTO,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.1460971054549615
+BAJAJ-AUTO,extreme_event,medium_63d,intraday range,,raises probability,0.06888783626221728
+NTPC,extreme_event,medium_63d,252d vol,,raises probability,0.7458113519076712
+NTPC,extreme_event,medium_63d,beta to market,,lowers probability,-0.18568214083127577
+NTPC,extreme_event,medium_63d,intraday range,,lowers probability,-0.15916945547529907
+COALINDIA,extreme_event,medium_63d,beta to market,,lowers probability,-0.6175332370235013
+COALINDIA,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.5542899526142954
+COALINDIA,extreme_event,medium_63d,intraday range,,lowers probability,-0.41936438598303166
+BHARTIARTL,extreme_event,medium_63d,252d vol,,raises probability,0.6287148078222039
+BHARTIARTL,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.19002848091854113
+BHARTIARTL,extreme_event,medium_63d,intraday range,,lowers probability,-0.17497710992933546
+SUNPHARMA,extreme_event,medium_63d,252d vol,,raises probability,0.760173478233889
+SUNPHARMA,extreme_event,medium_63d,beta to market,,lowers probability,-0.33383600032266353
+SUNPHARMA,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.264280174352003
+ADANIENT,extreme_event,medium_63d,252d vol,,lowers probability,-0.6613075312708833
+ADANIENT,extreme_event,medium_63d,beta to market,,raises probability,0.2907945241184094
+ADANIENT,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.13452378940697957
+AXISBANK,extreme_event,medium_63d,252d vol,,raises probability,0.14827754668882945
+AXISBANK,extreme_event,medium_63d,21d return,,lowers probability,-0.09792973743314909
+AXISBANK,extreme_event,medium_63d,beta to market,,raises probability,0.07406996070492974
+MARUTI,extreme_event,medium_63d,252d vol,,raises probability,0.18566499530783065
+MARUTI,extreme_event,medium_63d,extreme moves (63d),,raises probability,0.11014242977610987
+MARUTI,extreme_event,medium_63d,5d vol,,lowers probability,-0.09355363287649594
+RELIANCE,extreme_event,medium_63d,252d vol,,raises probability,0.3716472151607867
+RELIANCE,extreme_event,medium_63d,intraday range,,lowers probability,-0.17198676496025775
+RELIANCE,extreme_event,medium_63d,beta to market,,raises probability,0.11210925428439278
+EICHERMOT,extreme_event,medium_63d,21d return,,lowers probability,-0.10583260412433339
+EICHERMOT,extreme_event,medium_63d,5d vol,,lowers probability,-0.09606927307767046
+EICHERMOT,extreme_event,medium_63d,extreme moves (63d),,lowers probability,-0.04897445883917596
+JSWSTEEL,extreme_event,medium_63d,252d vol,,raises probability,0.28003569262748024
+JSWSTEEL,extreme_event,medium_63d,intraday range,,lowers probability,-0.19671584975352277
+JSWSTEEL,extreme_event,medium_63d,beta to market,,raises probability,0.11955109021172744
+M&M,extreme_event,medium_63d,beta to market,,raises probability,0.38003596502352055
+M&M,extreme_event,medium_63d,idiosyncratic share,,lowers probability,-0.29240492667780726
+M&M,extreme_event,medium_63d,21d return,,lowers probability,-0.05147311646077803
+BAJAJFINSV,extreme_event,medium_63d,idiosyncratic share,,lowers probability,-0.3537351950721881
+BAJAJFINSV,extreme_event,medium_63d,252d vol,,raises probability,0.34937682949009247
+BAJAJFINSV,extreme_event,medium_63d,beta to market,,raises probability,0.3231233616320756
+ICICIBANK,extreme_event,medium_63d,252d vol,,raises probability,0.5859596530000023
+ICICIBANK,extreme_event,medium_63d,intraday range,,lowers probability,-0.24027844873057863
+ICICIBANK,extreme_event,medium_63d,5d vol,,lowers probability,-0.16726219065970507
+KOTAKBANK,extreme_event,medium_63d,252d vol,,raises probability,0.5285320445509124
+KOTAKBANK,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.21490380861339736
+KOTAKBANK,extreme_event,medium_63d,beta to market,,lowers probability,-0.16180161282488342
+HINDUNILVR,extreme_event,medium_63d,252d vol,,raises probability,0.464386983326372
+HINDUNILVR,extreme_event,medium_63d,beta to market,,raises probability,0.15544829052651382
+HINDUNILVR,extreme_event,medium_63d,5d vol,,lowers probability,-0.11203398712394523
+LT,extreme_event,medium_63d,idiosyncratic share,,lowers probability,-0.43970943269542134
+LT,extreme_event,medium_63d,intraday range,,lowers probability,-0.42825198420703653
+LT,extreme_event,medium_63d,252d vol,,raises probability,0.1994428163974259
+TCS,extreme_event,medium_63d,idiosyncratic share,,raises probability,0.39113661164635083
+TCS,extreme_event,medium_63d,252d vol,,lowers probability,-0.27280109796580254
+TCS,extreme_event,medium_63d,intraday range,,raises probability,0.17353319584070143
+APOLLOHOSP,extreme_event,long_126d,252d vol,,raises probability,0.6328859972943349
+APOLLOHOSP,extreme_event,long_126d,idiosyncratic share,,raises probability,0.5619876866373222
+APOLLOHOSP,extreme_event,long_126d,beta to market,,lowers probability,-0.533830801940178
+NESTLEIND,extreme_event,long_126d,252d vol,,raises probability,0.46695290756103885
+NESTLEIND,extreme_event,long_126d,idiosyncratic share,,raises probability,0.33759679057148456
+NESTLEIND,extreme_event,long_126d,intraday range,,lowers probability,-0.2618218029979548
+TMPV,extreme_event,long_126d,252d vol,,lowers probability,-0.40876905172726047
+TMPV,extreme_event,long_126d,beta to market,,raises probability,0.35343108977337
+TMPV,extreme_event,long_126d,63d vol,,lowers probability,-0.23208630673744338
+TITAN,extreme_event,long_126d,252d vol,,raises probability,0.30970867067885177
+TITAN,extreme_event,long_126d,idiosyncratic share,,raises probability,0.11583045124830021
+TITAN,extreme_event,long_126d,beta to market,,lowers probability,-0.11137775371590362
+TRENT,extreme_event,long_126d,252d vol,,lowers probability,-0.5897545245043581
+TRENT,extreme_event,long_126d,idiosyncratic share,,raises probability,0.4473083178109005
+TRENT,extreme_event,long_126d,63d vol,,lowers probability,-0.2231232176302456
+HDFCLIFE,extreme_event,long_126d,252d vol,,raises probability,0.22035080611455862
+HDFCLIFE,extreme_event,long_126d,beta to market,,raises probability,0.19197597307344816
+HDFCLIFE,extreme_event,long_126d,63d vol,,lowers probability,-0.11841869406141738
+SBIN,extreme_event,long_126d,252d vol,,raises probability,0.3415351417487501
+SBIN,extreme_event,long_126d,intraday range,,lowers probability,-0.22960563050607125
+SBIN,extreme_event,long_126d,idiosyncratic share,,lowers probability,-0.12950184847618493
+ONGC,extreme_event,long_126d,beta to market,,lowers probability,-1.0974747620300094
+ONGC,extreme_event,long_126d,idiosyncratic share,,raises probability,0.7545556538776889
+ONGC,extreme_event,long_126d,intraday range,,lowers probability,-0.7470573109030321
+POWERGRID,extreme_event,long_126d,252d vol,,raises probability,0.6446685543366969
+POWERGRID,extreme_event,long_126d,beta to market,,lowers probability,-0.1249763120279472
+POWERGRID,extreme_event,long_126d,idiosyncratic share,,raises probability,0.11568023382432605
+GRASIM,extreme_event,long_126d,252d vol,,raises probability,0.43581212013207354
+GRASIM,extreme_event,long_126d,idiosyncratic share,,lowers probability,-0.357488226937774
+GRASIM,extreme_event,long_126d,beta to market,,raises probability,0.29553706840933347
+ASIANPAINT,extreme_event,long_126d,252d vol,,raises probability,0.4702186471716676
+ASIANPAINT,extreme_event,long_126d,intraday range,,lowers probability,-0.2275721450664267
+ASIANPAINT,extreme_event,long_126d,idiosyncratic share,,lowers probability,-0.20358957352569024
+TATACONSUM,extreme_event,long_126d,idiosyncratic share,,raises probability,0.32068801585386947
+TATACONSUM,extreme_event,long_126d,252d vol,,raises probability,0.31948877946013376
+TATACONSUM,extreme_event,long_126d,beta to market,,lowers probability,-0.16380231775003412
+CIPLA,extreme_event,long_126d,252d vol,,raises probability,0.8835496815377966
+CIPLA,extreme_event,long_126d,beta to market,,lowers probability,-0.6504285988906787
+CIPLA,extreme_event,long_126d,idiosyncratic share,,raises probability,0.4845639675004022
+HINDALCO,extreme_event,long_126d,idiosyncratic share,,raises probability,0.20247104221735332
+HINDALCO,extreme_event,long_126d,intraday range,,lowers probability,-0.08657156671665722
+HINDALCO,extreme_event,long_126d,252d vol,,lowers probability,-0.08004931758816064
+HCLTECH,extreme_event,long_126d,idiosyncratic share,,raises probability,0.4364389041027196
+HCLTECH,extreme_event,long_126d,252d vol,,lowers probability,-0.3480050637103825
+HCLTECH,extreme_event,long_126d,intraday range,,raises probability,0.29588415585204014
+INDIGO,extreme_event,long_126d,beta to market,,raises probability,0.5479478207199092
+INDIGO,extreme_event,long_126d,252d vol,,lowers probability,-0.47646582723435543
+INDIGO,extreme_event,long_126d,idiosyncratic share,,lowers probability,-0.22692146933227184
+JIOFIN,extreme_event,long_126d,idiosyncratic share,,lowers probability,-0.6063280507763311
+JIOFIN,extreme_event,long_126d,beta to market,,raises probability,0.5777237885525696
+JIOFIN,extreme_event,long_126d,intraday range,,lowers probability,-0.27814578691586417
+BEL,extreme_event,long_126d,252d vol,,raises probability,0.35490570888035605
+BEL,extreme_event,long_126d,intraday range,,lowers probability,-0.28590742923534906
+BEL,extreme_event,long_126d,idiosyncratic share,,raises probability,0.20805653662875673
+SHRIRAMFIN,extreme_event,long_126d,beta to market,,raises probability,0.8073901800066642
+SHRIRAMFIN,extreme_event,long_126d,252d vol,,lowers probability,-0.7332481912900369
+SHRIRAMFIN,extreme_event,long_126d,idiosyncratic share,,lowers probability,-0.2771313465129909
+TATASTEEL,extreme_event,long_126d,63d vol,,lowers probability,-0.10516009418426848
+TATASTEEL,extreme_event,long_126d,idiosyncratic share,,raises probability,0.10038927176475414
+TATASTEEL,extreme_event,long_126d,21d return,,raises probability,0.0905789873834666
+ADANIPORTS,extreme_event,long_126d,idiosyncratic share,,raises probability,0.43795855032860603
+ADANIPORTS,extreme_event,long_126d,beta to market,,lowers probability,-0.24893606806042734
+ADANIPORTS,extreme_event,long_126d,intraday range,,lowers probability,-0.22286017185997115
+DRREDDY,extreme_event,long_126d,beta to market,,lowers probability,-0.6273317670048562
+DRREDDY,extreme_event,long_126d,idiosyncratic share,,raises probability,0.61122710089375
+DRREDDY,extreme_event,long_126d,252d vol,,raises probability,0.3442788462454804
+ULTRACEMCO,extreme_event,long_126d,idiosyncratic share,,lowers probability,-0.4528479912401799
+ULTRACEMCO,extreme_event,long_126d,252d vol,,raises probability,0.32712571792825806
+ULTRACEMCO,extreme_event,long_126d,beta to market,,raises probability,0.24028734270687654
+ITC,extreme_event,long_126d,252d vol,,raises probability,0.4530385029094535
+ITC,extreme_event,long_126d,intraday range,,lowers probability,-0.19965796621967302
+ITC,extreme_event,long_126d,extreme moves (63d),,raises probability,0.14231508230660864
+INFY,extreme_event,long_126d,252d vol,,lowers probability,-0.3738386827244185
+INFY,extreme_event,long_126d,idiosyncratic share,,raises probability,0.3630010805217176
+INFY,extreme_event,long_126d,63d vol,,lowers probability,-0.16888532236109405
+MAXHEALTH,extreme_event,long_126d,idiosyncratic share,,raises probability,0.437936547031339
+MAXHEALTH,extreme_event,long_126d,intraday range,,raises probability,0.2721716820807981
+MAXHEALTH,extreme_event,long_126d,beta to market,,lowers probability,-0.1504091420675082
+WIPRO,extreme_event,long_126d,idiosyncratic share,,raises probability,0.3566821240304088
+WIPRO,extreme_event,long_126d,beta to market,,lowers probability,-0.2054070816011263
+WIPRO,extreme_event,long_126d,63d vol,,lowers probability,-0.06504375355596875
+TECHM,extreme_event,long_126d,idiosyncratic share,,raises probability,0.36075062045892725
+TECHM,extreme_event,long_126d,252d vol,,lowers probability,-0.21669961860158116
+TECHM,extreme_event,long_126d,intraday range,,raises probability,0.2074166233512145
+ETERNAL,extreme_event,long_126d,252d vol,,lowers probability,-0.4993363802043727
+ETERNAL,extreme_event,long_126d,beta to market,,raises probability,0.18034159513779421
+ETERNAL,extreme_event,long_126d,idiosyncratic share,,raises probability,0.13697608571334152
+HDFCBANK,extreme_event,long_126d,252d vol,,raises probability,0.41955337060542536
+HDFCBANK,extreme_event,long_126d,intraday range,,lowers probability,-0.1846857464047984
+HDFCBANK,extreme_event,long_126d,idiosyncratic share,,lowers probability,-0.1369764940442683
+BAJFINANCE,extreme_event,long_126d,beta to market,,raises probability,0.7074552817105606
+BAJFINANCE,extreme_event,long_126d,252d vol,,lowers probability,-0.2940206636186373
+BAJFINANCE,extreme_event,long_126d,idiosyncratic share,,lowers probability,-0.25381893252507504
+SBILIFE,extreme_event,long_126d,252d vol,,raises probability,0.6480849936182058
+SBILIFE,extreme_event,long_126d,intraday range,,lowers probability,-0.1710609130548659
+SBILIFE,extreme_event,long_126d,beta to market,,lowers probability,-0.14340729739513883
+BAJAJ-AUTO,extreme_event,long_126d,252d vol,,raises probability,0.284533215972871
+BAJAJ-AUTO,extreme_event,long_126d,idiosyncratic share,,raises probability,0.15868233639363447
+BAJAJ-AUTO,extreme_event,long_126d,intraday range,,raises probability,0.07160597755658955
+NTPC,extreme_event,long_126d,252d vol,,raises probability,0.7858503814154252
+NTPC,extreme_event,long_126d,beta to market,,lowers probability,-0.22263190661603144
+NTPC,extreme_event,long_126d,intraday range,,lowers probability,-0.19281848693175926
+COALINDIA,extreme_event,long_126d,beta to market,,lowers probability,-0.740461435801385
+COALINDIA,extreme_event,long_126d,idiosyncratic share,,raises probability,0.6170502325669297
+COALINDIA,extreme_event,long_126d,intraday range,,lowers probability,-0.4945054211135359
+BHARTIARTL,extreme_event,long_126d,252d vol,,raises probability,0.6641956656715837
+BHARTIARTL,extreme_event,long_126d,intraday range,,lowers probability,-0.2111469101625163
+BHARTIARTL,extreme_event,long_126d,idiosyncratic share,,raises probability,0.2080137548331642
+SUNPHARMA,extreme_event,long_126d,252d vol,,raises probability,0.8007715766508533
+SUNPHARMA,extreme_event,long_126d,beta to market,,lowers probability,-0.4002821290743518
+SUNPHARMA,extreme_event,long_126d,idiosyncratic share,,raises probability,0.29139246355687526
+ADANIENT,extreme_event,long_126d,252d vol,,lowers probability,-0.676042871607778
+ADANIENT,extreme_event,long_126d,beta to market,,raises probability,0.34870781963275144
+ADANIENT,extreme_event,long_126d,idiosyncratic share,,raises probability,0.14568642878383886
+AXISBANK,extreme_event,long_126d,252d vol,,raises probability,0.16505661001106536
+AXISBANK,extreme_event,long_126d,beta to market,,raises probability,0.08883496154615464
+AXISBANK,extreme_event,long_126d,21d return,,lowers probability,-0.043944562217166326
+MARUTI,extreme_event,long_126d,252d vol,,raises probability,0.20389942531065508
+MARUTI,extreme_event,long_126d,extreme moves (63d),,raises probability,0.14231508230660864
+MARUTI,extreme_event,long_126d,beta to market,,raises probability,0.10380006085669093
+RELIANCE,extreme_event,long_126d,252d vol,,raises probability,0.39712130274801
+RELIANCE,extreme_event,long_126d,intraday range,,lowers probability,-0.2076797096136565
+RELIANCE,extreme_event,long_126d,beta to market,,raises probability,0.1344476036315388
+EICHERMOT,extreme_event,long_126d,5d vol,,lowers probability,-0.06881546432785846
+EICHERMOT,extreme_event,long_126d,extreme moves (63d),,lowers probability,-0.06322023802573036
+EICHERMOT,extreme_event,long_126d,252d vol,,raises probability,0.057076074552968245
+JSWSTEEL,extreme_event,long_126d,252d vol,,raises probability,0.3019436540847382
+JSWSTEEL,extreme_event,long_126d,intraday range,,lowers probability,-0.23635221972691406
+JSWSTEEL,extreme_event,long_126d,beta to market,,raises probability,0.14337105532242217
+M&M,extreme_event,long_126d,beta to market,,raises probability,0.4557165866248501
+M&M,extreme_event,long_126d,idiosyncratic share,,lowers probability,-0.3337203485999012
+M&M,extreme_event,long_126d,63d vol,,lowers probability,-0.055952021392931005
+BAJAJFINSV,extreme_event,long_126d,idiosyncratic share,,lowers probability,-0.4025893312175773
+BAJAJFINSV,extreme_event,long_126d,beta to market,,raises probability,0.3874730951094632
+BAJAJFINSV,extreme_event,long_126d,252d vol,,raises probability,0.37398400643039587
+ICICIBANK,extreme_event,long_126d,252d vol,,raises probability,0.6197761975557489
+ICICIBANK,extreme_event,long_126d,intraday range,,lowers probability,-0.28686153174438095
+ICICIBANK,extreme_event,long_126d,extreme moves (63d),,raises probability,0.2108268557507216
+KOTAKBANK,extreme_event,long_126d,252d vol,,raises probability,0.5601131269136006
+KOTAKBANK,extreme_event,long_126d,idiosyncratic share,,raises probability,0.2359467568479249
+KOTAKBANK,extreme_event,long_126d,beta to market,,lowers probability,-0.19399693802782295
+HINDUNILVR,extreme_event,long_126d,252d vol,,raises probability,0.49347111582276043
+HINDUNILVR,extreme_event,long_126d,beta to market,,raises probability,0.18641512885142392
+HINDUNILVR,extreme_event,long_126d,idiosyncratic share,,lowers probability,-0.10228147922360965
+LT,extreme_event,long_126d,intraday range,,lowers probability,-0.5048102808400775
+LT,extreme_event,long_126d,idiosyncratic share,,lowers probability,-0.49913151881030093
+LT,extreme_event,long_126d,252d vol,,raises probability,0.2182135702866231
+TCS,extreme_event,long_126d,idiosyncratic share,,raises probability,0.43384208922597156
+TCS,extreme_event,long_126d,252d vol,,lowers probability,-0.2724131993786287
+TCS,extreme_event,long_126d,intraday range,,raises probability,0.19293861707411572
