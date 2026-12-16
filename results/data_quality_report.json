@@ -1,14 +1,96 @@
 {
-  "checked_at": "2026-12-15T11:03:16+00:00",
+  "checked_at": "2026-12-16T06:50:51+00:00",
   "n_stocks": 50,
   "latest_raw_price_date": "2026-12-15",
   "stale_stocks": [],
   "anomalies": {
-    "missing_common_sessions": [],
+    "missing_common_sessions": [
+      {
+        "ticker": "ASIANPAINT.NS",
+        "missing_count": 1,
+        "sample_dates": [
+          "2026-12-15"
+        ]
+      },
+      {
+        "ticker": "BAJAJ-AUTO.NS",
+        "missing_count": 1,
+        "sample_dates": [
+          "2026-12-15"
+        ]
+      },
+      {
+        "ticker": "BAJFINANCE.NS",
+        "missing_count": 1,
+        "sample_dates": [
+          "2026-12-15"
+        ]
+      },
+      {
+        "ticker": "DRREDDY.NS",
+        "missing_count": 1,
+        "sample_dates": [
+          "2026-12-15"
+        ]
+      },
+      {
+        "ticker": "GRASIM.NS",
+        "missing_count": 1,
+        "sample_dates": [
+          "2026-12-15"
+        ]
+      },
+      {
+        "ticker": "INDIGO.NS",
+        "missing_count": 1,
+        "sample_dates": [
+          "2026-12-15"
+        ]
+      },
+      {
+        "ticker": "MAXHEALTH.NS",
+        "missing_count": 1,
+        "sample_dates": [
+          "2026-12-15"
+        ]
+      },
+      {
+        "ticker": "NESTLEIND.NS",
+        "missing_count": 1,
+        "sample_dates": [
+          "2026-12-15"
+        ]
+      },
+      {
+        "ticker": "SBILIFE.NS",
+        "missing_count": 1,
+        "sample_dates": [
+          "2026-12-15"
+        ]
+      },
+      {
+        "ticker": "TATACONSUM.NS",
+        "missing_count": 1,
+        "sample_dates": [
+          "2026-12-15"
+        ]
+      }
+    ],
     "large_price_moves": [],
     "volume_anomalies": []
   },
   "issues": [],
-  "warnings": [],
-  "status": "ok"
+  "warnings": [
+    "ASIANPAINT: missing 1 recent common market session(s)",
+    "BAJAJ-AUTO: missing 1 recent common market session(s)",
+    "BAJFINANCE: missing 1 recent common market session(s)",
+    "DRREDDY: missing 1 recent common market session(s)",
+    "GRASIM: missing 1 recent common market session(s)",
+    "INDIGO: missing 1 recent common market session(s)",
+    "MAXHEALTH: missing 1 recent common market session(s)",
+    "NESTLEIND: missing 1 recent common market session(s)",
+    "SBILIFE: missing 1 recent common market session(s)",
+    "TATACONSUM: missing 1 recent common market session(s)"
+  ],
+  "status": "warning"
 }
