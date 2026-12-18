@@ -1,78 +1,105 @@
 {
-  "checked_at": "2026-12-17T18:44:14+00:00",
+  "checked_at": "2026-12-18T18:30:01+00:00",
   "n_stocks": 50,
-  "latest_raw_price_date": "2026-12-15",
-  "stale_stocks": [],
+  "latest_raw_price_date": "2026-12-18",
+  "stale_stocks": [
+    {
+      "ticker": "TATACONSUM.NS",
+      "last_price_date": "2026-12-14",
+      "days_behind_latest": 4
+    }
+  ],
   "anomalies": {
     "missing_common_sessions": [
       {
-        "ticker": "ASIANPAINT.NS",
-        "missing_count": 1,
+        "ticker": "SUNPHARMA.NS",
+        "missing_count": 3,
         "sample_dates": [
-          "2026-12-15"
+          "2026-12-16",
+          "2026-12-17",
+          "2026-12-18"
         ]
       },
       {
-        "ticker": "BAJAJ-AUTO.NS",
-        "missing_count": 1,
+        "ticker": "TCS.NS",
+        "missing_count": 3,
         "sample_dates": [
-          "2026-12-15"
-        ]
-      },
-      {
-        "ticker": "BAJFINANCE.NS",
-        "missing_count": 1,
-        "sample_dates": [
-          "2026-12-15"
-        ]
-      },
-      {
-        "ticker": "DRREDDY.NS",
-        "missing_count": 1,
-        "sample_dates": [
-          "2026-12-15"
-        ]
-      },
-      {
-        "ticker": "GRASIM.NS",
-        "missing_count": 1,
-        "sample_dates": [
-          "2026-12-15"
-        ]
-      },
-      {
-        "ticker": "INDIGO.NS",
-        "missing_count": 1,
-        "sample_dates": [
-          "2026-12-15"
-        ]
-      },
-      {
-        "ticker": "MAXHEALTH.NS",
-        "missing_count": 1,
-        "sample_dates": [
-          "2026-12-15"
-        ]
-      },
-      {
-        "ticker": "NESTLEIND.NS",
-        "missing_count": 1,
-        "sample_dates": [
-          "2026-12-15"
-        ]
-      },
-      {
-        "ticker": "SBILIFE.NS",
-        "missing_count": 1,
-        "sample_dates": [
-          "2026-12-15"
+          "2026-12-16",
+          "2026-12-17",
+          "2026-12-18"
         ]
       },
       {
         "ticker": "TATACONSUM.NS",
-        "missing_count": 1,
+        "missing_count": 4,
         "sample_dates": [
-          "2026-12-15"
+          "2026-12-15",
+          "2026-12-16",
+          "2026-12-17",
+          "2026-12-18"
+        ]
+      },
+      {
+        "ticker": "TMPV.NS",
+        "missing_count": 3,
+        "sample_dates": [
+          "2026-12-16",
+          "2026-12-17",
+          "2026-12-18"
+        ]
+      },
+      {
+        "ticker": "TATASTEEL.NS",
+        "missing_count": 3,
+        "sample_dates": [
+          "2026-12-16",
+          "2026-12-17",
+          "2026-12-18"
+        ]
+      },
+      {
+        "ticker": "TECHM.NS",
+        "missing_count": 3,
+        "sample_dates": [
+          "2026-12-16",
+          "2026-12-17",
+          "2026-12-18"
+        ]
+      },
+      {
+        "ticker": "TITAN.NS",
+        "missing_count": 3,
+        "sample_dates": [
+          "2026-12-16",
+          "2026-12-17",
+          "2026-12-18"
+        ]
+      },
+      {
+        "ticker": "TRENT.NS",
+        "missing_count": 3,
+        "sample_dates": [
+          "2026-12-16",
+          "2026-12-17",
+          "2026-12-18"
+        ]
+      },
+      {
+        "ticker": "ULTRACEMCO.NS",
+        "missing_count": 3,
+        "sample_dates": [
+          "2026-12-16",
+          "2026-12-17",
+          "2026-12-18"
+        ]
+      },
+      {
+        "ticker": "WIPRO.NS",
+        "missing_count": 3,
+        "sample_dates": [
+          "2026-12-16",
+          "2026-12-17",
+          "2026-12-18"
         ]
       }
     ],
@@ -81,16 +108,17 @@
   },
   "issues": [],
   "warnings": [
-    "ASIANPAINT: missing 1 recent common market session(s)",
-    "BAJAJ-AUTO: missing 1 recent common market session(s)",
-    "BAJFINANCE: missing 1 recent common market session(s)",
-    "DRREDDY: missing 1 recent common market session(s)",
-    "GRASIM: missing 1 recent common market session(s)",
-    "INDIGO: missing 1 recent common market session(s)",
-    "MAXHEALTH: missing 1 recent common market session(s)",
-    "NESTLEIND: missing 1 recent common market session(s)",
-    "SBILIFE: missing 1 recent common market session(s)",
-    "TATACONSUM: missing 1 recent common market session(s)"
+    "SUNPHARMA: missing 3 recent common market session(s)",
+    "TCS: missing 3 recent common market session(s)",
+    "TATACONSUM: missing 4 recent common market session(s)",
+    "TMPV: missing 3 recent common market session(s)",
+    "TATASTEEL: missing 3 recent common market session(s)",
+    "TECHM: missing 3 recent common market session(s)",
+    "TITAN: missing 3 recent common market session(s)",
+    "TRENT: missing 3 recent common market session(s)",
+    "ULTRACEMCO: missing 3 recent common market session(s)",
+    "WIPRO: missing 3 recent common market session(s)",
+    "1 stock(s) are more than three calendar days behind the latest price"
   ],
   "status": "warning"
 }
