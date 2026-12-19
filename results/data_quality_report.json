@@ -1,16 +1,77 @@
 {
-  "checked_at": "2026-12-19T06:00:01+00:00",
+  "checked_at": "2026-12-19T07:32:00+00:00",
   "n_stocks": 50,
   "latest_raw_price_date": "2026-12-18",
   "stale_stocks": [],
   "anomalies": {
     "missing_common_sessions": [
       {
-        "ticker": "WIPRO.NS",
-        "missing_count": 3,
+        "ticker": "APOLLOHOSP.NS",
+        "missing_count": 1,
         "sample_dates": [
-          "2026-12-16",
-          "2026-12-17",
+          "2026-12-18"
+        ]
+      },
+      {
+        "ticker": "BAJAJFINSV.NS",
+        "missing_count": 1,
+        "sample_dates": [
+          "2026-12-18"
+        ]
+      },
+      {
+        "ticker": "DRREDDY.NS",
+        "missing_count": 1,
+        "sample_dates": [
+          "2026-12-18"
+        ]
+      },
+      {
+        "ticker": "EICHERMOT.NS",
+        "missing_count": 1,
+        "sample_dates": [
+          "2026-12-18"
+        ]
+      },
+      {
+        "ticker": "JSWSTEEL.NS",
+        "missing_count": 1,
+        "sample_dates": [
+          "2026-12-18"
+        ]
+      },
+      {
+        "ticker": "KOTAKBANK.NS",
+        "missing_count": 1,
+        "sample_dates": [
+          "2026-12-18"
+        ]
+      },
+      {
+        "ticker": "MAXHEALTH.NS",
+        "missing_count": 1,
+        "sample_dates": [
+          "2026-12-18"
+        ]
+      },
+      {
+        "ticker": "NESTLEIND.NS",
+        "missing_count": 1,
+        "sample_dates": [
+          "2026-12-18"
+        ]
+      },
+      {
+        "ticker": "SBILIFE.NS",
+        "missing_count": 1,
+        "sample_dates": [
+          "2026-12-18"
+        ]
+      },
+      {
+        "ticker": "WIPRO.NS",
+        "missing_count": 1,
+        "sample_dates": [
           "2026-12-18"
         ]
       }
@@ -20,7 +81,16 @@
   },
   "issues": [],
   "warnings": [
-    "WIPRO: missing 3 recent common market session(s)"
+    "APOLLOHOSP: missing 1 recent common market session(s)",
+    "BAJAJFINSV: missing 1 recent common market session(s)",
+    "DRREDDY: missing 1 recent common market session(s)",
+    "EICHERMOT: missing 1 recent common market session(s)",
+    "JSWSTEEL: missing 1 recent common market session(s)",
+    "KOTAKBANK: missing 1 recent common market session(s)",
+    "MAXHEALTH: missing 1 recent common market session(s)",
+    "NESTLEIND: missing 1 recent common market session(s)",
+    "SBILIFE: missing 1 recent common market session(s)",
+    "WIPRO: missing 1 recent common market session(s)"
   ],
   "status": "warning"
 }
