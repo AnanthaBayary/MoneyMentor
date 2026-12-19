@@ -304,6 +304,39 @@ def _():
     assert pd.read_csv(os.path.join(tmp2, "OK_NS.csv")).Date.max() < str(last)
 
 
+@test("prices: a trailing placeholder row (missing Close) is dropped; a missing Close inside the history is still rejected")
+def _():
+    tmp = tempfile.mkdtemp(); up.RAW = tmp; up.PROC = tmp
+    f = _series(300, 1); old = f.iloc[:250]
+    path = os.path.join(tmp, "TAIL_NS.csv"); up.write_raw(path, old, "TAIL.NS")
+    extra = f.iloc[[-1]].copy(); extra.index = pd.DatetimeIndex([f.index[-1] + pd.Timedelta(days=1)], name="Date"); extra["Close"] = np.nan
+    now = datetime(2025, 3, 1, 18, 0, tzinfo=up.IST)
+    rep = up.update_all(["TAIL.NS"], download=lambda t, s_: pd.concat([f[f.index >= pd.Timestamp(s_)], extra]), now=now, delay=0, verbose=False)
+    assert not rep["TAIL.NS"].startswith(("kept_existing", "failed", "error")), rep
+    assert pd.read_csv(path).Date.max() == str(f.index.max().date()) and pd.read_csv(path).Close.notna().all()
+    # missing Close in the middle of the download: still rejected, file untouched
+    tmp2 = tempfile.mkdtemp(); up.RAW = tmp2
+    path2 = os.path.join(tmp2, "MID_NS.csv"); up.write_raw(path2, old, "MID.NS"); before = open(path2, "rb").read()
+    mid = f.iloc[236:].copy(); mid.iloc[5, mid.columns.get_loc("Close")] = np.nan
+    rep = up.update_all(["MID.NS"], download=lambda t, s_: mid, now=now, delay=0, verbose=False)
+    assert rep["MID.NS"].startswith("kept_existing") and open(path2, "rb").read() == before, rep
+    # all Close values missing: rejected
+    allnan = f.iloc[236:].copy(); allnan["Close"] = np.nan
+    assert not up.validate_download(up.drop_trailing_missing(allnan))[0]
+    assert up.drop_trailing_missing(pd.DataFrame()).empty
+
+
+@test("prices: a rejected download does not fail the step while the stock is current; failed or stale stocks still do")
+def _():
+    mk = lambda rows: pd.DataFrame(rows, columns=["ticker", "status", "days_behind_latest"])  # noqa: E731
+    code, problems, noted = up.exit_status(mk([("A.NS", "appended (last 2026-12-18)", 0), ("B.NS", "kept_existing: download contains missing or non-finite Close values", 0)]))
+    assert code == 0 and problems == [] and noted == ["B.NS"]
+    assert up.exit_status(mk([("A.NS", "appended", 0), ("B.NS", "failed: empty", 0)]))[0] == 3
+    assert up.exit_status(mk([("A.NS", "appended", 0), ("B.NS", "appended", 5)]))[0] == 3
+    code, problems, noted = up.exit_status(mk([("A.NS", "appended", 0), ("B.NS", "kept_existing: x", 5)]))
+    assert code == 3 and problems == ["B.NS"] and noted == []
+
+
 import scheduler as sc  # noqa: E402
 from common import IST  # noqa: E402
 import common as cm  # noqa: E402
