@@ -104,6 +104,18 @@ def merge_ticker(old: pd.DataFrame, new: pd.DataFrame, tol=0.003):
     return merged, status
 
 
+def drop_trailing_missing(df):
+    """Yahoo sometimes appends a placeholder row for the newest date with no Close value. Remove such TRAILING rows only.
+    A missing Close inside the history, or a download with no valid Close at all, is left in place so validate_download() still rejects it."""
+    if df is None or not isinstance(df, pd.DataFrame) or df.empty or "Close" not in df.columns:
+        return df
+    close = pd.to_numeric(df["Close"], errors="coerce")
+    good = (close.notna() & close.map(lambda x: math.isfinite(float(x)) if pd.notna(x) else False)).to_numpy()
+    if good.all() or not good.any():
+        return df
+    return df.iloc[: int(good.nonzero()[0][-1]) + 1]
+
+
 def validate_download(df):
     """Reject malformed downloads before they can replace a valid on-disk history."""
     if df is None or not isinstance(df, pd.DataFrame) or df.empty:
@@ -169,7 +181,7 @@ def update_all(tickers, download=yf_download, full=False, now=None, delay=0.5, v
             pending = recover_pending_write(path, t)
             old = read_raw(path) if os.path.exists(path) else pd.DataFrame()
             if full or old.empty:
-                new, status = download(t, START_DATE), "full"
+                new, status = drop_trailing_missing(download(t, START_DATE)), "full"
                 valid, reason = validate_download(new)
                 if not valid:
                     report[t] = ("failed: " if old.empty else "kept_existing: ") + reason
@@ -178,7 +190,7 @@ def update_all(tickers, download=yf_download, full=False, now=None, delay=0.5, v
                 merged = new.sort_index()
             else:
                 start = (old.index.max() - pd.Timedelta(days=14)).strftime("%Y-%m-%d")
-                new = download(t, start)
+                new = drop_trailing_missing(download(t, start))
                 valid, reason = validate_download(new)
                 if not valid:
                     report[t] = f"kept_existing: {reason}"
@@ -186,7 +198,7 @@ def update_all(tickers, download=yf_download, full=False, now=None, delay=0.5, v
                 new, adjustment_status = normalize_ticker_price_basis(t, new)
                 merged, status = merge_ticker(old, new)
                 if status == "needs_full":
-                    new = download(t, START_DATE)
+                    new = drop_trailing_missing(download(t, START_DATE))
                     valid, reason = validate_download(new)
                     if not valid:
                         report[t] = f"kept_existing: full redownload invalid ({reason})"
@@ -226,6 +238,18 @@ def rebuild_wide(tickers):
     return wide
 
 
+def exit_status(rep_df, stale_days=3):
+    """(exit code, failed/stale tickers, rejected-but-current tickers).
+    Exit 3 only if a stock failed outright or is more than `stale_days` behind. A download that was rejected (kept_existing)
+    does not fail the step while the stock's saved data is still current: nothing is lost and the reason stays in the report."""
+    status = rep_df["status"].astype(str)
+    bad = rep_df[status.str.startswith(("failed", "error", "not_attempted"))]
+    behind = rep_df[rep_df["days_behind_latest"] > stale_days]
+    noted = rep_df[status.str.startswith("kept_existing") & ~rep_df["ticker"].isin(behind["ticker"])]
+    problems = sorted(set(bad["ticker"]) | set(behind["ticker"]))
+    return (3 if problems else 0), problems, sorted(noted["ticker"])
+
+
 def universe_tickers():
     syms = pd.read_csv(os.path.join(ROOT, "data", "reference", "nifty50_constituents.csv"))["Symbol"].tolist()
     return [s + ".NS" for s in syms]
@@ -260,10 +284,11 @@ if __name__ == "__main__":
         sys.exit(1)
     wide = rebuild_wide(tk)
     r = write_report(rep, tk)
-    bad = r[r["status"].str.startswith(("failed", "error", "kept_existing", "not_attempted"))]
-    behind = r[r["days_behind_latest"] > 3]
+    code, problems, noted = exit_status(r)
     current = int((r["days_behind_latest"] <= 3).sum())
     print(f"\n{current}/{len(tk)} tickers are up to date; wide file {wide.shape}, last date {wide.index.max().date()}")
-    if len(bad) or len(behind):
-        print("ATTENTION - not fully updated:", sorted(set(bad.ticker) | set(behind.ticker)), "(see results/price_update_report.csv)")
-        sys.exit(3)                                  # partial failure is visible as a failed step in the daily job
+    if noted:
+        print("NOTE - download rejected (invalid data) but saved data is still current:", noted, "(see results/price_update_report.csv)")
+    if code:
+        print("ATTENTION - not fully updated:", problems, "(see results/price_update_report.csv)")
+        sys.exit(code)                               # partial failure is visible as a failed step in the daily job
