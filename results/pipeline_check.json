@@ -1,6 +1,5 @@
 {
   "issues": [
-    "TATACONSUM: stale price series (last price 2026-12-14, latest in file 2026-12-18)",
     "forecasts were made for 2026-12-15 but prices end 2026-12-18 - re-run the as-of step",
     "connectedness (sector) last window ends 2026-12-15, prices end 2026-12-18",
     "connectedness (stock) last window ends 2026-12-15, prices end 2026-12-18",
@@ -43,6 +42,6 @@
       "event_medium_63d": false,
       "event_long_126d": false
     },
-    "issues_count": 5
+    "issues_count": 4
   }
 }

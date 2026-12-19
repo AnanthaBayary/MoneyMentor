@@ -1,98 +1,10 @@
 {
-  "checked_at": "2026-12-18T18:30:01+00:00",
+  "checked_at": "2026-12-19T06:00:01+00:00",
   "n_stocks": 50,
   "latest_raw_price_date": "2026-12-18",
-  "stale_stocks": [
-    {
-      "ticker": "TATACONSUM.NS",
-      "last_price_date": "2026-12-14",
-      "days_behind_latest": 4
-    }
-  ],
+  "stale_stocks": [],
   "anomalies": {
     "missing_common_sessions": [
-      {
-        "ticker": "SUNPHARMA.NS",
-        "missing_count": 3,
-        "sample_dates": [
-          "2026-12-16",
-          "2026-12-17",
-          "2026-12-18"
-        ]
-      },
-      {
-        "ticker": "TCS.NS",
-        "missing_count": 3,
-        "sample_dates": [
-          "2026-12-16",
-          "2026-12-17",
-          "2026-12-18"
-        ]
-      },
-      {
-        "ticker": "TATACONSUM.NS",
-        "missing_count": 4,
-        "sample_dates": [
-          "2026-12-15",
-          "2026-12-16",
-          "2026-12-17",
-          "2026-12-18"
-        ]
-      },
-      {
-        "ticker": "TMPV.NS",
-        "missing_count": 3,
-        "sample_dates": [
-          "2026-12-16",
-          "2026-12-17",
-          "2026-12-18"
-        ]
-      },
-      {
-        "ticker": "TATASTEEL.NS",
-        "missing_count": 3,
-        "sample_dates": [
-          "2026-12-16",
-          "2026-12-17",
-          "2026-12-18"
-        ]
-      },
-      {
-        "ticker": "TECHM.NS",
-        "missing_count": 3,
-        "sample_dates": [
-          "2026-12-16",
-          "2026-12-17",
-          "2026-12-18"
-        ]
-      },
-      {
-        "ticker": "TITAN.NS",
-        "missing_count": 3,
-        "sample_dates": [
-          "2026-12-16",
-          "2026-12-17",
-          "2026-12-18"
-        ]
-      },
-      {
-        "ticker": "TRENT.NS",
-        "missing_count": 3,
-        "sample_dates": [
-          "2026-12-16",
-          "2026-12-17",
-          "2026-12-18"
-        ]
-      },
-      {
-        "ticker": "ULTRACEMCO.NS",
-        "missing_count": 3,
-        "sample_dates": [
-          "2026-12-16",
-          "2026-12-17",
-          "2026-12-18"
-        ]
-      },
       {
         "ticker": "WIPRO.NS",
         "missing_count": 3,
@@ -108,17 +20,7 @@
   },
   "issues": [],
   "warnings": [
-    "SUNPHARMA: missing 3 recent common market session(s)",
-    "TCS: missing 3 recent common market session(s)",
-    "TATACONSUM: missing 4 recent common market session(s)",
-    "TMPV: missing 3 recent common market session(s)",
-    "TATASTEEL: missing 3 recent common market session(s)",
-    "TECHM: missing 3 recent common market session(s)",
-    "TITAN: missing 3 recent common market session(s)",
-    "TRENT: missing 3 recent common market session(s)",
-    "ULTRACEMCO: missing 3 recent common market session(s)",
-    "WIPRO: missing 3 recent common market session(s)",
-    "1 stock(s) are more than three calendar days behind the latest price"
+    "WIPRO: missing 3 recent common market session(s)"
   ],
   "status": "warning"
 }
