@@ -45,6 +45,14 @@ jobs:
           PYTHONUNBUFFERED: "1"
         run: python src/automation/daily_job.py --only prices,data_quality,ban_list,asof_early,news_fetch,news_features,retrain_news,connectedness,asof,check
 
+      - name: Show price problems and the tail of the job log
+        if: always()
+        run: |
+          echo "--- price report rows that are not plain updates ---"
+          grep -v "appended" results/price_update_report.csv || true
+          echo "--- last lines of the job log ---"
+          tail -n 80 logs/daily_job_*.log 2>/dev/null || true
+
       - name: Commit refreshed data
         if: always()
         run: |
