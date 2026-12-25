@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-24T19:43:41+00:00",
+  "checked_at": "2026-12-25T19:30:30+00:00",
   "n_stocks": 50,
-  "latest_raw_price_date": "2026-12-23",
+  "latest_raw_price_date": "2026-12-24",
   "stale_stocks": [],
   "anomalies": {
     "missing_common_sessions": [],
@@ -11,7 +11,7 @@
         "ticker": "ADANIENT.NS",
         "date": "2026-12-21",
         "volume": 77923503.0,
-        "rolling_median_ratio": 58.11829808752258
+        "rolling_median_ratio": 57.0140128758662
       }
     ]
   },
