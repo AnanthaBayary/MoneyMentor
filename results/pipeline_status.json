@@ -1,28 +1,28 @@
 {
   "last_run": {
-    "date": "2026-12-29",
-    "started": "2026-12-29T05:04:35+05:30",
+    "date": "2026-12-30",
+    "started": "2026-12-30T02:29:46+05:30",
     "steps": [
       {
         "name": "prices",
         "status": "ok",
-        "seconds": 46,
+        "seconds": 35,
         "retry_count": 0,
-        "message": "-24)\nSUNPHARMA.NS: appended (last 2026-12-24)\nTCS.NS: appended (last 2026-12-24)\nTATACONSUM.NS: appended (last 2026-12-24)\nTMPV.NS: appended (last 2026-12-24)\nTATASTEEL.NS: appended (last 2026-12-24)\nTECHM.NS: appended (last 2026-12-24)\nTITAN.NS: appended (last 2026-12-24)\nTRENT.NS: appended; skipped_anchor_sessions_not_present (last 2026-12-24)\nULTRACEMCO.NS: appended (last 2026-12-24)\nWIPRO.NS: appended (last 2026-12-24)\n\n50/50 tickers are up to date; wide file (2961, 50), last date 2026-12-24"
+        "message": "-28)\nSUNPHARMA.NS: appended (last 2026-12-28)\nTCS.NS: appended (last 2026-12-28)\nTATACONSUM.NS: appended (last 2026-12-28)\nTMPV.NS: appended (last 2026-12-28)\nTATASTEEL.NS: appended (last 2026-12-28)\nTECHM.NS: appended (last 2026-12-28)\nTITAN.NS: appended (last 2026-12-28)\nTRENT.NS: appended; skipped_anchor_sessions_not_present (last 2026-12-28)\nULTRACEMCO.NS: appended (last 2026-12-28)\nWIPRO.NS: appended (last 2026-12-28)\n\n50/50 tickers are up to date; wide file (2962, 50), last date 2026-12-28"
       },
       {
         "name": "data_quality",
         "status": "warning",
         "seconds": 1,
         "retry_count": 0,
-        "message": "6-12-28T23:35:23+00:00\",\n  \"n_stocks\": 50,\n  \"latest_raw_price_date\": \"2026-12-24\",\n  \"stale_stocks\": [],\n  \"anomalies\": {\n    \"missing_common_sessions\": [],\n    \"large_price_moves\": [],\n    \"volume_anomalies\": [\n      {\n        \"ticker\": \"ADANIENT.NS\",\n        \"date\": \"2026-12-21\",\n        \"volume\": 77923503.0,\n        \"rolling_median_ratio\": 57.0140128758662\n      }\n    ]\n  },\n  \"issues\": [],\n  \"warnings\": [\n    \"ADANIENT: 1 suspicious recent volume observation(s)\"\n  ],\n  \"status\": \"warning\"\n}"
+        "message": "-12-29T21:00:21+00:00\",\n  \"n_stocks\": 50,\n  \"latest_raw_price_date\": \"2026-12-28\",\n  \"stale_stocks\": [],\n  \"anomalies\": {\n    \"missing_common_sessions\": [],\n    \"large_price_moves\": [],\n    \"volume_anomalies\": [\n      {\n        \"ticker\": \"ADANIENT.NS\",\n        \"date\": \"2026-12-21\",\n        \"volume\": 77923503.0,\n        \"rolling_median_ratio\": 55.91144619159859\n      }\n    ]\n  },\n  \"issues\": [],\n  \"warnings\": [\n    \"ADANIENT: 1 suspicious recent volume observation(s)\"\n  ],\n  \"status\": \"warning\"\n}"
       },
       {
         "name": "ban_list",
         "status": "ok",
-        "seconds": 4,
+        "seconds": 3,
         "retry_count": 0,
-        "message": "Fetching ban list 25-12-2026 -> 28-12-2026\nTotal trading days in range: 2\nAlready fetched (skipping): 295\nRemaining to fetch: 1\n[1/1] Fetching ban list for 28-12-2026 ...\n\nDone. 5 new ban-list entries added.\nFailed/unavailable dates: 0\nSaved to: /home/runner/work/MoneyMentor/MoneyMentor/src/data_pipeline/../../data/raw/fo_ban_list_history.csv\nCoverage ledger: /home/runner/work/MoneyMentor/MoneyMentor/src/data_pipeline/../../data/raw/fo_ban_coverage_ledger.csv"
+        "message": "Fetching ban list 29-12-2026 -> 29-12-2026\nTotal trading days in range: 1\nAlready fetched (skipping): 296\nRemaining to fetch: 1\n[1/1] Fetching ban list for 29-12-2026 ...\n\nDone. 5 new ban-list entries added.\nFailed/unavailable dates: 0\nSaved to: /home/runner/work/MoneyMentor/MoneyMentor/src/data_pipeline/../../data/raw/fo_ban_list_history.csv\nCoverage ledger: /home/runner/work/MoneyMentor/MoneyMentor/src/data_pipeline/../../data/raw/fo_ban_coverage_ledger.csv"
       },
       {
         "name": "asof_early",
@@ -33,16 +33,16 @@
       {
         "name": "news_fetch",
         "status": "ok",
-        "seconds": 96,
+        "seconds": 95,
         "retry_count": 0,
-        "message": "26-12-23..2026-12-29: 2 records\nSUNPHARMA 2026-12-23..2026-12-29: 1 records\nTCS 2026-12-23..2026-12-29: 1 records\nTATACONSUM 2026-12-23..2026-12-29: 0 records\nTMPV 2026-12-23..2026-12-29: 0 records\nTATASTEEL 2026-12-23..2026-12-29: 3 records\nTECHM 2026-12-23..2026-12-29: 1 records\nTITAN 2026-12-23..2026-12-29: 1 records\nTRENT 2026-12-23..2026-12-29: 0 records\nULTRACEMCO 2026-12-23..2026-12-29: 2 records\nWIPRO 2026-12-23..2026-12-29: 0 records\nNEW_RECORDS=69\nNext: python src/news/news_features.py"
+        "message": "26-12-26..2026-12-30: 2 records\nSUNPHARMA 2026-12-26..2026-12-30: 1 records\nTCS 2026-12-26..2026-12-30: 1 records\nTATACONSUM 2026-12-26..2026-12-30: 0 records\nTMPV 2026-12-26..2026-12-30: 1 records\nTATASTEEL 2026-12-26..2026-12-30: 0 records\nTECHM 2026-12-26..2026-12-30: 0 records\nTITAN 2026-12-26..2026-12-30: 0 records\nTRENT 2026-12-26..2026-12-30: 0 records\nULTRACEMCO 2026-12-26..2026-12-30: 0 records\nWIPRO 2026-12-26..2026-12-30: 0 records\nNEW_RECORDS=47\nNext: python src/news/news_features.py"
       },
       {
         "name": "news_features",
         "status": "ok",
-        "seconds": 13,
+        "seconds": 12,
         "retry_count": 0,
-        "message": "ner/work/MoneyMentor/MoneyMentor/data/processed/news_daily_features.csv (147900 rows, 50 tickers)\ncoverage table -> /home/runner/work/MoneyMentor/MoneyMentor/data/processed/news_coverage.csv; INSPECT IT before running Model C\n\n[stderr]\n/home/runner/work/MoneyMentor/MoneyMentor/src/news/news_features.py:219: Pandas4Warning: Series.dt.dayofweek is deprecated and will be removed in a future version. Use Series.dt.day_of_week instead.\n  cal = pd.DatetimeIndex(cal[cal.dt.dayofweek < 5].sort_values())"
+        "message": "ner/work/MoneyMentor/MoneyMentor/data/processed/news_daily_features.csv (147950 rows, 50 tickers)\ncoverage table -> /home/runner/work/MoneyMentor/MoneyMentor/data/processed/news_coverage.csv; INSPECT IT before running Model C\n\n[stderr]\n/home/runner/work/MoneyMentor/MoneyMentor/src/news/news_features.py:219: Pandas4Warning: Series.dt.dayofweek is deprecated and will be removed in a future version. Use Series.dt.day_of_week instead.\n  cal = pd.DatetimeIndex(cal[cal.dt.dayofweek < 5].sort_values())"
       },
       {
         "name": "retrain_news",
@@ -67,10 +67,10 @@
         "status": "failed",
         "seconds": 1,
         "retry_count": 0,
-        "message": " - connectedness (stock) last window ends 2026-12-18, prices end 2026-12-24\n - Model C evaluation is older than news_daily_features.csv - re-run: python run_all.py --steps vol,events --news data/processed/news_daily_features.csv --test-start 2022\n\n[stderr]\n/home/runner/work/MoneyMentor/MoneyMentor/tools/check_pipeline.py:26: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.\n  wide = wide[wide.index.dayofweek < 5]"
+        "message": " - connectedness (stock) last window ends 2026-12-18, prices end 2026-12-28\n - Model C evaluation is older than news_daily_features.csv - re-run: python run_all.py --steps vol,events --news data/processed/news_daily_features.csv --test-start 2022\n\n[stderr]\n/home/runner/work/MoneyMentor/MoneyMentor/tools/check_pipeline.py:26: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.\n  wide = wide[wide.index.dayofweek < 5]"
       }
     ],
-    "finished": "2026-12-29T05:07:17+05:30",
+    "finished": "2026-12-30T02:32:11+05:30",
     "mode": "targeted",
     "status": "failed",
     "failed_steps": [
@@ -87,14 +87,6 @@
     ]
   },
   "history": [
-    {
-      "date": "2026-11-04",
-      "started": "2026-11-04T20:44:48+05:30",
-      "finished": "2026-11-04T20:48:24+05:30",
-      "failed": [
-        "check"
-      ]
-    },
     {
       "date": "2026-11-04",
       "started": "2026-11-04T21:01:43+05:30",
@@ -406,6 +398,19 @@
       "date": "2026-12-29",
       "started": "2026-12-29T05:04:35+05:30",
       "finished": "2026-12-29T05:07:17+05:30",
+      "status": "failed",
+      "failed": [
+        "asof_early",
+        "retrain_news",
+        "connectedness",
+        "asof",
+        "check"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "started": "2026-12-30T02:29:46+05:30",
+      "finished": "2026-12-30T02:32:11+05:30",
       "status": "failed",
       "failed": [
         "asof_early",
